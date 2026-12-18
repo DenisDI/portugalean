@@ -121,6 +121,7 @@ class Board(unittest.TestCase):
         const document = {
           getElementById: id => fields[id] ??= {
             value: id === 'state' ? 'open' : '', open: id === 'cited',
+            focus() { document.activeElement = this; },
             addEventListener(type, fn) { this['on' + type] = fn; },
             insertAdjacentHTML(where, html) { this.innerHTML += html; },
             querySelector: selector => selector === 'summary' ? summary : null,
@@ -313,8 +314,82 @@ class Board(unittest.TestCase):
     def test_direct_link_includes_a_reviewed_candidate(self):
         self.run_board("assert.deepEqual(cards(), ['F-other']);", "#F-other")
 
+    def test_a_fully_read_board_opens_on_all_and_still_allows_unread(self):
+        self.run_board("""
+        assert.equal(get('state').value, '');
+        assert.equal(cards().length, 30);
+        get('more').onclick();
+        assert.equal(cards().length, candidates.length);
+        assert.equal(get('more').hidden, true);
+        input('state', 'open');
+        assert.deepEqual(cards(), []);
+        assert.equal(get('more').hidden, true);
+        """, setup="for (const c of candidates) c.r = [['ai', 'confirmed', 'a model']];")
+
+    def test_mixed_readings_appear_in_both_reviewer_filters(self):
+        self.run_board("""
+        input('state', 'ai');
+        assert.deepEqual(cards(), ['F-other', 'F-row-0']);
+        input('state', 'people');
+        assert.deepEqual(cards(), ['F-local', 'F-other']);
+        """, setup="""
+        candidates[0].r = [['person', 'confirmed', 'A']];
+        candidates[1].r.push(['lawyer', 'confirmed', 'B']);
+        candidates[2].r = [['ai', 'uncertain', 'C']];
+        """)
+
+    def test_different_verdicts_pair_each_reviewer_with_their_note_and_acts(self):
+        self.run_board("""
+        assert.equal(get('state').value, 'open');
+        choose('0');
+        assert.deepEqual(cards(), ['F-local']);
+        get('compare').onclick();
+        assert.equal(document.activeElement, get('state'));
+        assert.equal(get('state').value, 'different');
+        assert.deepEqual(cards(), ['F-other']);
+        assert.equal(get('chosen').textContent, 'Lei n.º 7/2009 (1)');
+        const parts = get('list').innerHTML.split('<div class="reading">');
+        assert.equal(parts.length, 3);
+        assert.ok(parts[1].includes('confirmed') && parts[1].includes('A &amp; B'));
+        assert.ok(parts[1].includes('&lt;note&gt;') && parts[1].includes('href="' + act + '"'));
+        assert.ok(parts[2].includes('uncertain') && parts[2].includes('Lawyer'));
+        assert.ok(parts[2].includes('Second note') && parts[2].includes('href="' + pdf + '"'));
+        assert.ok(!get('list').innerHTML.includes('example.org'));
+        input('search', 'F-local');
+        assert.deepEqual(cards(), []);
+        """, setup="""
+        const act = 'https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073';
+        const pdf = 'https://files.diariodarepublica.pt/1s/1985/04/08300/09750981.pdf';
+        candidates[1].r = [['ai', 'confirmed', 'A & B'], ['lawyer', 'uncertain', 'Someone']];
+        candidates[1].comparison = [['<note>', [act]], ['Second note', [pdf, 'https://example.org/']]];
+        """)
+
 
 class Site(unittest.TestCase):
+    def test_only_different_verdicts_add_evidence_without_changing_the_finding(self):
+        full = json.loads((paths.REPORTS_DIR / "2026-12-10" / "report.json").read_text(encoding="utf-8"))
+        defect = next(d for d in full["defects"] if d["review"])
+        full["defects"] = [defect]
+        finding = defect["id"]
+        first = make_site.verdicts(full, full["snapshot"])[finding][0]
+        second = first._replace(by="Someone", tier="person", note="Another reason")
+        readings = [first, second]
+        data = make_site.board_data(full, {finding: readings}, {})
+        agreed, = data["candidates"]
+        self.assertNotIn("comparison", agreed)
+        self.assertIn('id="compare" hidden', make_site.board(full, data))
+
+        other = "uncertain" if first.verdict == "confirmed" else "confirmed"
+        readings.append(first._replace(by="Another reader", verdict=other, note="An exception",
+                                       checked_against=first.checked_against[:1]))
+        data = make_site.board_data(full, {finding: readings}, {})
+        self.assertNotIn('id="compare" hidden', make_site.board(full, data))
+        different, = data["candidates"]
+        self.assertEqual(different.pop("comparison"), [[r.note, r.checked_against] for r in readings])
+        self.assertEqual(different.pop("r"), [[r.tier, r.verdict, r.by] for r in readings])
+        agreed.pop("r")
+        self.assertEqual(different, agreed)
+
     def test_repeal_note_and_redirect_on_the_board_are_optional(self):
         full = json.loads((paths.REPORTS_DIR / "2026-12-10" / "report.json").read_text(encoding="utf-8"))
         defect = next(d for d in full["defects"] if d["rule"] == "repealed_target")

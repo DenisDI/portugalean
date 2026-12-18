@@ -16,8 +16,8 @@ or is repealed. Each such finding is proved against the dataset in Lean and comp
 the acts as published.
 
 **[The site](https://microchipgnu.github.io/portugalean/)** shows the findings; the **[board](https://microchipgnu.github.io/portugalean/quadro.html)** lists the
-candidates from every consolidated act, most of them unread. Reading one and saying
-whether it is right is the most useful thing you can do here: [CONTRIBUTING.md](CONTRIBUTING.md).
+candidates from every consolidated act. Choose **Different verdicts** to compare reviewers'
+reasons and the published acts they checked. [Contribute a reading](CONTRIBUTING.md).
 
 > **This is not an official version of Portuguese law, and its findings are not legal
 > advice.** The consolidated text it reads has no legal value; the authoritative text is the
