@@ -50,6 +50,7 @@ from ptlaw.analysis.pipeline import (
     _name_key,
     _outside_numbering,
     _relative_unit,
+    _speaks_of_the_past,
     extract_and_resolve,
     reference_uid,
     resolve_citation,
@@ -192,6 +193,53 @@ class Pipeline(unittest.TestCase):
         # In the article named: the head is shared.
         ref = first("devendo ser feitas as inscrições previstas no n.º 3 e no n.º 1 do artigo 463.º")
         self.assertEqual((ref.status, ref.target_id), (M.RESOLVED, f"{CT}#b1/art-463/n-3"))
+
+    def _points_back_to(self, text):
+        """Act meant by the last anaphor of a sentence, and whether that act is named in a wording in time."""
+        from types import SimpleNamespace
+
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        ctx = ArticleContext(Corpus(conn), dict(Corpus(conn).prov[f"{CT}#b1/art-285"], text=text))
+        citation = [c for c in ctx.citations if c.inst and c.inst.inst["class"] == "anaphor"][-1]
+        act = ctx.previous_instrument(citation.inst.start, citation.inst.inst["kind"]).inst["text"]
+        target = SimpleNamespace(status=M.TARGET_MISSING, instrument=None)
+        return act, "wording in time" in _speaks_of_the_past(ctx, citation, None, target)
+
+    def test_anaphor_means_the_act_amended_not_the_one_that_amended_it(self):
+        for text, act in (
+            # Portaria n.º 181-D/2015, annex, artigo 12.º
+            ("reguladas pelo Decreto-Lei n.º 64/2006, de 21 de março, alterado pelo Decreto-Lei n.º 113/2014, de 16 de julho, a condição estabelecida pelas alíneas b) e c) do n.º 1 do artigo 9.º pode ser substituída pela aplicação dos n.os 2 e 3 do artigo 12.º do referido diploma.", "Decreto-Lei n.º 64/2006"),
+            # Lei n.º 23-A/2015, annex, artigo 165.º: a list, with a plural head.
+            ("Os depósitos cujo titular não tenha sido identificado nos termos do disposto no artigo 8.º da Lei n.º 25/2008, de 5 de junho, alterada pelo Decreto-Lei n.º 317/2009, de 30 de outubro, pela Lei n.º 46/2011, de 24 de junho, e pelos Decretos-Leis n.os 242/2012, de 7 de novembro, 18/2013, de 6 de fevereiro, e 157/2014, de 24 de outubro, através da apresentação dos elementos previstos no artigo 7.º da referida lei", "Lei n.º 25/2008"),
+            # Lei n.º 35/2012, artigo 6.º
+            ("a que se refere o n.º 3 do artigo 99.º da Lei n.º 5/2004, de 10 de fevereiro, alterada e republicada pela Lei n.º 51/2011, de 13 de setembro, e considerados excessivos pelo ICP-ANACOM, em conformidade com o disposto na alínea b) do n.º 1 do artigo 95.º e no artigo 97.º da mesma lei", "Lei n.º 5/2004"),
+        ):
+            found, pinned = self._points_back_to(text)
+            self.assertTrue(found.startswith(act), found)
+            self.assertFalse(pinned, text)
+
+    def test_anaphor_that_still_means_the_act_named_last(self):
+        for text, act in (
+            # Lei n.º 73/2013, artigo 54.º: "lei" is not said of a decree-law.
+            ("de acordo com os artigos 19.º e 51.º da Lei n.º 50/2012, de 31 de agosto, exceto se se tratar de empresas abrangidas pelos setores empresarial do Estado ou regional, por força do artigo 6.º do Decreto-Lei n.º 558/99, de 17 de dezembro, alterado pelo Decreto-Lei n.º 300/2007, de 23 de agosto, e pelas Leis n.os 64-A/2008, de 31 de dezembro, e 55-A/2010, de 31 de dezembro, proporcional à participação, direta ou indireta, do município no seu capital social, em caso de incumprimento das regras de equilíbrio de contas previstas no artigo 40.º daquela lei", "Decreto-Lei n.º 300/2007"),
+            # Lei n.º 114/2017, artigo 280.º: the "regime" is not the whole law that approved it.
+            ("cujo regime foi aprovado pelo artigo 228.º da Lei n.º 83-C/2013, de 31 de dezembro, na redação que lhe foi dada pela Lei n.º 33/2015, de 27 de abril, e pela Lei n.º 42/2016, de 28 de dezembro, com as seguintes alterações: [...] a que se referem os n.os 6 e 7 do artigo 3.º daquele regime", "Lei n.º 42/2016"),
+            # Lei n.º 114/2017, artigo 234.º: the amendment is not said of the act named before it.
+            ("nos termos do artigo 70.º do Código do IRC, relativo ao primeiro período de tributação que se inicie em ou após 1 de janeiro de 2018, um quarto dos resultados internos que tenham sido eliminados ao abrigo do anterior regime de tributação pelo lucro consolidado, em vigor até à alteração promovida pela Lei n.º 30-G/2000, de 29 de dezembro, na sua redação atual, [...] nos termos do regime transitório previsto na alínea a) do n.º 2 do artigo 7.º da referida lei", "Lei n.º 30-G/2000"),
+            # Not from a statute: two acts side by side, neither amending the other.
+            ("nos termos da Lei n.º 50/2012, de 31 de agosto, e da Lei n.º 73/2013, de 3 de setembro, e do artigo 5.º da referida lei", "Lei n.º 73/2013"),
+        ):
+            found, _ = self._points_back_to(text)
+            self.assertTrue(found.startswith(act), found)
+
+    def test_anaphor_of_an_act_named_in_a_wording_in_time(self):
+        # Decreto-Lei n.º 158/2006, artigo 1.º, n.º 4. "Alterada pela" only says which act is meant.
+        before, after = "ao abrigo do regime constante dos artigos 30.º a 37.º da Lei n.º 6/2006, de 27 de fevereiro, ", " pela Lei n.º 31/2012, de 14 de agosto, aplicáveis após o decurso do período de cinco anos referido na alínea b) do n.º 7 e no n.º 9 do artigo 36.º e nos n.os 1, 2, 4 e 6 do artigo 35.º da referida Lei"
+        for clause, expected in (("na redação que lhe foi conferida", True), ("alterada", False)):
+            found, pinned = self._points_back_to(before + clause + after)
+            self.assertTrue(found.startswith("Lei n.º 6/2006"), found)
+            self.assertEqual(pinned, expected, clause)
 
     def test_nothing_is_broken_merely_for_not_being_ingested(self):
         conn = self.ws.db()

@@ -30,7 +30,7 @@ from ptlaw.analysis import model as M
 from ptlaw.corpus import BY_SLUG, CORPUS, NUMBERING_SINCE
 from ptlaw.db import connect
 from ptlaw.parsers.references import (
-    _ACT, _ACT_SUFFIX, _UNREAD_SUFFIX, ACT_TYPES, LEVELS, Citation, Token, _act_info, build_citations,
+    _ACT, _ACT_SUFFIX, _MONTHS, _UNREAD_SUFFIX, ACT_TYPES, LEVELS, Citation, Token, _act_info, build_citations,
     complete_article_numbers, fold, known_names_pattern, name_at, tokenize,
 )
 
@@ -106,6 +106,27 @@ _EMERGENCY_DECREE = re.compile(
 # Decreto-Lei n.º 116/2008, art. 4.º). So a citation that resolves is left alone, and one that
 # does not is not called broken.
 _APPROVED_BY = re.compile(r"\s*(?:\([^)]{1,40}\)\s*)?,?\s*aprovad[oa]s?\s+(?:em\s+anexo\s+)?(?:pel[oa]|ao|à)\s+", re.IGNORECASE)
+# The acts that amended the one before them are named in passing: "Decreto-Lei n.º 64/2006, de 21 de
+# março, alterado pelo Decreto-Lei n.º 113/2014, de 16 de julho, [...] n.os 2 e 3 do artigo 12.º do
+# referido diploma" (Portaria n.º 181-D/2015, annex, art. 12.º) cites the decree-law of 2006. Only
+# words that follow the act directly count. In "Código do IRC, relativo ao primeiro período de
+# tributação [...] em vigor até à alteração promovida pela Lei n.º 30-G/2000, [...] artigo 7.º da
+# referida lei" (Lei n.º 114/2017, art. 234.º) the law named last is the one meant.
+# More amending acts may come in a list, some under a plural head that is not read as an act:
+# "alterado pelos Decretos-Leis n.os 275-A/93, de 9 de Agosto, e 113/95, de 25 de Maio, pela Lei
+# n.º 10-B/96, de 23 de Março, pelo Decreto-Lei n.º 190/96, de 9 de Outubro, e pela Lei
+# n.º 55-B/2004" (Decreto-Lei n.º 29-A/2011, art. 2.º).
+_BY_ACTS = (
+    r"pel[oa]s?\s+(?:(?:Leis|Decretos-Leis|Portarias)\s+n\.\s?[ºo°]s\s"
+    rf"(?:\d[\w/.-]*+|{_MONTHS}|de|e|[\s,])+\spel[oa]s?\s+)?"
+)
+_AMENDED_BY = re.compile(
+    r"[\s,(]*(?:e\s+)?(?:(?:alterad|republicad)[oa](?:\s+e\s+republicad[oa])?"
+    r"|(?:na|com\s+a)\s+redac?ção\s+(?:que\s+lhe\s+foi\s+)?(?:dada|conferida|introduzida|republicada)"
+    rf"|com\s+as\s+alterações\s+introduzidas)\s+{_BY_ACTS}",
+    re.IGNORECASE,
+)
+_AND_BY = re.compile(rf"[\s,]*(?:e\s+)?{_BY_ACTS}", re.IGNORECASE)
 # "o revogado artigo 5.º": the text itself says what it cites is repealed.
 _CALLED_REPEALED = re.compile(r"\b(?:já\s+)?revogad[oa]s?\s+$", re.IGNORECASE)
 # An article that says from when, or to which facts, the act applies speaks of the law as it
@@ -711,12 +732,28 @@ class ArticleContext:
                 return token
         return None
 
-    def previous_instrument(self, offset: int) -> Token | None:
-        """Nearest instrument named earlier in the article: the antecedent of "mesmo Código"."""
-        for token in reversed(self.inst_tokens):
-            if token.end <= offset and token.inst["class"] in ("known", "act", "named", "eu"):
-                return token
-        return None
+    def previous_instrument(self, offset: int, kind: str) -> Token | None:
+        """Nearest instrument named earlier in the article: the antecedent of "mesmo Código".
+
+        An act named only as having amended another gives way to the one it amended, if that one
+        is called ``kind``, the noun that points back. "Diploma" is said of any act. "Daquela lei"
+        in "artigos 19.º e 51.º da Lei n.º 50/2012, [...] do Decreto-Lei n.º 558/99, [...] alterado
+        pelo Decreto-Lei n.º 300/2007, [...] artigo 40.º daquela lei" (Lei n.º 73/2013, art. 54.º)
+        is not the decree-law of 1999, and "daquele regime" after "cujo regime foi aprovado pelo
+        artigo 228.º da Lei n.º 83-C/2013, [...] na redação que lhe foi dada pela Lei n.º 33/2015"
+        (Lei n.º 114/2017, art. 280.º) is not the whole law of 2013."""
+        earlier = [t for t in self.inst_tokens if t.end <= offset and t.inst["class"] in ("known", "act", "named", "eu")]
+        if not earlier:
+            return None
+        for amended, amending in zip(earlier[-2::-1], earlier[:0:-1]):
+            between = self.text[amended.end : amending.start]
+            if _AMENDED_BY.fullmatch(between):
+                if kind == "diploma" or fold(amended.inst["text"]).startswith(kind):
+                    return amended
+                break
+            if not _AND_BY.fullmatch(between):
+                break
+        return earlier[-1]
 
     @staticmethod
     def _names_other_article(citation: Citation) -> bool:
@@ -916,6 +953,12 @@ def _speaks_of_the_past(ctx: ArticleContext, citation: Citation, unit: Unit | No
     """Why a citation of something missing or repealed is not a citation of today's text ("" if it is)."""
     if _PINNED_WORDING.match(ctx.text, citation.end):
         return "the citation names a wording in time, not today's text"
+    if citation.inst and citation.inst.inst["class"] == "anaphor":
+        # "artigo 36.º da Lei n.º 6/2006, de 27 de fevereiro, na redação que lhe foi conferida pela Lei
+        # n.º 31/2012, [...] n.º 2 do artigo 35.º da referida Lei" (Decreto-Lei n.º 158/2006, art. 1.º)
+        antecedent = ctx.previous_instrument(citation.inst.start, citation.inst.inst["kind"])
+        if antecedent and _PINNED_WORDING.match(ctx.text, antecedent.end):
+            return "the citation points back to an act named in a wording in time, not today's text"
     if _CALLED_REPEALED.search(ctx.text, max(0, citation.start - 30), citation.start):
         return "the text itself calls what it cites repealed"
     if target.status == M.RESOLVED_REVOKED and citation.numero and len(citation.numero.items) > 1:
@@ -1107,7 +1150,7 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
         info = inst_token.inst
         target.instrument_text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", info["text"]))
         if info["class"] == "anaphor":
-            antecedent = ctx.previous_instrument(inst_token.start)
+            antecedent = ctx.previous_instrument(inst_token.start, info["kind"])
             if antecedent is None:
                 if info["kind"] == "codigo" and article["body"] != source_inst["principal_body"]:
                     # In the approving decree, "o Código" is the code it approves.
