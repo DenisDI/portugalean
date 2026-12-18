@@ -306,6 +306,7 @@ class Tools(unittest.TestCase):
         globalThis.document = {{ querySelector: (s) => (s.startsWith('meta') ? {{ content: '/lei/' }} : null), querySelectorAll: none, addEventListener() {{}}, createElement: () => ({{}}) }};
         globalThis.window = globalThis;
         globalThis.location = {{ search: '', href: 'https://example.org/lei/' }};
+        globalThis.navigator ??= {{ platform: '', userAgent: 'node' }};  // Node has no navigator before 21; palette.js reads it
         globalThis.addEventListener = () => {{}};
         globalThis.fetch = async (url) => {{
           const path = data + '/' + url.split('/data/')[1];
