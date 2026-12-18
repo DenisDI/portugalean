@@ -7350,6 +7350,10 @@ theorem repealed_5694c3d251 : ∃ n ∈ tree.toList, n.key = ⟨1, 72, 0, 12, 0,
 theorem absent_8bd43ffcb1 : ∀ n ∈ tree.toList, n.key ≠ ⟨1, 71, 0, 12, 2, 0, 0⟩ :=
   T.absent_of_statusOf? tree_wf (k := ⟨1, 71, 0, 12, 2, 0, 0⟩) (by decide) (by decide +kernel)
 
+/-- The same article has an alínea with that letter under another número: `b1/art-71/n-1/al-b` is one. -/
+theorem elsewhere_8bd43ffcb1 : tree.AlineaElsewhere ⟨1, 71, 0, 12, 2, 0, 0⟩ :=
+  T.alinea_elsewhere_of_statusOf? tree_wf (w := ⟨1, 71, 0, 1, 2, 0, 0⟩) (s := .live) (by decide +kernel) (by decide)
+
 /-- `pt/lei/82-e/2014#b1/art-72-A/n-1` cites "n.os 3, 4, 6 e 10 do artigo 72.º". The provision `b1/art-72/n-10` exists and is repealed. -/
 theorem repealed_0062c1fd4d : ∃ n ∈ tree.toList, n.key = ⟨1, 72, 0, 10, 0, 0, 0⟩ ∧ n.status = .revoked :=
   T.exists_of_statusOf? tree_wf (k := ⟨1, 72, 0, 10, 0, 0, 0⟩) (by decide +kernel)

@@ -1,5 +1,6 @@
 """The Lean generator: keys, and (when `lake` is installed) the kernel itself."""
 
+import json
 import re
 import shutil
 import subprocess
@@ -7,6 +8,7 @@ import unittest
 from contextlib import closing
 
 from ptlaw import paths
+from ptlaw.analysis.findings import analyze
 from ptlaw.analysis.pipeline import extract_and_resolve
 from ptlaw.verification.leangen import BOUND, decode, encode, generate, namespace, provision_key
 from tests.support import Workspace, quiet
@@ -163,6 +165,31 @@ class Kernel(unittest.TestCase):
         self.assertIsNone(self.proof("b1/art-730", "número anterior"))
         self.assertIsNone(self.proof("b1/art-730", "número seguinte"))
 
+    def test_a_missing_alinea_is_shown_under_another_numero(self):
+        # Código do Trabalho, art. 463.º, n.º 3: "alínea e) do número anterior". N.º 2 has
+        # no alíneas; n.º 1 has an alínea e).
+        uid = self.ws.reference("b1/art-463/n-3", "alínea e) do número anterior")["uid"]
+        entry = self.manifest["findings"][uid]
+        self.assertEqual(entry["theorem"], f"PtLaw.Data.Ct.absent_{uid}")
+        self.assertEqual(entry["elsewhere"], {"theorem": f"PtLaw.Data.Ct.elsewhere_{uid}", "key": [1, 463, 0, 1, 5, 0, 0]})
+        # Código de Processo Civil, art. 1102.º, n.º 1, c), cites "alínea e) do n.º 2" of art. 1097.º; e) is in n.º 3.
+        uid = self.ws.reference("b1/art-1102/n-1/al-c", "alínea e) do n.º 2")["uid"]
+        self.assertEqual(self.manifest["findings"][uid]["elsewhere"]["key"], [1, 1097, 0, 3, 5, 0, 0])
+        # A missing número has no alínea to show elsewhere.
+        uid = self.ws.reference("b1/art-285/n-7", "n.º 6 do artigo seguinte")["uid"]
+        self.assertEqual(self.manifest["findings"][uid]["theorem"], f"PtLaw.Data.Ct.absent_{uid}")
+        self.assertNotIn("elsewhere", self.manifest["findings"][uid])
+
+    def test_the_sibling_is_shown_in_the_evidence(self):
+        analyze(log=quiet)
+        with closing(self.ws.db()) as db:
+            rows = {row["id"]: row for row in db.execute("SELECT * FROM finding WHERE kind = 'reference'")}
+        evidence = json.loads(rows["F-9ed284142f"]["evidence"])
+        self.assertEqual(evidence["formal"]["elsewhere"], "PtLaw.Data.Ct.elsewhere_9ed284142f")
+        self.assertEqual(evidence["formal"]["theorem"], "PtLaw.Data.Ct.absent_9ed284142f")
+        # CT art. 285.º, n.º 7: "n.º 6 do artigo seguinte", a número and not an alínea.
+        self.assertNotIn("elsewhere", json.loads(rows["F-3d234d3edb"]["evidence"])["formal"])
+
     def build(self) -> subprocess.CompletedProcess:
         return subprocess.run(["lake", "build"], cwd=self.ws.root, capture_output=True, encoding="utf-8")
 
@@ -186,6 +213,18 @@ example : ¬ nodes.NoAlineas last := by unfold T.NoAlineas; decide +kernel
 example : nodes.NoNumeros suffixed := by unfold T.NoNumeros; decide +kernel
 example : ¬ nodes.NoPreviousArticle suffixed := by unfold T.NoPreviousArticle; decide +kernel
 example : ¬ nodes.NoNumeros { suffixed with body := 2 } := by unfold T.NoNumeros; decide +kernel
+-- Alínea a) is in n.º 1: it is "elsewhere" for n.º 3, not for n.º 1, and not in art. 1.º-A.
+example : nodes.AlineaElsewhere { first with num := 3 } := by unfold T.AlineaElsewhere; decide +kernel
+example : ¬ nodes.AlineaElsewhere first := by unfold T.AlineaElsewhere; decide +kernel
+example : ¬ nodes.AlineaElsewhere { first with sfx := 1 } := by unfold T.AlineaElsewhere; decide +kernel
+example : ¬ nodes.AlineaElsewhere { first with num := 3, al := 2 } := by unfold T.AlineaElsewhere; decide +kernel
+-- Only alíneas count, on both sides: not a número, a subalínea, or a repeated designation.
+example : ¬ nodes.AlineaElsewhere { last with num := 2 } := by unfold T.AlineaElsewhere; decide +kernel
+example : ¬ nodes.AlineaElsewhere { first with num := 3, sub := 1 } := by unfold T.AlineaElsewhere; decide +kernel
+def others : T :=
+  .node (.node .leaf ⟨⟨1, 1, 0, 1, 2, 1, 0⟩, .live, 0⟩ .leaf) ⟨⟨1, 1, 0, 1, 3, 0, 1⟩, .live, 0⟩ .leaf
+example : ¬ others.AlineaElsewhere ⟨1, 1, 0, 3, 2, 0, 0⟩ := by unfold T.AlineaElsewhere; decide +kernel
+example : ¬ others.AlineaElsewhere ⟨1, 1, 0, 3, 3, 0, 0⟩ := by unfold T.AlineaElsewhere; decide +kernel
 """
         subprocess.run(["lake", "build", "PtLaw.Basic"], cwd=self.ws.root, check=True, capture_output=True)
         result = subprocess.run(["lake", "env", "lean", "--stdin"], cwd=self.ws.root, input=cases, capture_output=True, encoding="utf-8")
@@ -208,6 +247,34 @@ example : tree.NoPreviousNumero ⟨1, 285, 0, 2, 0, 0, 0⟩ :=
         result = subprocess.run(["lake", "env", "lean", "--stdin"], cwd=self.ws.root, input=bad, capture_output=True, encoding="utf-8")
         self.assertNotEqual(result.returncode, 0)
         self.assertIn(".num = 1", result.stdout + result.stderr)
+
+        # The alínea e) of n.º 1 is "elsewhere" for a citation of n.º 2, not of n.º 1 itself.
+        claim = """import PtLaw.Data.Ct
+open PtLaw PtLaw.Data.Ct
+example : tree.AlineaElsewhere ⟨1, 463, 0, {cited}, 5, 0, 0⟩ :=
+  T.alinea_elsewhere_of_statusOf? tree_wf (w := ⟨1, 463, 0, 1, 5, 0, 0⟩) (s := .live) (by decide +kernel) (by decide)
+"""
+        for cited, accepted in ((2, True), (1, False)):
+            result = subprocess.run(["lake", "env", "lean", "--stdin"], cwd=self.ws.root, input=claim.format(cited=cited), capture_output=True, encoding="utf-8")
+            self.assertEqual(result.returncode == 0, accepted, result.stdout + result.stderr)
+        self.assertRegex(result.stdout + result.stderr, r"(?s)Tactic `decide` proved.*\.num ≠.*is false")
+
+        # Move the alínea e) of n.º 1 to f) in the data (the tree and the reference that
+        # cites it), and leave the theorems as generated: the tree stays well formed, and
+        # only the theorem that n.º 2's missing e) has a sibling fails.
+        ct = (paths.LEAN_DIR / "Data" / "Ct.lean").read_text(encoding="utf-8")
+        self.assertIn("theorem elsewhere_9ed284142f", ct)
+        data, rest = ct.split("def expected", 1)
+        tampered = data.replace("⟨1, 463, 0, 1, 5, 0, 0⟩", "⟨1, 463, 0, 1, 6, 0, 0⟩") + "def expected" + rest
+        self.assertEqual(data.count("⟨1, 463, 0, 1, 5, 0, 0⟩"), 2)
+        (paths.LEAN_DIR / "Data" / "Ct.lean").write_text(tampered, encoding="utf-8")
+        result = self.build()
+        lines = tampered.splitlines()
+        at = next(i for i, line in enumerate(lines, start=1) if line.startswith("theorem elsewhere_9ed284142f"))
+        errors = set(map(int, re.findall(r"error: \S*Ct\.lean:(\d+):", result.stdout + result.stderr)))
+        self.assertNotEqual(result.returncode, 0)
+        self.assertTrue(errors and errors <= {at, at + 1}, (at, errors, result.stdout[-2000:]))
+        (paths.LEAN_DIR / "Data" / "Ct.lean").write_text(ct, encoding="utf-8")
 
         # Claim that the citation of the repealed n.º 3 of artigo 2192.º is fine.
         tampered, count = re.subn(r"\(0x179b0e8a3d, some \.revoked\),?\n", "", source)

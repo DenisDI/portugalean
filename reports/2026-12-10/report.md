@@ -56,7 +56,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 ## Formal verification
 
 - Lean toolchain `leanprover/lean4:v4.36.0`; build and axiom audit passed.
-- 123 theorems audited; axioms used: `Classical.choice`, `Quot.sound`, `propext`.
+- 128 theorems audited; axioms used: `Classical.choice`, `Quot.sound`, `propext`.
 - 27,205 provisions encoded (1,262 are not: structural containers such as chapters and annexes, and 0 provisions whose designation the key cannot hold); for each instrument Lean proves that identifiers are unique, that every unit has its parent, and that every encoded reference outside a recomputed list of exceptions points at a provision in force.
 - References that could not be encoded: 0.
 
@@ -102,6 +102,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Dates**: citing article 2019-09-13, target article 2019-09-13: citing article amended on or after the date of the target's current version.
 - **As published**: citing words found in [Lei n.º 117/2019](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589).
 - **Formal evidence**: `PtLaw.Data.Cpc.absent_51a6997ab0` (kernel-checked)
+  - The article has an alínea with this letter under another número; this says nothing about what the text meant: `PtLaw.Data.Cpc.elsewhere_51a6997ab0` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código de Processo Civil art. 1102.º n.º 1 c) cites 'alínea e) do n.º 2 e do n.º 3 do artigo 1097.º'. Printed so in Lei n.º 117/2019 and not amended since. Art. 1097.º n.º 2 has alíneas a) to c); the compromisso de honra is alínea e) of n.º 3. Art. 1102.º n.º 2, the only other reading, has no alíneas either.
 
 ### 4. Artigo 285.º, n.º 14 (CT)
@@ -113,6 +114,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Dates**: citing article 2023-04-03, target article 2023-04-03: citing article amended on or after the date of the target's current version.
 - **As published**: citing words found in [Lei n.º 18/2021](https://diariodarepublica.pt/dr/detalhe/lei/18-2021-161091058); [Lei n.º 13/2023](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863) prints the número as `14 - [...]`.
 - **Formal evidence**: `PtLaw.Data.Ct.absent_77c758b3d2` (kernel-checked)
+  - The article has an alínea with this letter under another número; this says nothing about what the text meant: `PtLaw.Data.Ct.elsewhere_77c758b3d2` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código do Trabalho art. 285.º n.º 14 cites 'alínea m) do n.º 1 do artigo 3.º'. Printed so in Lei n.º 18/2021; Lei n.º 13/2023 prints the número as unchanged. Art. 3.º n.º 1 has no alíneas; the list with an alínea m) is in n.º 3.
 
 ### 5. Artigo 72.º, n.º 18, alínea a) (CIRS)
@@ -125,6 +127,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **As published**: citing words found in [Código do IRS](https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085); [Lei n.º 82/2023](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042) prints the número as `18 - [...]`; [Lei n.º 56/2023](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692) prints the número as `18 - [...]`; [Lei n.º 21/2023](https://diariodarepublica.pt/dr/detalhe/lei/21-2023-213498830) prints the número as `18 - [...]`.
   - Target in [Código do IRS](https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085): repeal clause: "a) Os n.os 8 e 12 do artigo 2.º, os n.os 7 e 9 do artigo 5.º, a alínea c) do n.º 6 do artigo 10.º, o n.º 1 do artigo 14.º, os n.os 9, 11, 12 e 13 do artigo 28.º, o n.º 7 do artigo 31.º, os n.os 7 e 8 do artigo 33.º, o n.º 5 do artigo 53.º, os n.os 2, 3, 5 e 6 "
 - **Formal evidence**: `PtLaw.Data.Cirs.absent_8bd43ffcb1` (kernel-checked)
+  - The article has an alínea with this letter under another número; this says nothing about what the text meant: `PtLaw.Data.Cirs.elsewhere_8bd43ffcb1` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): CIRS art. 72.º n.º 18 a) cites 'alínea b) do n.º 12 do artigo anterior'. The sentence was n.º 12 a) in the republication by Lei n.º 82-E/2014 and has only been renumbered since (Lei n.º 2/2020: '18 - (Anterior n.º 17.)'; Lei n.º 12/2022: 'a) [Anterior alínea a) do n.º 17.]'). In 2014, art. 71.º n.º 12 was the 35 % withholding rule with alíneas a) to c); Lei n.º 71/2018 moved it to n.º 16 and Lei n.º 24-D/2022 to n.º 17. Today's art. 71.º n.º 12 has no alíneas.
 
 ### 6. Artigo 463.º, n.º 3 (CT)
@@ -136,6 +139,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Dates**: citing article 2009-02-12, target article 2009-02-12: citing article amended on or after the date of the target's current version.
 - **As published**: citing words found in [Código do Trabalho](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073).
 - **Formal evidence**: `PtLaw.Data.Ct.absent_9ed284142f` (kernel-checked)
+  - The article has an alínea with this letter under another número; this says nothing about what the text meant: `PtLaw.Data.Ct.elsewhere_9ed284142f` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código do Trabalho art. 463.º n.º 3 cites 'alínea e) do número anterior'. Printed so in Lei n.º 7/2009 and never amended. N.º 2 has no alíneas; alínea e) is in n.º 1 (n.º 2 itself says 'alínea e) do número anterior' correctly).
 
 ### 7. Artigo 17.º-A, n.º 6 (CIRS)

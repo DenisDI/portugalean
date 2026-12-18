@@ -20309,4 +20309,8 @@ theorem repealed_43b8a3639f : ∃ n ∈ tree.toList, n.key = ⟨1, 249, 0, 6, 0,
 theorem absent_51a6997ab0 : ∀ n ∈ tree.toList, n.key ≠ ⟨1, 1097, 0, 2, 5, 0, 0⟩ :=
   T.absent_of_statusOf? tree_wf (k := ⟨1, 1097, 0, 2, 5, 0, 0⟩) (by decide) (by decide +kernel)
 
+/-- The same article has an alínea with that letter under another número: `b1/art-1097/n-3/al-e` is one. -/
+theorem elsewhere_51a6997ab0 : tree.AlineaElsewhere ⟨1, 1097, 0, 2, 5, 0, 0⟩ :=
+  T.alinea_elsewhere_of_statusOf? tree_wf (w := ⟨1, 1097, 0, 3, 5, 0, 0⟩) (s := .live) (by decide +kernel) (by decide)
+
 end PtLaw.Data.Cpc
