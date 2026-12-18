@@ -150,6 +150,32 @@ pattern removes all of its kind at once.
 3. `make test`, then `make offline`; read every reference that moved into or out of
    `target_missing` and `resolved_revoked`.
 
+`make offline` covers the nine codes. To see what a rule moves in every consolidated act,
+without DRE and in about ten minutes, resolve the dataset of the release
+[`data-2026-12-10`](https://github.com/microchipgnu/portugalean/releases/tag/data-2026-12-10)
+twice, in two copies outside your checkout, and compare:
+
+```
+gh release download data-2026-12-10 --pattern snapshot-2026-12-10.tar   # 181 MB; SHA256SUMS is beside it
+for rev in main my-rule; do                                              # my-rule: your branch
+  mkdir ../ptlaw-$rev && git archive $rev | tar -x -C ../ptlaw-$rev
+  tar -xf snapshot-2026-12-10.tar -C ../ptlaw-$rev/datasets
+  (cd ../ptlaw-$rev && python3 -m ptlaw import --as-of 2026-12-10 && python3 -m ptlaw references)
+done
+sqlite3 ../ptlaw-my-rule/build/ptlaw.sqlite "ATTACH '../ptlaw-main/build/ptlaw.sqlite' AS base;
+  SELECT 'was', status, count(*) FROM base.reference WHERE uid NOT IN (SELECT uid FROM main.reference) GROUP BY status;
+  SELECT 'is', status, count(*) FROM main.reference WHERE uid NOT IN (SELECT uid FROM base.reference) GROUP BY status;
+  SELECT status, 'F-' || uid, source_id, quote FROM base.reference WHERE uid NOT IN (SELECT uid FROM main.reference);"
+```
+
+The uid of a reference changes when its reading does, so the first two queries count what
+moved, by the status it had and the status it has, and the third lists it: read every line.
+The candidates of the board are the references `main` gives the statuses `target_missing`,
+`resolved_revoked` and `resolved_suspended`; `F-` and the uid is the id on the card, so the
+readings of what leaves are in `datasets/reviews/contributed/`. `python -m ptlaw diff` on the
+two databases is made for two days: it lists one candidate for each citing sentence, and not
+the references whose reading changed.
+
 The whole corpus is rebuilt with `make full` after `python3 -m ptlaw fetch --all` (about
 three hours at one request per second; the Lean build then takes a few minutes). If you
 already have an exported full snapshot (created with `make full-export`), `make full-offline`
