@@ -1,0 +1,15 @@
+{
+  "finding": "F-0886dd64d7",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "No anexo ao Despacho Normativo n.º 3/2026, o artigo 45.º, n.º 6, identifica alunos internos por uma alínea c) do artigo 19.º, n.º 6. Este n.º 6 identifica os alunos internos, mas não se subdivide em alíneas: remete ele próprio para a alínea c) do n.º 5, que trata das faltas à primeira fase. A redação publicada e a consolidação coincidem neste ponto.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-18",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2026-1055938294"
+  ]
+}

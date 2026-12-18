@@ -1,0 +1,15 @@
+{
+  "finding": "F-057bb2a5a9",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "A alínea e) do artigo 4.º, n.º 1, do Decreto-Lei n.º 40-A/2026 remete para um número anterior, embora o artigo comece no n.º 1. A alínea d) do mesmo número contém a autorização setorial relativa aos reforços orçamentais que a alínea e) delimita. A redação publicada permanece na consolidação consultada; o prazo de vigência de um ano previsto no artigo 29.º, n.º 2, ainda não tinha decorrido no snapshot.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-18",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-2026-1050874165"
+  ]
+}
