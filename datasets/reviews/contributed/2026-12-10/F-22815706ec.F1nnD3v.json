@@ -1,0 +1,18 @@
+{
+ "finding": "F-22815706ec",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE: a norma que cita também está revogada. O Decreto-Lei n.º 69/2023, artigo 54.º, alínea a), revogou o Decreto-Lei n.º 306/2007. O artigo 55.º, n.º 2, só adia a revogação para 1 de janeiro de 2028 quanto ao artigo 14.º-A e às alíneas m), n), o) e p) do n.º 2 do artigo 31.º. A alínea c) do n.º 3 do artigo 31.º, que cita o n.º 7 do artigo 19.º, não foi ressalvada e caiu com o alvo. O DRE apresenta todo o artigo 31.º como vigente. A corrigir no DRE: o estado do artigo 31.º, de que só subsistem aquelas quatro alíneas.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-2007-640931",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+ ]
+}

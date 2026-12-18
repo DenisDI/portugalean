@@ -1,0 +1,16 @@
+{
+ "finding": "F-c5204d55d3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 58/2018, artigo 14.º, n.º 3: isenta de taxas a revalidação do registo de operadores «prevista no n.º 1 do artigo 11.º». O Decreto-Lei n.º 87/2021, artigo 23.º, n.º 1, revogou o artigo 11.º e deixou o artigo 14.º como estava. Não há cláusula que redirecione a remissão, e a norma transitória (artigo 22.º) não trata da revalidação do registo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2018-115740753",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2021-173109815"
+ ]
+}

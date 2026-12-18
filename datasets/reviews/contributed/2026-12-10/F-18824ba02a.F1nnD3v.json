@@ -1,0 +1,17 @@
+{
+ "finding": "F-18824ba02a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem, de forma. Na Portaria n.º 220-A/2008, o artigo 7.º, n.º 3, refere as formas de entrega da oposição «previstas nas alíneas b) a d) do número anterior», mas o n.º 2 não tem alíneas. As formas de entrega estão no n.º 1. O PDF do Diário da República imprime o mesmo texto. A Portaria n.º 267/2018 só altera os artigos 6.º, 13.º e 14.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/220-a-2008-482157",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035",
+  "https://files.diariodarepublica.pt/1s/2008/03/04501/0000200005.pdf"
+ ]
+}

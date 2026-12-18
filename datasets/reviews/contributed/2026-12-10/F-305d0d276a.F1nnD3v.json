@@ -1,0 +1,18 @@
+{
+ "finding": "F-305d0d276a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE: a norma que cita também está revogada. O Decreto Legislativo Regional n.º 26/2015/A, artigo 3.º, revogou ao mesmo tempo os n.os 4 a 6 do artigo 30.º e os n.os 4 e 5 do artigo 37.º do Decreto Legislativo Regional n.º 41/2008/A. As republicações anexas aos Decretos Legislativos Regionais n.os 26/2015/A, 27/2023/A e 15/2025/A dão os n.os 4 e 5 do artigo 37.º como revogados. O texto consolidado continua a mostrá-los. A corrigir no DRE: o estado desses dois números.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2008-453266",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2023-215716637",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953"
+ ]
+}

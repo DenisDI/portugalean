@@ -1,0 +1,18 @@
+{
+ "finding": "F-b2041e3588",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem. A Lei n.º 41/2015, de 3 de junho, artigo 9.º, n.º 9, remete a reabilitação para os artigos 15.º e 16.º da Lei n.º 57/98. Essa lei já tinha sido revogada pela Lei n.º 37/2015, de 5 de maio, artigo 46.º, n.º 1, sem cláusula que converta as remissões. O cancelamento de decisões no registo criminal está agora nos artigos 11.º e 12.º da Lei n.º 37/2015. A Lei n.º 25/2018 só altera o anexo I da Lei n.º 41/2015.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968",
+  "https://diariodarepublica.pt/dr/detalhe/lei/57-1998-437236",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147",
+  "https://diariodarepublica.pt/dr/detalhe/lei/25-2018-115501070"
+ ]
+}

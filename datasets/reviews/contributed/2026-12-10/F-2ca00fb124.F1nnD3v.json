@@ -1,0 +1,18 @@
+{
+ "finding": "F-2ca00fb124",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE: a norma que cita também está revogada. O artigo 20.º está no anexo A do Decreto Regulamentar Regional n.º 7/2018/M, e o Decreto Regulamentar Regional n.º 6/2020/M, artigo 32.º, revogou esse anexo. A nova orgânica trata do Gabinete de Gestão da Loja do Cidadão no artigo 21.º e já não cita o artigo 3.º do Decreto Legislativo Regional n.º 8/2003/M para o cargo de diretor. Este decreto só foi revogado mais tarde, pelo Decreto Legislativo Regional n.º 15/2022/M, artigo 22.º, alínea a), que também extinguiu o Gabinete (artigo 17.º). A corrigir no DRE: o estado do anexo A.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2018-115288238",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2020-128114253",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2003-541857",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2022-186771210"
+ ]
+}

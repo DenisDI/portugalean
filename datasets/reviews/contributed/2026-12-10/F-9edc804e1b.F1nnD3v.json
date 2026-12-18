@@ -1,0 +1,18 @@
+{
+ "finding": "F-9edc804e1b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Ato de aplicação limitada no tempo. A Portaria n.º 195/2012 aprova o regulamento do concurso nacional de acesso apenas para o ano letivo de 2012-2013, e o artigo 52.º trata das vagas sobrantes desse concurso. O n.º 4 do artigo 18.º do Decreto-Lei n.º 64/2006 estava então em vigor. Só foi revogado pelo Decreto-Lei n.º 113/2014, artigo 27.º, alínea b), que se aplica a partir de 2014-2015 (artigo 28.º, n.º 2). A Portaria n.º 274-A/2012 só adita o artigo 9.º-A, sobre vagas adicionais.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/195-2012-178850",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/274-a-2012-265349"
+ ]
+}

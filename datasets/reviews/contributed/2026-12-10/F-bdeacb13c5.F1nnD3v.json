@@ -1,0 +1,19 @@
+{
+ "finding": "F-bdeacb13c5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem, de forma. Na Lei n.º 54/2005, o artigo 15.º, n.º 5, alínea b), na redação da Lei n.º 34/2014, cita a «alínea a) do n.º 1 do artigo 5.º», mas o artigo 5.º tem um corpo único, com alíneas e sem números. Devia dizer «alínea a) do artigo 5.º». O PDF da Lei n.º 34/2014 imprime o mesmo texto e a republicação anexa à Lei n.º 31/2016 mantém os dois artigos assim. A Declaração de Rectificação n.º 4/2006 só corrige o artigo 13.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983",
+  "https://diariodarepublica.pt/dr/detalhe/lei/34-2014-25676901",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2016-75170439",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-2006-533644",
+  "https://files.diariodarepublica.pt/1s/2014/06/11600/0315803160.pdf"
+ ]
+}

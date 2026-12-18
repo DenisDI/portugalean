@@ -1,0 +1,16 @@
+{
+ "finding": "F-59b642223b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem, de forma. No Despacho n.º 8772/2026 (Município de São Pedro do Sul), anexo I, o artigo 4.º fala das unidades orgânicas «definidas no número anterior», mas tem um corpo único, sem números. As unidades orgânicas estão no artigo 3.º do mesmo anexo, pelo que devia dizer «artigo anterior». O PDF do Diário da República imprime o mesmo texto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/despacho/8772-2026-1146131382",
+  "https://files.diariodarepublica.pt/2s/2026/07/132000000/0034400373.pdf"
+ ]
+}

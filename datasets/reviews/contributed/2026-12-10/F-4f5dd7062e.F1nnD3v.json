@@ -1,0 +1,17 @@
+{
+ "finding": "F-4f5dd7062e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Leitura errada, causada pela consolidação do DRE. A Portaria n.º 334/84 não tem artigos: está dividida em números («1.º», «2.º», «3.º»). No n.º 3.º, as condições gerais «referidas nas alíneas a), b) e c) do número anterior» são as do n.º 2.º, que tem as alíneas a) a d). O PDF do Diário da República confirma a numeração. O DRE chama «Artigo» a cada número, o que faz parecer que a remissão falha. A Portaria n.º 900/85 não altera os n.os 2.º e 3.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/900-1985-170495",
+  "https://files.diariodarepublica.pt/1s/1984/06/12900/17651770.pdf"
+ ]
+}
