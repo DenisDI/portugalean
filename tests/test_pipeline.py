@@ -126,6 +126,65 @@ class Pipeline(unittest.TestCase):
         ref = self.ws.reference("b1/art-463/n-3", "alínea e) do número anterior")
         self.assertEqual((ref["status"], ref["confidence"], ref["target_numero"], ref["target_alinea"]), (M.TARGET_MISSING, "high", "2", "e"))
 
+    def test_annex_citing_the_decree_law(self):
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+        article = dict(corpus.prov[f"{CC}#b1/art-1937"], path="Diploma > Anexo I > Artigo 2.º")
+
+        def read(text):
+            ctx = ArticleContext(corpus, dict(article, text=text))
+            return resolve_citation(ctx, 0)[0][0]
+
+        # DL 240/2004, annex I, art. 2.º. Both bodies have art. 5.º, but only
+        # the decree has n.º 4 and its alínea b). It refers back to this annex.
+        main, local = f"{CC}#b0/art-5", f"{CC}#b1/art-5"
+        corpus.prov[local] = dict(article, id=local, designation="5")
+        corpus.prov[main] = dict(article, id=main, body=0, designation="5", path="Diploma > Artigo 5.º",
+                                 text="sendo calculados de acordo com o disposto nos artigos 2.º e 3.º do anexo I:")
+        corpus.prov[main + "/n-4"] = {"status": "in_force"}
+        rate = "I representa a taxa de juro a que se refere a alínea b) do n.º 4 do artigo 5.º do presente diploma;"
+        self.assertEqual(read(rate).status, M.TARGET_MISSING)  # the whole address must exist
+        corpus.prov[main + "/n-4/al-b"] = {"status": "in_force"}
+        ref = read(rate)
+        self.assertEqual((ref.status, ref.body, ref.alinea, ref.target_id), (M.RESOLVED, 0, "b", main + "/n-4/al-b"))
+        yearly = "a soma dos montantes anuais previstos no n.º 4 do artigo 5.º do presente diploma"
+        self.assertEqual(read(yearly).target_id, main + "/n-4")
+
+        # A reference to a different annex does not settle what "diploma" means.
+        for text in ("de acordo com a definição do anexo III;", "do anexo I da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho"):
+            corpus.prov[main]["text"] = text
+            self.assertEqual(read(rate).status, M.AMBIGUOUS, text)
+        corpus.prov[local + "/n-4"] = {"status": "in_force"}
+        corpus.prov[local + "/n-4/al-b"] = {"status": "in_force"}
+        self.assertEqual(read(rate).target_id, local + "/n-4/al-b")
+
+        # DL 103/2023, annex I, art. 36.º, n.º 5 names the decree-law itself.
+        pay = "a remuneração base dos trabalhadores médicos que segue o regime previsto no n.º 2 do artigo 4.º do presente decreto-lei."
+        corpus.prov[f"{CC}#b1/art-4"] = dict(article, id=f"{CC}#b1/art-4", designation="4")
+        corpus.prov[f"{CC}#b0/art-4"] = dict(corpus.prov[main], id=f"{CC}#b0/art-4", designation="4", path="Diploma > Artigo 4.º")
+        corpus.prov[f"{CC}#b0/art-4/n-2"] = {"status": "in_force"}
+        self.assertEqual(read(pay).target_id, f"{CC}#b0/art-4/n-2")
+        # A reprint speaks of the act reprinted, even when the corpus has
+        # no corresponding article in today's version of that act.
+        corpus.reprints[(CC, 1)] = CT
+        self.assertEqual(read(pay).status, M.TARGET_MISSING)
+        article["designation"] = "285"
+        self.assertEqual(read(pay).status, M.HISTORICAL)
+
+    def test_annex_citing_an_unindexed_article_of_the_decree_law(self):
+        # DL 61/2013, annex I, art. 1.º, n.º 7. DRE gives 6.º-D an Identificacao but no label.
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        conn.execute("INSERT INTO provision (id, instrument_id, kind, body, label, dre_identificacao, ord, "
+                     "level, status, provenance, content_hash) VALUES (?, ?, 'artigo', 0, '', '6.º-D', 1, "
+                     "1, 'in_force', 'dre:fragment', '')", (f"{CC}#frag-1129649975", CC))
+        corpus = Corpus(conn)
+        article = dict(corpus.prov[f"{CC}#b1/art-1937"],
+                       text="sejam comunicadas pela instituição financeira reportante nos termos do artigo 6.º-D do presente decreto-lei.")
+        ref = resolve_citation(ArticleContext(corpus, article), 0)[0][0]
+        self.assertEqual((ref.status, ref.body, ref.target_id), (M.UNVERIFIABLE, 0, None))
+
     def test_alinea_cited_in_the_wrong_numero(self):
         ref = self.ws.reference("b1/art-285/n-14", "alínea m) do n.º 1 do artigo 3.º")
         self.assertEqual((ref["status"], ref["target_id"]), (M.TARGET_MISSING, f"{CT}#b1/art-3"))

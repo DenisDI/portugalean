@@ -88,6 +88,13 @@ Rules that keep false positives out, each found by reading real cases:
   In Decreto-Lei n.º 157/2019, art. 10.º, “n.º 3 da Resolução do Conselho de Ministros
   n.º 13-A/2013” stays ambiguous even though art. 10.º has a n.º 3. An article explicitly
   shared by several números still anchors the whole list.
+- **An annex with its own articles may cite the decree-law.** In Decreto-Lei n.º 240/2004,
+  anexo I, art. 2.º, `n.º 4 do artigo 5.º do presente diploma` is in the decree: art. 5.º of
+  the annex has no números. The decree is tried only when the annex lacks the provision, and
+  it must have the whole citation in force. `Presente diploma` may also mean the annex, so the
+  decree's article must refer back to that annex; if it does not, the reference is
+  `ambiguous`. An article that DRE identifies without a label (Decreto-Lei n.º 61/2013,
+  art. 6.º-D) gives `unverifiable_structure`.
 - **Quoted text is not the law speaking.** Citations inside «…» (amending text quoted by an
   approving law) are `unsupported`. So is what follows an article heading printed inside an
   article, which is the new wording of another act given without quotation marks (`Artigo
