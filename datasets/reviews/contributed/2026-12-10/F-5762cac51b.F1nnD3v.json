@@ -2,7 +2,7 @@
   "finding": "F-5762cac51b",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "O artigo 8.º, n.º 1, da Lei n.º 53/2015 condiciona a admissão de sócios não profissionais ao cumprimento dos n.os 2 e 3 do artigo 9.º. O artigo 7.º, alínea b), da Lei n.º 12/2023 revogou o n.º 2, que reservava aos sócios profissionais a maioria do capital com direito de voto ou dos votos. A ressalva do artigo 5.º, n.º 6, respeita aos atos próprios das profissões. A remissão para a maioria de votos ficou sem objeto, embora subsista a exigência do n.º 3 quanto à gerência ou administração.",
+  "note": "O artigo 8.º, n.º 1, da Lei n.º 53/2015 condiciona a admissão de sócios não profissionais ao cumprimento dos n.os 2 e 3 do artigo 9.º. O artigo 7.º, alínea b), da Lei n.º 12/2023 revogou o n.º 2, que reservava aos sócios profissionais a maioria do capital com direito de voto ou dos votos. A ressalva do artigo 5.º, n.º 6, respeita aos atos próprios das profissões. O artigo 5.º da Lei n.º 64/2023 dá às sociedades existentes um prazo para se adaptarem às novas regras, sem repor aquela maioria. A remissão para a maioria de votos ficou sem objeto, embora subsista a exigência do n.º 3 quanto à gerência ou administração.",
   "reviewer": {
     "github": "F1nnD3v",
     "kind": "ai_agent",
@@ -11,6 +11,7 @@
   "date": "2026-12-19",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/lei/53-2015-67458279",
-    "https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785"
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-2023-224461523"
   ]
 }
