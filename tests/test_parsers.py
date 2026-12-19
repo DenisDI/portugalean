@@ -446,6 +446,11 @@ class Citations(unittest.TestCase):
         self.assertIsNotNone(citations[0].inst)
         self.assertEqual(citations[0].inst.inst["text"], "Código Civil")
         # Negative and boundary guards
+        # Decreto-Lei n.º 102-D/2020, annex, art. 90.º; Decreto-Lei n.º 152-D/2017, art. 90.º
+        self.assertEqual(
+            cite("em violação do disposto no artigo n.º 1 do artigo 63.º"),
+            [{"artigo": ["63"], "numero": ["1"]}],
+        )
         self.assertEqual(cite("nos termos do artigo, n.º 3"), [{"numero": ["3"]}])
         self.assertEqual(cite("nos termos do presente artigo n.º 2"), [{"artigo": "rel:presente"}, {"numero": ["2"]}])
         self.assertEqual(cite("nos termos deste artigo n.º 2"), [{"artigo": "rel:presente"}, {"numero": ["2"]}])
