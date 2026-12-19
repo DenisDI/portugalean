@@ -703,7 +703,12 @@ _OWNER = (
 # n.º 254/2017, art. 1.º, n.º 1; "alíneas a) e b) do parágrafo 316 das mesmas Orientações",
 # Portaria n.º 402/2015, art. 4.º, n.º 1) and technical standards ("n.º 6 da norma EN611,
 # parte 2", Decreto-Lei n.º 133/2006, art. 3.º, n.º 2).
-_PONTO_OWNER = rf"(?i:pontos?|parágrafos?)\s+\d+(?:\.\d+)*\s+(?i:d[oa]s?)\s+(?:{_OWNER}|{_REF_ADJ}[A-ZÀ-Ý][\wÀ-ÿ-]+)"
+# Exclude "anexo(s)" so a local annex citation ("n.º 1 do ponto 2 do Anexo I") stays
+# ambiguous via pipeline._TABLE instead of being forced into EXTERNAL_NAMED.
+_PONTO_OWNER = (
+    rf"(?i:pontos?|parágrafos?)\s+\d+(?:\.\d+)*\s+(?i:d[oa]s?)\s+"
+    rf"(?!{_REF_ADJ}(?i:anexos?)\b)(?:{_OWNER}|{_REF_ADJ}[A-ZÀ-Ý][\wÀ-ÿ-]+)"
+)
 _NORMA_OWNER = r"(?i:normas?)\s+(?-i:[A-Z]{2,})(?:\s*-\s*|\s+)?\d+"
 _TAIL = re.compile(
     rf"\s+(?:(?i:amb[oa]s|tod[oa]s)\s+)?(?i:d[oa]s?)\s+(?P<what>(?:{_OWNER}|{_PONTO_OWNER}|{_NORMA_OWNER}|[A-ZÀ-Ý][\wÀ-ÿ-]+)[^,;.:()«»\n<]{{0,70}})"

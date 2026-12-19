@@ -436,9 +436,11 @@ class Citations(unittest.TestCase):
             tails_for("marcados em conformidade com o n.º 6 da norma EN611, parte 2, de modo permanente"),
             ["norma EN611"],
         )
-        # Negative guards: self-references, lower-case standard codes, prose, and bare points.
+        # Negative guards: self-references, local annexes, lower-case standard codes, prose, and bare points.
         for text in (
             "previsto na alínea a) do ponto 2 do presente diploma",
+            "nos termos do n.º 1 do ponto 2 do Anexo I",
+            "nos termos da alínea a) do ponto 2 do referido anexo",
             "nos termos do n.º 6 da norma de 2020",
             "nos termos do n.º 6 da norma en611",
             "nos termos do n.º 1 do ponto de vista da Administração",
