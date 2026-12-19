@@ -1,0 +1,18 @@
+{
+  "finding": "F-011c7ba9c5",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Citing act repealed as a whole (DRE consolidation still presents it as in force). Although Decreto-Lei n.º 54/2007 left Artigo 14.º, n.º 1, alínea c) and Artigo 33.º, n.º 3, alínea b) substantively intact and Decreto-Lei n.º 163/2013 (Artigo 8.º) expressly repealed Artigo 14.º (along with Artigo 12.º, n.º 1, alínea f) and Artigo 15.º) while leaving Artigo 33.º on the books between 2013-12-07 and 2018-06-05 (saving BEI-funded grant cases approved up to 2013-12-07 in Artigo 6.º, n.º 1 and Artigo 7.º), Decreto-Lei n.º 37/2018 (4 June 2018, effective 2018-06-05 under Artigo 87.º) subsequently repealed Decreto-Lei n.º 135/2004 as a whole ('na sua redação atual', Artigo 85.º, n.º 1, alínea b)) as well as Decreto-Lei n.º 163/2013 (alínea c)). Under Artigo 85.º, n.º 2, existing 'acordos gerais de adesão' and 'acordos de colaboração' lapsed five years after entry into force (2023-06-05, prior to the 2026-12-10 snapshot), 'sem prejuízo da possibilidade de conversão total ou parcial dos mesmos para o 1.º Direito' where eligible. Caveat: Artigo 86.º applies DL 37/2018 to support applications submitted after its entry into force (so residual disputes under pre-2018 contracts could still invoke the prior regime), and post-2018 amendments to DL 37/2018 were not checked to confirm whether the five-year deadline in Artigo 85.º, n.º 2 was later extended.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2004-281201",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2007-518445",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2013-484123",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2018-115440317"
+  ]
+}

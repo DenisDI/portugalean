@@ -1,0 +1,18 @@
+{
+  "finding": "F-07ee94a875",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Confirmed in the acts as published. Decreto-Lei n.º 42-A/2016, artigo 16.º (effective 2017-01-01 per artigo 23.º), amended artigo 5.º, n.º 1, alínea b), of Decreto-Lei n.º 108/2007 to allocate '20 %, ao Fundo de Eficiência Energética, previsto no artigo 68.º do Decreto-Lei n.º 172/2006, de 23 de agosto'. That citation was live when enacted: Decreto-Lei n.º 215-B/2012, artigo 15.º, n.º 1, had repealed only n.os 2 to 6 of artigo 68.º, leaving n.º 8 ('afetas a um fundo de eficiência energética') in force, and Decreto-Lei n.º 76/2019, artigo 2.º, kept it in force while renumbering it to n.º 9. However, Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), expressly repealed Decreto-Lei n.º 172/2006 'na sua redação atual' (effective 2022-01-15 per artigo 307.º), with no redirect clause. Moreover, DL 15/2022, artigo 275.º, n.º 4, replaces the fee-revenue earmarking by allowing State revenues from administrative fees to be consigned to the Fundo Ambiental instead of a 'fundo de eficiência energética'. Artigo 306.º saves only implementing regulations ('A regulamentação vigente') insofar as they do not contradict DL 15/2022, not artigo 68.º of DL 172/2006 itself.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

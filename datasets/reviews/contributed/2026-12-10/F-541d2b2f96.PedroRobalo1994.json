@@ -1,0 +1,16 @@
+{
+  "finding": "F-541d2b2f96",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Citation printed in an annexed revision/republication of another act (Código do IRS, approved by Decreto-Lei n.º 442-A/88) inside Decreto-Lei n.º 198/2001 (artigo 1.º), which has been superseded. Although the 2001 wording of artigo 10.º, n.º 9, alínea a) genuinely contained a dangling 'alínea anterior' (there is no previous alínea in n.º 9), per CONTRIBUTING.md a defect in a republication annex is decided in the republished act itself, and a later republication may have replaced it. Lei n.º 82-E/2014 (artigos 2.º, 3.º, and 18.º, effective 1 January 2015 per artigos 17.º, n.º 1 and 19.º) replaced artigo 10.º, n.º 9 with merger/demerger neutrality rules, added artigo 10.º-A for loss of Portuguese tax residence, and republished the Código do IRS in annex, eliminating the dangling 'alínea anterior' reference.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085"
+  ]
+}

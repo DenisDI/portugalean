@@ -1,0 +1,16 @@
+{
+  "finding": "F-06c012267f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In the Estatuto dos Funcionários Parlamentares (EFP), annexed to Lei n.º 23/2011, Artigo 18.º, n.º 2 cites 'no artigo anterior', referring to Artigo 17.º ('Consolidação da mobilidade interna'). Lei n.º 73-C/2025 (effective 2026-01-01, Artigo 8.º) explicitly repeals Artigo 17.º (and Artigo 16.º) in Artigo 7.º, does not list Artigo 18.º among the articles amended in Artigo 2.º, includes no republication of the EFP (its Anexo only amends Anexo II), and moves consolidation of 'mobilidade intercarreiras' to the newly added Artigo 15.º-B, n.º 2 (Artigo 4.º). Its transitional clause (Artigo 6.º) covers only ongoing estágios (>= 12 months) and n.º 6 of Artigo 56.º (férias), with no saving or redirect clause for Artigo 17.º or Artigo 18.º, n.º 2. Note that Lei n.º 73-C/2025 reflects intermediate EFP amendments between 2011 and 2025 (e.g., n.º 7 and former n.º 8 of Artigo 15.º, and Artigo 26.º-A) that were not consulted, and DRE marks Artigo 18.º with article_version '2025-12-31' although Lei n.º 73-C/2025 did not amend it.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/23-2011-287780",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-c-2025-993605848"
+  ]
+}

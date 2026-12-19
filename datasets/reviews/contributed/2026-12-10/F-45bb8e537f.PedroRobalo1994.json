@@ -1,0 +1,18 @@
+{
+  "finding": "F-45bb8e537f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Drafting error (off-by-one cross-reference) in Lei Orgânica n.º 4/2000 (Regime jurídico do referendo local). Artigo 85.º, n.º 1 refers to 'a declaração prevista no n.º 2 do artigo 36.º', but artigo 36.º ('Incapacidades') has no n.º 2 — it is a single-paragraph list of alíneas a)-c) concerning electoral incapacities. The intended target is n.º 2 do artigo 37.º ('que declarem pretender tomar posição sobre as questões submetidas ao eleitorado'), which artigo 38.º correctly cites as 'da declaração prevista no n.º 2 do artigo anterior'. None of the amending acts touches artigo 85.º or adds a n.º 2 to artigo 36.º: Lei Orgânica n.º 3/2010 (artigos 10.º and 11.º) amends only artigos 102.º and 118.º-120.º and adds artigos 120.º-A and 120.º-B; Lei Orgânica n.º 1/2011 (artigo 12.º) amends only artigos 67.º, 75.º, 78.º, 93.º-95.º, 112.º, and 135.º; and Lei Orgânica n.º 3/2018 (artigo 7.º and artigo 10.º, alínea e)) amends only artigo 36.º within Lei Orgânica n.º 4/2000 (revoking alínea a) and amending alínea b), taking effect upon entry into force of Lei n.º 49/2018 per artigo 11.º, n.º 3), confirming artigo 36.º still has no n.º 2.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2000-330217",
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947",
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220",
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196"
+  ]
+}

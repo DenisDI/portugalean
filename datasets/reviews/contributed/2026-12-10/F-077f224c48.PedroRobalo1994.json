@@ -1,0 +1,17 @@
+{
+  "finding": "F-077f224c48",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In the Código de Processo do Trabalho (CPT), approved by Decreto-Lei n.º 480/99 and republished by Decreto-Lei n.º 295/2009 and Lei n.º 107/2019, Artigo 146.º, n.º 3 cites 'no número seguinte', referring to n.º 4. Both the 1999 text and the 2009 republication printed n.º 4 as 'A instrução, discussão e julgamento incumbem sempre ao tribunal singular.' Lei n.º 107/2019 abolished the collective court in labour proceedings (amending Artigo 68.º, n.º 1 to make trial by tribunal singular the universal rule and repealing Artigo 68.º, n.os 3–5 and Artigo 69.º) and expressly repealed Artigo 146.º, n.º 4 (along with the identical Artigo 151.º, n.º 2) in Artigo 7.º, alínea a), leaving n.º 3 unamended above '4 - (Revogado.)'. Neither transitional rule in Lei n.º 107/2019 Artigo 5.º keeps Artigo 146.º, n.º 4 alive: n.º 2 preserves trials by tribunal coletivo only in pending actions where collective-court intervention had already been admitted (the opposite of n.º 4, which barred collective courts), and n.º 3 concerns appeals.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/480-1999-683065",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731",
+    "https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902"
+  ]
+}

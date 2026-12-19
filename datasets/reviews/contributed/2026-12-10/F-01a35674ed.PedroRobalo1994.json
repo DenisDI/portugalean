@@ -1,0 +1,16 @@
+{
+  "finding": "F-01a35674ed",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Confirmed repealed-target reference. Decreto-Lei n.º 265/72 (Regulamento Geral das Capitanias), Artigo 158.º, n.º 5 requires checking during construction inspections 'as alterações, modificações e instalações para fins de defesa de que trata o artigo 53.º'. Artigo 11.º of Decreto-Lei n.º 150/88 (28 April 1988; effective 30 days after publication under Artigo 12.º) expressly repeals 'os artigos 46.º, n.os 3 e 4, 49.º, 50.º, n.º 1, e 53.º do Regulamento Geral das Capitanias, aprovado pelo Decreto-Lei n.º 265/72, de 31 de Julho', with no redirect clause and no transitional saving keeping Artigo 53.º alive. Artigo 158.º, n.º 5 was not expressly repealed by DL 150/88 (though Artigo 11.º ends with a general repugnancy clause) and remains in force in DRE as version 1972-07-31. Caveat: later ship-inspection regimes were not checked for tacit repeal of Artigo 158.º.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-1988-285373"
+  ]
+}

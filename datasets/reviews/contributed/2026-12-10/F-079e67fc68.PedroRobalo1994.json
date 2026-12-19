@@ -1,0 +1,16 @@
+{
+  "finding": "F-079e67fc68",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 40/89 (seguro social voluntário), Artigo 46.º, n.º 1 cites 'n.º 1 do artigo anterior', i.e., Artigo 45.º, n.º 1 ('invalidez, a velhice e a morte'). Lei n.º 110/2009 (Código dos Regimes Contributivos), Artigo 5.º, n.º 1, alínea f), explicitly repeals '45.º, n.º 1, do Decreto-Lei n.º 40/89', while leaving Artigo 45.º, n.º 2 and Artigo 46.º in force. No redirect clause appears in Lei n.º 110/2009 sending references to Artigo 45.º, n.º 1 of DL 40/89 to the equivalent substantive rule in Artigo 172.º, n.º 1 of the new Code ('invalidez, velhice e morte'). Artigo 5.º, n.º 2 of Lei n.º 110/2009 saves only procedural provisions ('as disposições procedimentais') pending regulations, which does not keep the substantive scope rule of Artigo 45.º, n.º 1 alive.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1989-610416",
+    "https://diariodarepublica.pt/dr/detalhe/lei/110-2009-490249"
+  ]
+}
