@@ -1,0 +1,19 @@
+{
+  "finding": "F-6dab276269",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 5.º, n.º 3, do Decreto Regulamentar Regional n.º 8/2015/M refere a alínea b) do número anterior, mas a Direção Regional do Ordenamento do Território e Ambiente consta da alínea b) do n.º 1 e o n.º 2 é texto corrido. O lapso consta da publicação original. O artigo 23.º do Decreto Regulamentar Regional n.º 5/2020/M revogou essa orgânica, ressalvando temporariamente as atribuições no setor do mar. O artigo 16.º, n.º 4, do Decreto Regulamentar Regional n.º 8/2020/M limitou essa ressalva à entrada em vigor do diploma orgânico da Direção Regional do Mar, entretanto publicado como Decreto Regulamentar Regional n.º 25/2020/M.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2017-114344783",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2020-128113537",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2020-128277508",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2020-130829773"
+  ]
+}

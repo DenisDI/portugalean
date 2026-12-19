@@ -1,0 +1,23 @@
+{
+  "finding": "F-34222554b1",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 1.º, n.º 2, do Decreto-Lei n.º 28-B/2020, também na republicação de 2021, inclui no regime sancionatório os deveres do artigo 12.º do Decreto-Lei n.º 10-A/2020 sobre o acesso a estabelecimentos. O artigo 9.º, alínea a), do Decreto-Lei n.º 78-A/2021 revogou o n.º 1 e o artigo 2.º, n.º 1, alínea a), do Decreto-Lei n.º 66-A/2022 revogou o artigo 12.º. A Lei n.º 31/2023 revogou também o artigo 2.º da Lei n.º 1-A/2020, que incorporava o Decreto-Lei n.º 10-A/2020. O artigo 5.º, n.º 2, do Decreto-Lei n.º 66-A/2022 e o artigo 3.º, n.º 2, da Lei n.º 31/2023 salvaguardam efeitos futuros de factos anteriores. Fica em aberto o alcance dessa ressalva para infrações praticadas durante a vigência dos deveres.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2020-149220108",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+    "https://diariodarepublica.pt/dr/detalhe/lei/1-a-2020-130473088",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639"
+  ]
+}

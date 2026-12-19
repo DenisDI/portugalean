@@ -1,0 +1,20 @@
+{
+  "finding": "F-b7b507781a",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 4.º, n.º 2, do regulamento anexo à Portaria n.º 566/90 enumera as artes permitidas na baía de São Martinho do Porto. O artigo 53.º, n.º 4, do Decreto Regulamentar n.º 43/87 habilitava o regulamento local a impor esses condicionamentos. O artigo 52.º, alínea c), do Decreto-Lei n.º 73/2020 revogou o decreto regulamentar, mas o artigo 49.º, n.º 4, mantém até revisão a regulamentação aprovada ao seu abrigo. A lista consta da própria portaria e o artigo 23.º, n.º 2, do novo regime continua a confiar essa definição aos regulamentos locais.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/566-1990-572898",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/43-1987-420460",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao/1987-239634",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213"
+  ]
+}

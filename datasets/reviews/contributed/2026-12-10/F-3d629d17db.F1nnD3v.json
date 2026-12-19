@@ -1,0 +1,17 @@
+{
+  "finding": "F-3d629d17db",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O termo de aceitação do artigo 9.º, n.º 1, da Portaria n.º 102-A/2021 concretiza os deveres do artigo 5.º, n.º 5, do Decreto-Lei n.º 23-A/2021. Os artigos 7.º, n.º 1, e 9.º, n.º 2, da portaria previam pedidos até 31 de agosto de 2021 e deveres durante os três ou seis meses de concessão e nos 90 dias seguintes. O artigo 2.º, n.º 1, alínea www), do Decreto-Lei n.º 66-A/2022 revogou o diploma quando o prazo dos pedidos já terminara, e o artigo 5.º, n.º 2, salvaguardou efeitos futuros de factos anteriores.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+  ]
+}

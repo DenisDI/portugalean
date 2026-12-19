@@ -1,0 +1,20 @@
+{
+  "finding": "F-19e7700f65",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 5.º, n.os 2 e 3, da Portaria n.º 3-A/2014 mandava a APA calcular os acertos de emissões de 2013 a 2016 e de 2017 a 2020 e comunicá-los até 31 de maio de 2017 e de 2021, respetivamente. A subalínea iv) do artigo 17.º, n.º 3, alínea a), do Decreto-Lei n.º 38/2013 previa esses dois acertos. O artigo 2.º do Decreto-Lei n.º 10/2019 substituiu a alínea por uma percentagem fixa antes do segundo acerto. O Decreto-Lei n.º 12/2020 revogou o de 2013 no artigo 47.º, alínea a), e manteve transitoriamente as portarias no artigo 46.º, n.º 5. Ambos os prazos de comunicação já decorreram.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2019-117919457",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-2014-572147"
+  ]
+}

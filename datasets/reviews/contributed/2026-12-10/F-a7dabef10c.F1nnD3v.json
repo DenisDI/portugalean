@@ -1,0 +1,19 @@
+{
+  "finding": "F-a7dabef10c",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O § 3.º do artigo 83.º do Código Administrativo prevê recurso para o governador civil de decisões tomadas por sua delegação pelas autoridades policiais indicadas no § 1.º do artigo 80.º. O artigo 114.º, n.º 1, da Lei n.º 79/77 revogou os artigos 66.º a 82.º e 84.º a 98.º, deixando de fora o 83.º, mas o n.º 3 revogou também as disposições contrárias à lei. O artigo 16.º da Lei Orgânica n.º 1/2011 e o artigo 38.º, n.º 1, do Decreto-Lei n.º 114/2011 transferiram competências residuais dos governadores civis para o membro do Governo responsável pela administração interna. É duvidoso que subsista o recurso assente naquela delegação.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31095-1940-158453",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818",
+    "https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277",
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221"
+  ]
+}

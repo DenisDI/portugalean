@@ -1,0 +1,18 @@
+{
+  "finding": "F-ce5130752b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 7.º do Decreto-Lei n.º 129/98 equipara o serviço prestado no GEPMJ com classificação de pelo menos Bom ao estágio exigido pelo artigo 112.º, n.º 1, do Decreto Regulamentar n.º 55/80. O artigo 64.º, alínea b), do Decreto-Lei n.º 92/90 já revogara essa exigência, mas o artigo 61.º mantinha as regras antigas enquanto faltassem candidatos aprovados pelo novo regime. A remissão explica por que se podia contar o estágio durante essa transição. O artigo 48.º, alínea b), do Decreto-Lei n.º 115/2018 revogou entretanto o regime transitório.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1998-522842",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/55-1980-462214",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "finding": "F-b7bbab2bfd",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 10.º, n.º 1, da Portaria n.º 207-A/2017 fazia depender a ajuda da entrega para destilação prevista no artigo 4.º, n.º 1. Os artigos 9.º e 10.º da Portaria n.º 134/2023 revogaram os artigos 2.º a 8.º com efeitos a 1 de agosto de 2023. Por força do artigo 16.º da Portaria n.º 236/2023, nessa data passou a aplicar-se ao apoio do PEPAC o respetivo artigo 3.º, n.os 1 e 2, que fixa diretamente o prazo de entrega e o teor mínimo de álcool de 92 % vol. A referência pertence ao regime de apoio das campanhas anteriores.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/207-a-2017-107677706",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/82-a-2020-130893396",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/71-2021-160316761",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/134-2023-213069633",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/236-2023-216253494",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/384-2026-1161801441"
+  ]
+}

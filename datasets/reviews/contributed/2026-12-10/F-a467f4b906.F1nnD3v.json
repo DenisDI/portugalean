@@ -1,0 +1,22 @@
+{
+  "finding": "F-a467f4b906",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 217.º, n.os 1 e 2, da Lei n.º 82/2023 manteve até 30 de junho de 2024 a instrução simplificada dos pedidos com dispensa de visto, incluindo os do artigo 89.º, n.º 2, da Lei n.º 23/2007. O artigo 2.º do Decreto-Lei n.º 37-A/2024 revogou esse número em junho, mas o artigo 3.º, n.º 2, conservou a redação anterior para os procedimentos já iniciados. A remissão ainda servia esses pedidos até ao termo do procedimento simplificado.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042",
+    "https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814",
+    "https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2024-867842979",
+    "https://diariodarepublica.pt/dr/detalhe/lei/40-2024-895836361",
+    "https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426",
+    "https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170"
+  ]
+}

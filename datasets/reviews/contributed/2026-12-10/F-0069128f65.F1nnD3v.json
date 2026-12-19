@@ -1,0 +1,17 @@
+{
+  "finding": "F-0069128f65",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 4.º, n.º 1, do Decreto Legislativo Regional n.º 1/2012/M delimita os dirigentes que podiam receber o subsídio de Porto Santo, e o n.º 2 atribui expressamente natureza interpretativa a essa regra. O artigo 3.º fixava em 15 % o subsídio dos trabalhadores da Junta de Freguesia. O artigo 56.º, n.os 1 a 3, do Decreto Legislativo Regional n.º 17/2015/M substituiu esse regime e revogou os artigos 2.º e 3.º. O artigo 74.º do Decreto Legislativo Regional n.º 8/2025/M calcula o subsídio de 2026 a partir do regime de 2015. A remissão de 2012 identifica o regime que o legislador interpretou.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2012-553469",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2015-72991305",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451"
+  ]
+}

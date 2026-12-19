@@ -1,0 +1,20 @@
+{
+  "finding": "F-dc30105ced",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 57.º, n.º 1, do Decreto-Lei n.º 15/93, na redação do Decreto-Lei n.º 81/95, incluía na competência da Polícia Judiciária a investigação do crime do artigo 23.º. A Lei n.º 11/2004 revogou esse artigo e encaminhou para a própria lei as remissões para as normas revogadas, nos termos do artigo 55.º, n.os 1, alínea a), e 2. O artigo 53.º introduziu no Código Penal o artigo 368.º-A, que abrange o branqueamento de vantagens do tráfico de estupefacientes. Embora o artigo 7.º, n.º 3, alínea i), da Lei n.º 49/2008 repita a lista com o artigo 23.º, o n.º 2, alínea i), reserva à Polícia Judiciária a investigação do branqueamento.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-1995-223469",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-2004-210422",
+    "https://diariodarepublica.pt/dr/detalhe/lei/49-2008-453255",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2008-449407",
+    "https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178"
+  ]
+}

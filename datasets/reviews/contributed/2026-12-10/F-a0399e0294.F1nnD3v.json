@@ -1,0 +1,16 @@
+{
+  "finding": "F-a0399e0294",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Quando foi publicado o Decreto-Lei n.º 20-B/2023, o «artigo anterior» no artigo 15.º, n.º 2, alínea a), era o artigo 14.º, cujo n.º 1, alínea c), fixa o limite de rendimento a comprovar. Os artigos 12.º e 13.º do Decreto-Lei n.º 91/2023 conservaram esse limite e intercalaram o artigo 14.º-A, sobre a taxa de esforço. O artigo 25.º, n.º 3, na redação de 2023, limitou a vigência deste regime a 31 de dezembro de 2024. O artigo 14.º-A não contém o limite de rendimento e o prazo para aplicar a medida já terminou.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-b-2023-210543863",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2023-222645051"
+  ]
+}
