@@ -1,0 +1,16 @@
+{
+  "finding": "F-0db484e914",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Real drafting defect printed in Portaria n.º 42/2022, de 19 de janeiro (in force on 2022-01-20 under artigo 5.º), which amends and republishes the Regulamento Geral do FEAC e Regulamento Específico do POAPMC (annex to Portaria n.º 190-B/2015, de 26 de junho), and left unchanged by Declaração de Retificação n.º 13/2022, de 18 de março (which rectified five other provisions and republished the annex in full). In artigo 2.º, Portaria n.º 42/2022 leaves artigo 45.º, n.º 6, unchanged as «6 - [...].» and adds n.º 7 beginning «Para efeitos do disposto no número anterior, na situação em que ocorra simultaneidade na implementação da operação de distribuição direta, regulada na secção iii do capítulo ii, e na operação de distribuição indireta, mediante a atribuição de cartão eletrónico, regulada na secção iii do capítulo iv, cabe ao beneficiário indicar a medida mais adequada a cada um dos destinatários finais que lhe compete acompanhar, de acordo com o previsto na alínea b) do n.º 1 do artigo 85.º-S.» Both in the republication annex to Portaria n.º 42/2022 and in the corrected republication annex to Declaração de Retificação n.º 13/2022, n.º 6 is printed directly above n.º 7 as «6 - (Revogado.)». Context shows n.º 7 intended to refer to n.º 5 («O destinatário final não pode ser abrangido por mais de uma tipologia do POAPMC, nem por mais de uma medida de política para o mesmo período de tempo e para o mesmo fim nos termos a fixar em aviso de abertura de candidaturas.»), not the repealed n.º 6. The transitional rules in artigos 89.º to 91.º of the annex cover only PCACC/2013-2015 operations and do not keep artigo 45.º, n.º 6, alive (nor could a prior transitional clause apply to Medida 3, created for the first time in 2022). Note that artigo 33.º, n.º 2, of the annex fixes expenditure eligibility between 1 December 2013 and 31 December 2023.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2022-180657816"
+  ]
+}

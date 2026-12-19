@@ -1,0 +1,17 @@
+{
+  "finding": "F-0f164dba06",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Not a defect of the law: Portaria n.º 170-A/2020, de 13 de julho (effective 2020-07-14, Artigo 13.º) is a temporary COVID-19 implementing ordinance whose sole object (Artigo 1.º) is to regulate \"os procedimentos, condições e termos de acesso do incentivo extraordinário à normalização da atividade empresarial, previsto no artigo 4.º do Decreto-Lei n.º 27-B/2020, de 19 de junho\". Artigo 5.º, n.º 5 cites \"n.º 8 do artigo 4.º do Decreto-Lei n.º 27-B/2020, de 19 de junho\" on purpose to implement that exact provision. Decreto-Lei n.º 27-B/2020 (effective 2020-06-20) set its own expiry in Artigo 11.º: \"produz efeitos até 31 de dezembro de 2020, sem prejuízo do disposto na alínea b) do n.º 2 do artigo 4.º e do reconhecimento do direito previsto no n.º 8 do artigo 4.º\". Decreto-Lei n.º 66-A/2022, de 30 de setembro (effective 2022-10-01, Artigo 6.º) subsequently confirmed the repeal/lapse of COVID-19 decree-laws, including Decreto-Lei n.º 27-B/2020 (Artigo 2.º, n.º 1, alínea ff)) and Decreto-Lei n.º 10-G/2020 (alínea e)), without listing Portaria n.º 170-A/2020 because it only covers decretos-leis. Crucially, Artigo 5.º, n.º 1 states that declaring expired acts not in force \"não altera o momento ou os efeitos daquela cessação de vigência\", and Artigo 5.º, n.º 2 expressly preserves past facts: \"A revogação operada pelo artigo 2.º não prejudica a produção de efeitos no futuro de factos ocorridos durante o período de vigência dos respetivos atos legislativos.\" Prospectively, the 2020 pandemic scheme is spent; for facts occurring while it was in force (such as verification, enforcement, or restitution), Artigo 5.º, n.º 2 preserves the underlying rule.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/170-a-2020-137809012",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-b-2020-136260572",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+  ]
+}

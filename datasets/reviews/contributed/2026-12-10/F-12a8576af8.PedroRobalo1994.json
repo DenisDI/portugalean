@@ -1,0 +1,16 @@
+{
+  "finding": "F-12a8576af8",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O Decreto-Lei n.º 210/2015, de 25 de setembro (em vigor 60 dias após publicação, em 24 de novembro de 2015, artigo 6.º, n.º 1), deu ao artigo 2.º, n.º 2, da Lei n.º 70/2013, de 30 de agosto (artigo 2.º), a redação: «2 - A presente lei aplica-se apenas aos contratos de trabalho celebrados após a sua entrada em vigor, tendo sempre por referência a antiguidade contada a partir do momento da execução daqueles contratos, sem prejuízo do disposto no artigo 11.º-B.», e aditou (artigo 3.º) o artigo 11.º-B («Dispensa de entregas ao Fundo de Compensação do Trabalho»), com efeitos reportados a 1 de outubro de 2013 (artigo 4.º, n.º 3). Posteriormente, o Decreto-Lei n.º 115/2023, de 15 de dezembro (em vigor desde 1 de janeiro de 2024, nos termos do artigo 11.º, n.º 1 — «entra em vigor no primeiro dia do mês seguinte ao da sua publicação»), alterou o artigo 2.º mantendo o n.º 2 inalterado («2 - [...]», artigo 5.º) e revogou expressamente no artigo 9.º «o artigo 11.º-A, 11.º-B» da Lei n.º 70/2013, de 30 de agosto. Na própria republicação em anexo ao Decreto-Lei n.º 115/2023 (artigo 10.º), o artigo 2.º, n.º 2, continua a remeter para o artigo 11.º-B («sem prejuízo do disposto no artigo 11.º-B.»), enquanto este figura como «(Revogado.)». Não há norma transitória (artigo 8.º) nem cláusula de redirecionamento que mantenha o artigo 11.º-B aplicável; pelo contrário, o artigo 4.º extinguiu «as obrigações de adesão e de pagamento de entregas ao FCT» (alínea a)) e declarou extintos «os processos contraordenacionais em curso e as dívidas relativas a valores de entregas em atraso perante o FCT, bem como os processos executivos instaurados e em curso com vista à correspondente arrecadação, e respetivos juros de mora» (alínea d)).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2015-70386137",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-23e086a463",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Não se trata de defeito legislativo, mas de uma referência histórica intencional a um ato de extinção já consumado. O artigo 1.º, n.º 1, da Lei n.º 19/2016, de 24 de junho, define o objeto do regime autónomo de saneamento financeiro da Casa do Douro «nos termos do n.º 1 do artigo 17.º do Decreto-Lei n.º 152/2014, de 15 de outubro», disposição que estabeleceu unicamente um facto jurídico único e já esgotado: «1 - A Casa do Douro, com a natureza de associação pública, criada pelo Decreto-Lei n.º 486/82, de 28 de dezembro, é extinta em 31 de dezembro de 2014.». Embora a Lei n.º 73/2019, de 2 de setembro (em vigor desde 1 de janeiro de 2020, artigo 9.º), tenha revogado expressamente «O Decreto-Lei n.º 152/2014, de 15 de outubro» (artigo 8.º, alínea a)) ao reinstitucionalizar uma nova associação pública com a mesma designação, a própria Lei n.º 73/2019 manteve expressamente autónomo o processo de saneamento financeiro da Lei n.º 19/2016 incidente sobre as dívidas verificadas até junho de 2016 (artigo 4.º, n.os 1 e 3, bem como artigos 33.º, n.º 2, e 36.º, n.º 3, dos Estatutos em anexo). A menção ao n.º 1 do artigo 17.º do Decreto-Lei n.º 152/2014 identifica o evento histórico da extinção de 31 de dezembro de 2014 que delimitou aquele património autónomo, pelo que a revogação superveniente do Decreto-Lei n.º 152/2014 não invalida nem torna defeituosa a remissão.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2016-74788779",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2014-58325220",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-2019-124346824"
+  ]
+}

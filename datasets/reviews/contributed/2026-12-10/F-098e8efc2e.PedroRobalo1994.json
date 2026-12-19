@@ -1,0 +1,17 @@
+{
+  "finding": "F-098e8efc2e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "No artigo 16.º, n.º 6, da Lei n.º 37/2003, de 22 de agosto, na redação conferida pelo artigo 3.º da Lei n.º 49/2005, de 30 de agosto (publicada em 2005-08-30), lê-se: «6 - O valor da propina devida pela inscrição nos restantes programas de estudos é fixado pelos órgãos a que se refere o artigo 17.º». A Lei n.º 68/2017, de 9 de agosto (artigo 2.º; entrada em vigor em 2017-09-01, nos termos do artigo 3.º), alterou o artigo 16.º apenas aditando os n.os 9 e 10, mantendo o n.º 6 inalterado («6 - ...»). Todavia, o artigo 182.º, n.º 1, alínea d), da Lei n.º 62/2007, de 10 de setembro (Regime Jurídico das Instituições de Ensino Superior; entrada em vigor 30 dias após a publicação, isto é, em 2007-10-10, nos termos do artigo 184.º, n.º 1, «salvo no que depender da aprovação dos novos estatutos das instituições de ensino superior e da entrada em funcionamento dos novos órgãos»), revogou expressamente o «artigo 17.º da Lei n.º 37/2003, de 22 de Agosto (estabelece as bases do financiamento do ensino superior), alterada pela Lei n.º 49/2005, de 30 de Agosto;». A Lei n.º 62/2007 não contém qualquer norma transitória de salvaguarda nem cláusula de redirecionamento de remissões para o artigo 17.º revogado (embora, no plano substantivo, o artigo 82.º, n.º 2, alínea g), e o artigo 92.º, n.º 1, alínea a), subalínea vii), tenham passado a atribuir ao conselho geral, sob proposta do reitor ou presidente, a competência para «[f]ixar as propinas devidas pelos estudantes»). Assim, a remissão do artigo 16.º, n.º 6, aponta para uma disposição expressamente revogada.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+    "https://diariodarepublica.pt/dr/detalhe/lei/68-2017-107981651",
+    "https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339"
+  ]
+}

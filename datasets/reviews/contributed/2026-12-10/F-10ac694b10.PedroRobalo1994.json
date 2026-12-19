@@ -1,0 +1,16 @@
+{
+  "finding": "F-10ac694b10",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "No artigo 181.º, n.º 2, alínea g), do Decreto-Lei n.º 176/2006, de 30 de agosto, tal como republicado no anexo II do Decreto-Lei n.º 128/2013, de 5 de setembro, consta expressamente: «g) O incumprimento do disposto nos artigos 31.º, 32.º, 37.º e no n.º 1 do artigo 39.º do presente decreto-lei;». No mesmo Decreto-Lei n.º 128/2013, o artigo 11.º (Norma revogatória) revogou expressamente o artigo 39.º («São revogados o n.º 2 do artigo 31.º, os artigos 32.º a 36.º, 38.º, 39.º, 46.º e 53.º e a alínea e) do n.º 1 do artigo 174.º, do Decreto-Lei n.º 176/2006, de 30 de agosto, bem como os respetivos anexos III e IV.»), e a própria republicação imprime «Artigo 39.º / Medidas urgentes de segurança / [Revogado]». O Decreto-Lei n.º 128/2013 entrou em vigor no dia seguinte ao da sua publicação (2013-09-06, nos termos do artigo 14.º), produzindo efeitos a partir de 2013-08-04 (artigo 13.º). Nem as disposições transitórias do artigo 10.º do Decreto-Lei n.º 128/2013 nem qualquer outra cláusula do diploma mantêm em vigor ou redirecionam remissões para o artigo 39.º (a cláusula de redirecionamento do artigo 204.º, n.º 2, do Decreto-Lei n.º 176/2006 abrange apenas diplomas revogados por esse decreto-lei de 2006). Posteriormente, o artigo 6.º da Lei n.º 51/2014, de 25 de agosto (em vigor em 2014-08-26, nos termos do artigo 17.º), alterou o n.º 2 do artigo 181.º (moldura da coima e alíneas i) e k)), deixando a alínea g) inalterada («g) ...;»). Trata-se de uma norma contraordenacional vigente que remete para preceito expressamente revogado.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269",
+    "https://diariodarepublica.pt/dr/detalhe/lei/51-2014-56346571"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-11aec1b6a4",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Artigo 63.º of the Regime Jurídico das Infracções Fiscais Aduaneiras (RJIFA), approved in annex to Decreto-Lei n.º 376-A/89, de 25 de Outubro (Parte IV, Capítulo IV), grants participating staff \"metade da percentagem referida na alínea b) do n.º 3 do artigo 61.º\" (which set \"25% para o autuante\"). Lei n.º 15/2001, de 5 de Junho (entering into force 30 days after publication under artigo 14.º), artigo 2.º, alínea a), repealed the RJIFA \"excepto as normas do seu capítulo IV, que se mantém em vigor enquanto não for publicada legislação especial sobre a matéria\", so artigo 63.º remained in force. Later, Lei n.º 7/2021, de 26 de fevereiro, artigo 16.º, alínea e), expressly repealed \"Os n.os 3, 4 e 5 do artigo 61.º do Regime Jurídico das Infrações Fiscais Aduaneiras, aprovado pelo Decreto-Lei n.º 376-A/89, de 25 de outubro\", with n.º 3 specifically repealed on 2022-01-01 (artigo 17.º, n.º 8; n.os 4 and 5 fell on 2021-02-27 under artigo 17.º, n.º 1). Lei n.º 7/2021 leaves artigo 63.º unamended and contains no transitional or redirect clause keeping alínea b) do n.º 3 do artigo 61.º alive; its artigo 11.º (also effective 2022-01-01 under artigo 17.º, n.º 7) amends artigo 8.º of Decreto-Lei n.º 118/2011, de 15 de dezembro, only to add a carve-out in n.º 2, alínea d) and a new n.º 7 governing fines from autos raised by the GNR (delegating the autuante percentage to a ministerial dispatch), without redirecting RJIFA references.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-a-1989-302294",
+    "https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130"
+  ]
+}

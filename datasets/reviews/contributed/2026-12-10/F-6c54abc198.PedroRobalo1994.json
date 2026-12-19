@@ -1,0 +1,16 @@
+{
+  "finding": "F-6c54abc198",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "No defect: the cited provision exists and is in force in the official acts as published. Decreto-Lei n.º 89/2019, de 4 de julho, artigo 2.º, amends artigo 29.º of Lei n.º 26/2015, de 14 de abril, leaving n.º 1 intact («1 - [...].») and setting n.º 3, alínea b), to refer to «atividades sociais e de assistência previstas na alínea a) do n.º 1». In Decreto-Lei n.º 100/2017, de 23 de agosto (in force on 2017-08-24 under artigo 11.º), both artigo 2.º and the republication in Anexo III print artigo 29.º, n.º 1, alínea a), verbatim: «1 - As entidades de gestão coletiva constituídas em Portugal devem afetar uma percentagem não inferior a 5 % do conjunto das receitas de direitos cobradas, a: a) Atividades sociais e de assistência aos seus associados ou cooperadores;». The repeal clauses in Decreto-Lei n.º 100/2017 (artigo 9.º, alínea a), which within artigo 29.º repeals only «o n.º 4 do artigo 29.º») and Decreto-Lei n.º 89/2019 (artigo 3.º, repealing only «o n.º 3 do artigo 44.º») leave artigo 29.º, n.º 1, alínea a), fully in force, matching the subject matter cited in n.º 3, alínea b); its absence in the consolidated entry is a consolidation or parsing issue rather than a defect in the law.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2019-122920907",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479"
+  ]
+}

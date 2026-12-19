@@ -1,0 +1,18 @@
+{
+  "finding": "F-0d4a2cd311",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 17.º, n.º 8, do Decreto-Lei n.º 68-A/2015, de 30 de abril, refere literalmente: «Os consumidores finais que disponham de contadores inteligentes, nomeadamente os previstos no artigo 78.º-A do Decreto-Lei n.º 29/2006, de 15 de fevereiro, alterado pelos Decretos-Leis n.os 104/2010, de 29 de setembro, 78/2011, de 20 de junho, 75/2012, de 26 de março, 112/2012, de 23 de maio, e 215-A/2012, de 8 de outubro, devem ter acesso a informações complementares sobre o seu histórico de consumo que lhes permitam efetuar verificações pormenorizadas, tais como:». O Decreto-Lei n.º 64/2020, de 10 de setembro, não alterou nem revogou o artigo 17.º (o artigo 2.º alterou apenas os artigos 3.º a 7.º, 10.º, 16.º e 18.º, e o artigo 6.º revogou apenas o artigo 8.º, o n.º 6 do artigo 16.º, os n.os 2 e 3 do artigo 18.º e o artigo 20.º). Enquanto o Decreto-Lei n.º 215-A/2012, de 8 de outubro, apenas revogou o n.º 3 do artigo 78.º-A (mantendo em vigor os n.os 1, 2, 4 e 5), o Decreto-Lei n.º 15/2022, de 14 de janeiro (em vigor desde 15 de janeiro de 2022, nos termos do artigo 307.º — «entra em vigor no dia seguinte ao da sua publicação»), revogou integralmente «O Decreto-Lei n.º 29/2006, de 15 de fevereiro, na sua redação atual» (artigo 305.º, alínea b)). O Decreto-Lei n.º 15/2022 não contém cláusula de redirecionamento das remissões legais feitas para o Decreto-Lei n.º 29/2006 nem norma transitória que mantenha em vigor o artigo 78.º-A: o artigo 306.º preserva apenas «A regulamentação vigente e relativa aos decretos-leis revogados nos termos do artigo anterior, bem como as respetivas disposições sancionatórias» até à respetiva atualização, e os contadores inteligentes passaram a ser disciplinados diretamente nos artigos 3.º, alínea r), 182.º, n.º 1, alínea c), 242.º e 282.º do Decreto-Lei n.º 15/2022 (este último alude apenas aos estudos elaborados ao abrigo da Portaria n.º 231/2013, de 22 de julho). Embora o advérbio «nomeadamente» preserve o alcance material do dever previsto no n.º 8 do artigo 17.º, a remissão específica para o artigo 78.º-A do Decreto-Lei n.º 29/2006 aponta para norma expressamente revogada.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

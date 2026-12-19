@@ -1,0 +1,15 @@
+{
+  "finding": "F-6f429a5a5c",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "A Lei n.º 111/2017, de 19 de dezembro (artigo 2.º e republicação do Decreto-Lei n.º 66/2017, de 12 de junho, em anexo, nos termos do artigo 5.º), deu ao artigo 7.º, n.º 3, do Decreto-Lei n.º 66/2017 a seguinte redação: «3 - O procedimento relativo ao reconhecimento como UGF assim como os critérios de avaliação do requisito previsto da alínea e) do n.º 1 do artigo 6.º-A são definidos por portaria do membro do Governo responsável pela área das florestas.». No mesmo diploma, o artigo 3.º aditou o artigo 6.º-A (igualmente reproduzido na republicação em anexo), que tem corpo único sem numeração de números e contém diretamente as alíneas a) a e), sendo a alínea e) «e) Demonstrem capacidade de gestão adequada aos objetivos a alcançar.». Não existe «n.º 1» no artigo 6.º-A. Trata-se de lapso de redação publicado no texto oficial (aparentemente copiado do n.º 2 do mesmo artigo 7.º, que remete corretamente para a «alínea f) do n.º 1 do artigo 6.º», artigo que efetivamente tem n.os 1 e 2, acompanhado também da gralha «previsto da» em vez de «previsto na»), embora seja materialmente inequívoco que o requisito visado é a alínea e) do artigo 6.º-A.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/111-2017-114380262"
+  ]
+}

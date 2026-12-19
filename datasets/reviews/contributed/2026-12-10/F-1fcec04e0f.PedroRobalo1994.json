@@ -1,0 +1,16 @@
+{
+  "finding": "F-1fcec04e0f",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Valid redirect clause in the repealing act. Decreto Legislativo Regional n.º 31/2013/M, de 26 de dezembro (artigo 1.º and republication annex under artigo 6.º), amended artigo 16.º, n.º 3, alínea a) of Decreto Legislativo Regional n.º 12/2010/M, de 5 de agosto, to cite \"influência dominante nos termos referidos no n.º 1 do artigo 3.º do Decreto Legislativo Regional n.º 13/2010/M, de 5 de agosto, alterado pelo Decreto Legislativo Regional n.º 2/2011/M, de 10 de janeiro\". Decreto Legislativo Regional n.º 15/2021/M, de 30 de junho, artigo 3.º, repealed Decreto Legislativo Regional n.º 13/2010/M (as amended by Decreto Legislativo Regional n.º 2/2011/M) effective 2021-07-01 (artigo 6.º, n.º 1), and artigo 4.º amended only artigo 23.º of Decreto Legislativo Regional n.º 12/2010/M. However, artigo 61.º of the new Regime Jurídico do Setor Empresarial da Região Autónoma da Madeira (SERAM), approved in annex to Decreto Legislativo Regional n.º 15/2021/M and also entering into force on 2021-07-01 (artigo 6.º, n.º 2), expressly redirects all references: \"Quaisquer remissões para o regime jurídico do SERAM, aprovado pelo Decreto Legislativo Regional n.º 13/2010/M, de 5 de agosto, e alterado pelo Decreto Legislativo Regional n.º 2/2011/M, de 10 de janeiro, constantes de lei, regulamento ou qualquer outro ato, consideram-se feitas para as disposições equivalentes do presente diploma.\" An equivalent provision defining \"influência dominante\" exists in artigo 8.º (n.º 1, alíneas a) to d), and n.º 2 for indirect voting rights) of the new SERAM annex (and artigo 4.º covers empresas públicas regionais). The citation therefore remains operative via redirect.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800"
+  ]
+}

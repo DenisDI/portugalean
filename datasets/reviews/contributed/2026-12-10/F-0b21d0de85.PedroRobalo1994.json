@@ -1,0 +1,18 @@
+{
+  "finding": "F-0b21d0de85",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Não existe defeito na lei vigente; trata-se de um erro do texto consolidado do Diário da República, que mantém o artigo 110.º-A do Código dos Valores Mobiliários (aditado pelo artigo 3.º do Decreto-Lei n.º 52/2006, de 15 de março) como se estivesse em vigor. Na realidade, o artigo 110.º-A foi expressamente revogado pelo artigo 15.º do Decreto-Lei n.º 18/2013, de 6 de fevereiro (em vigor desde 2013-02-07 nos termos do artigo 16.º): «São revogados os n.º 2 e 3 do artigo 30.º, o artigo 110.º-A, o n.º 3 do artigo 127.º, o n.º 2 do artigo 133.º, o artigo 248.º-C, e a alínea g) do n.º 4 do artigo 393.º do Código de Valores Mobiliários.» A Lei n.º 28/2017, de 30 de maio (data que aparece no texto consolidado do DRE), não repôs nem alterou o artigo 110.º-A. Quando a Lei n.º 99-A/2021, de 31 de dezembro (artigo 21.º, alínea g)), revogou os n.os 2 e 3 do artigo 109.º, o artigo 110.º e o artigo 110.º-B sem mencionar o artigo 110.º-A, este já se encontrava revogado desde 2013, pelo que não há remissão ativa para norma revogada.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114",
+    "https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723",
+    "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+  ]
+}

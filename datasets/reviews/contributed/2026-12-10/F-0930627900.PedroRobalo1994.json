@@ -1,0 +1,17 @@
+{
+  "finding": "F-0930627900",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Portaria n.º 133/2015, de 15 de maio (entering into force on the first working day after publication under artigo 7.º; its artigo 2.º heading misprints \"Portaria n.º 243/2014\", while the body and republication annex correctly amend Portaria n.º 243/2013, de 2 de agosto), sets artigo 10.º, n.º 5 to read: \"Às situações previstas no número anterior aplica-se o disposto no n.º 4 do artigo 33.º-F do Decreto-Lei n.º 172/2006, de 23 de agosto, alterado pelos Decretos-Leis n.os 237-B/2006, de 18 de dezembro, 199/2007, de 18 de maio, 264/2007, de 24 de julho, 23/2009, de 20 de janeiro, 104/2010, de 29 de setembro, e 215-B/2012, de 8 de outubro.\" Decreto-Lei n.º 76/2019, de 3 de junho (entering into force on 2019-06-04 under artigo 12.º, n.º 1), artigo 10.º, alínea b), expressly repealed artigo 33.º-F (along with artigos 33.º-E and 33.º-G to 33.º-Z) of Decreto-Lei n.º 172/2006, with no redirect clause and no transitional rule in artigos 8.º–9.º preserving artigo 33.º-F. Later, Decreto-Lei n.º 15/2022, de 14 de janeiro (entering into force on 2022-01-15 under artigo 307.º), artigo 305.º, alínea d), repealed Decreto-Lei n.º 172/2006 as a whole with no redirect clause for references to it, while artigo 306.º did not repeal Portaria n.º 243/2013: \"A regulamentação vigente e relativa aos decretos-leis revogados nos termos do artigo anterior, bem como as respetivas disposições sancionatórias, mantém-se em vigor, em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização.\" Even allowing for that compatibility caveat in artigo 306.º, the cited n.º 4 do artigo 33.º-F had already been expressly repealed in 2019 without any saving or redirect clause, and no transitional rule in artigo 276.º of Decreto-Lei n.º 15/2022 revives it.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/133-2015-67212154",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}
