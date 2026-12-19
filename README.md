@@ -30,9 +30,9 @@ whether it is right is the most useful thing you can do here: [CONTRIBUTING.md](
 |---|---:|
 | Instruments | 9 (Constituição, Código Civil, Código Penal, Código do Trabalho, CPC, CPP, CIRS, CIRC, CIVA) |
 | Provisions | 28,467 |
-| References extracted | 12,813 |
-| Resolved to a provision in force | 9,404 |
-| Ambiguous | 809 |
+| References extracted | 12,809 |
+| Resolved to a provision in force | 9,402 |
+| Ambiguous | 807 |
 | Outside the corpus or not analysed | 2,480 |
 | Historical | 86 |
 | Defect candidates | 34 |
