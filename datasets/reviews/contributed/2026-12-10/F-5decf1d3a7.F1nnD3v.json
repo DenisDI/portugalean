@@ -1,0 +1,17 @@
+{
+ "finding": "F-5decf1d3a7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Na redação dada pelo Decreto-Lei n.º 152/2017, o artigo 31.º, n.º 2, alínea f), do Decreto-Lei n.º 306/2007 sancionava a violação do dever de esclarecimento por escrito previsto no artigo 10.º, n.º 4. O artigo 54.º, alínea a), do Decreto-Lei n.º 69/2023 revogou o diploma. O artigo 55.º, n.º 2, adiou a revogação das alíneas m), n), o) e p) daquele número até 1 de janeiro de 2028, deixando de fora a alínea f).",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+ ]
+}

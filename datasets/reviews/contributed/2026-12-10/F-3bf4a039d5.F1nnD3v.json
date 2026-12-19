@@ -1,0 +1,16 @@
+{
+ "finding": "F-3bf4a039d5",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Na versão inicial do Decreto-Lei n.º 48/2009, a alínea j) do n.º 1 do artigo 13.º previa iniciativas de natureza formativa e cultural. O artigo 5.º do Decreto-Lei n.º 214/2015 revogou o n.º 2 do artigo 14.º, onde se lia a remissão. A republicação assinala esse número como revogado, mas a consolidação do Diário da República conserva a frase.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2009-602046",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2015-70402849"
+ ]
+}

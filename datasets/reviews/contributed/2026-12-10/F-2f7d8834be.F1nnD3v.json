@@ -1,0 +1,18 @@
+{
+ "finding": "F-2f7d8834be",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º do Decreto Regulamentar n.º 3/2009 remete o acesso do titular aos seus dados na base de procurações para o artigo 11.º da Lei n.º 67/98. O artigo 66.º, n.º 1, da Lei n.º 58/2019 revogou essa lei. O artigo 67.º, n.º 3, da Lei n.º 59/2019 redireciona remissões relativas ao tratamento pelas autoridades competentes para fins penais, incluindo a prevenção de ameaças à segurança pública. Essa regra não cobre o acesso geral do titular perante o Instituto dos Registos e do Notariado, que trata também os dados para verificação dos poderes de representação, nos termos dos artigos 1.º, n.º 2, alínea b), e 7.º do decreto regulamentar.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2009-601699",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

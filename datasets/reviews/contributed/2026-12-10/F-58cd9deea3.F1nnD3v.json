@@ -1,0 +1,17 @@
+{
+ "finding": "F-58cd9deea3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 124.º do Estatuto da Aposentação liga a redução da pensão à sanção disciplinar prevista no artigo 118.º, n.º 1, alínea d). O artigo 54.º do Decreto-Lei n.º 503/99 conservou a alínea d) num artigo 118.º já sem divisão em números. O artigo 7.º, n.º 2, da Lei n.º 11/2014 revogou expressamente o artigo 118.º. A regra sobre a junta médica da CGA trata da incapacidade e não substitui a previsão disciplinar.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2014-572144"
+ ]
+}

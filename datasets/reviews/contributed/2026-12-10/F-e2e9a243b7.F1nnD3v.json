@@ -1,0 +1,17 @@
+{
+ "finding": "F-e2e9a243b7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A alínea a) do n.º 2 do artigo 31.º do Decreto-Lei n.º 306/2007 remetia para os controlos suplementares do artigo 8.º, n.º 4, na redação do Decreto-Lei n.º 152/2017. O artigo 54.º, alínea a), do Decreto-Lei n.º 69/2023 revogou ambas as disposições. A exceção temporária do artigo 55.º, n.º 2, abrange o artigo 14.º-A e as alíneas m), n), o) e p) do n.º 2 do artigo 31.º. A alínea a) ficou fora dessa exceção.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+ ]
+}

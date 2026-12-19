@@ -1,0 +1,16 @@
+{
+ "finding": "F-ae0b2e9c3f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "No EMFAR de 1999, o artigo 251.º, n.º 4, remetia o desempate para o artigo 178.º, n.º 3. O artigo 8.º do Decreto-Lei n.º 197-A/2003 mandou renumerar e republicar o Estatuto. Na republicação, o artigo 250.º, n.º 4, já remete para o artigo 177.º, n.º 3, onde constam as prioridades de desempate. A consolidação do Diário da República conservou a remissão antiga.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744"
+ ]
+}

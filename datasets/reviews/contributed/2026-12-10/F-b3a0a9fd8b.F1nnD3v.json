@@ -1,0 +1,17 @@
+{
+ "finding": "F-b3a0a9fd8b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 18.º, alínea a), do Decreto-Lei n.º 48405 previa um subsídio de residência para os funcionários das contribuições e impostos colocados nas ilhas. O artigo 50.º, alínea a), do Decreto-Lei n.º 132/2019 revogou o artigo 18.º. O artigo 48.º, n.º 1, alínea c), do Decreto Legislativo Regional n.º 1-A/2020/M invoca a regra antiga precisamente para identificar o suplemento que o orçamento da Madeira mantém para os trabalhadores da Autoridade Tributária em mobilidade na administração fiscal regional.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-a-2020-128771582",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48405-1968-271226",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704"
+ ]
+}

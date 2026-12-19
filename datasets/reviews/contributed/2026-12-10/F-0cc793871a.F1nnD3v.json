@@ -1,0 +1,15 @@
+{
+ "finding": "F-0cc793871a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea a) do n.º 3 do artigo 283.º do regulamento anexo ao Decreto-Lei n.º 86-A/2010 remete a velocidade de aproximação do ciclomotor para o «número seguinte». Depois da alínea f) começa o artigo 284.º, sem haver n.º 4. A velocidade de 30 km/h, ou a máxima se inferior, consta da alínea d) do próprio n.º 3.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"
+ ]
+}

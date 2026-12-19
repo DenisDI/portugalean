@@ -1,0 +1,15 @@
+{
+ "finding": "F-9098023bb7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 54.º do regulamento anexo à Portaria n.º 196/98 começa por remeter para os objetivos do «número anterior». A frase introduz diretamente as alíneas dos projetos elegíveis, sem um número que a anteceda. É o artigo 53.º que enuncia os objetivos de combate à poluição e de bem-estar animal.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637"
+ ]
+}

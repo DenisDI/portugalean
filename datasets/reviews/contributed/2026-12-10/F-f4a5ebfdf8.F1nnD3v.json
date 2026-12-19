@@ -1,0 +1,16 @@
+{
+ "finding": "F-f4a5ebfdf8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º do Decreto-Lei n.º 68/2004 estende aos contratos entre consumidores, quando já exista ficha técnica da habitação, a exigência do artigo 9.º, n.º 1. O artigo 24.º, alínea d), do Decreto-Lei n.º 10/2024 revogou o artigo 9.º e o artigo 26.º, alínea f), fixou em 1 de janeiro de 2024 a eliminação da obrigação de apresentar a ficha. Ficou no artigo 18.º uma remissão para uma exigência entretanto eliminada.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2004-211028",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484"
+ ]
+}

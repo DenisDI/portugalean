@@ -1,0 +1,16 @@
+{
+ "finding": "F-3b557b9e28",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No anexo à Diretiva n.º 6/2025, o artigo 12.º, n.º 5, determina a liquidação financeira por remissão para a alínea a) do n.º 2 do artigo 13.º. Essa alínea pertence ao n.º 1. O n.º 2 indica quem pode recorrer a essa modalidade e remete expressamente para a alínea a) do número anterior. A Declaração de Retificação n.º 389/2025/2 corrige a data no fecho da diretiva.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/diretiva/6-2025-912463988",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/389-2025-915098853"
+ ]
+}
