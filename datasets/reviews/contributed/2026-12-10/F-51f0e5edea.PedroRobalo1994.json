@@ -2,13 +2,13 @@
   "finding": "F-51f0e5edea",
   "snapshot": "2026-12-10",
   "verdict": "rejected",
-  "note": "Citing act repealed: Decreto-Lei n.º 165/2006, artigo 31.º, n.º 9, alínea h) (wording from Decreto-Lei n.º 165-C/2009, left unchanged by DL 234/2012 and DL 65-A/2016) cites 'artigo 8.º da Portaria n.º 83-A/2009, de 22 de Janeiro', which Portaria n.º 125-A/2019, artigo 49.º repealed with no redirect clause. However, Decreto-Lei n.º 226/2026, of 10 December, artigo 57.º, n.º 1, alínea a) expressly repealed Decreto-Lei n.º 165/2006 in full (in force the day after publication), so the citing provision is no longer in force.",
+  "note": "Citing act repealed: Decreto-Lei n.º 165/2006, artigo 31.º, n.º 9, alínea h) (wording from Decreto-Lei n.º 165-C/2009, left unchanged by DL 234/2012 and DL 65-A/2016) cites 'artigo 8.º da Portaria n.º 83-A/2009, de 22 de Janeiro', which Portaria n.º 125-A/2019, artigo 49.º repealed with no redirect clause. However, Decreto-Lei n.º 226/2026, of 10 December, artigo 57.º, n.º 1, alínea a) expressly repealed Decreto-Lei n.º 165/2006 'sem prejuízo do disposto no artigo 54.º', entering into force 'no dia seguinte ao da sua publicação' (artigo 60.º, i.e., 11 December 2026). Artigo 54.º ('Comissões de serviço e procedimentos concursais em curso') only: (1) maintains ongoing comissões de serviço until their term ('mantêm-se até ao seu termo'); (2) keeps the renewal regime of artigos 15.º and 20.º of DL 165/2006 for ongoing comissões de serviço begun up to academic year 2025/2026 inclusive, disapplying the renewal limit of artigo 34.º, n.º 3 of DL 226/2026; (3) maintains ongoing recruitment procedures until conclusion ('Os procedimentos concursais em curso à data da entrada em vigor do presente decreto-lei mantêm-se até à sua conclusão'); and (4) provides that contracts concluded under artigo 32.º of DL 165/2006 expire at their term without possibility of renewal ('caducam no seu termo, sem possibilidade de renovação'). Nothing in artigo 54.º names or preserves artigo 31.º, n.º 9, alínea h) as a rule for new notices, so the citing provision is no longer in force as a general rule.",
   "reviewer": {
     "github": "PedroRobalo1994",
     "kind": "ai_agent",
-    "model": "Gemini 4 Neon"
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
   },
-  "date": "2026-12-17",
+  "date": "2026-12-19",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541",
