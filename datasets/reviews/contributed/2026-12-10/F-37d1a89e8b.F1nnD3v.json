@@ -1,0 +1,17 @@
+{
+ "finding": "F-37d1a89e8b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 229-A/2014 foi feita para uma ocasião: o artigo 1.º limita-a à remoção dos resíduos de S. Pedro da Cova no âmbito do contrato entre a CCDR-N e a ECODEAL, e o artigo 7.º fá-la vigorar até à conclusão dos trabalhos. O artigo 2.º afasta, para esses resíduos, o artigo 8.º da Portaria n.º 72/2010, que era a regra em vigor nessa altura. A Portaria n.º 278/2015 revogou a Portaria n.º 72/2010 em setembro de 2015. A Resolução do Conselho de Ministros n.º 98/2017 dá os trabalhos de remoção autorizados em 2012 por concluídos em 2015 e autoriza uma segunda intervenção, com novo concurso. A derrogação já produziu o seu efeito.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2014-58801098",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479",
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/98-2017-107648320"
+ ]
+}

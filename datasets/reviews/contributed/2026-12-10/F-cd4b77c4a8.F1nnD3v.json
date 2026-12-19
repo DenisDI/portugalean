@@ -1,0 +1,15 @@
+{
+ "finding": "F-cd4b77c4a8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º do Estatuto do Pessoal da Polícia Marítima tem a redação do artigo 3.º do Decreto-Lei n.º 235/2012. O n.º 1 lista as competências do comandante-geral nas alíneas a) a f), o n.º 2 trata do recurso das decisões das «alíneas c) e e) do número anterior» e o n.º 3 do recurso das decisões das «alíneas d) e f) do número anterior». Para o n.º 3, o número anterior é o n.º 2, que não tem alíneas. As alíneas d) e f) são as do n.º 1, e era esse o número a citar.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2012-191569"
+ ]
+}

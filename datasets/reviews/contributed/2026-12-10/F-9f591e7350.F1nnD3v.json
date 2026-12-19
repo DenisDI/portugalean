@@ -1,0 +1,17 @@
+{
+ "finding": "F-9f591e7350",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "É um erro da consolidação do DRE. O artigo 6.º da Portaria n.º 286/2020 deu nova redação ao artigo 3.º do Regulamento, que passou a citar o «n.º 3 do artigo 3.º da Lei n.º 23/2006», e a republicação no anexo iii da mesma portaria imprime-o assim, num corpo sem números. O texto consolidado guarda como n.º 1 a frase de 2006, com os «n.os 3 e 4», e junta-lhe como n.os 2 e 3 os textos que a portaria de 2020 pôs no artigo 2.º. O n.º 4 do artigo 3.º da Lei n.º 23/2006 foi mesmo revogado, pelo artigo 5.º da Lei n.º 57/2019, mas o texto publicado em 2020 já não o cita aqui.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1230-2006-544780",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061",
+  "https://diariodarepublica.pt/dr/detalhe/lei/57-2019-123770987"
+ ]
+}

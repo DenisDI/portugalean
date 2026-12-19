@@ -1,0 +1,16 @@
+{
+ "finding": "F-809274ab41",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 8.º, n.º 4, do Decreto-Lei n.º 103/2010 fala das «substâncias referidas no número anterior». No texto de 2010, o n.º 3 tratava dos estabelecimentos que emitem substâncias prioritárias ou outros poluentes. O artigo 5.º, alínea g), do Decreto-Lei n.º 218/2015 revogou o n.º 3, e a republicação imprime «3 - [Revogado]» seguido do n.º 4 com a frase antiga. O n.º 2 atual diz que o inventário se refere apenas ao território nacional e não fala de substâncias, que estão agora no n.º 1.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2010-342131",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2015-70476206"
+ ]
+}

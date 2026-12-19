@@ -1,0 +1,16 @@
+{
+ "finding": "F-b3f57ee933",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 17.º, n.º 2, da Portaria n.º 77/2022 fala dos serviços prestados por entidades parceiras «nos termos previstos no artigo 11.º», que era o do protocolo de parceria. O artigo 4.º da Portaria n.º 205/2025/1 revogou o artigo 11.º, e também o n.º 3 do artigo 10.º. A mesma portaria deu nova redação aos artigos 10.º, 14.º, 15.º, 25.º e 26.º, e o 17.º não está nessa lista. A remissão ficou a apontar para um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/77-2022-178602021",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/205-2025-916383943"
+ ]
+}

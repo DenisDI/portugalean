@@ -1,0 +1,16 @@
+{
+ "finding": "F-5f8a01ca64",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 56.º, alínea a), do Código do Notariado manda indicar o modo como foi comprovada «a urgência prevista na alínea b) do n.º 3 do artigo 54.º». No texto de 1995, essa alínea é a dos casos de urgência por perigo de vida ou por extravio do registo. O artigo 6.º da Lei n.º 8/2022 pôs no n.º 3 do artigo 54.º uma regra nova, sem alíneas, sobre a declaração do artigo 1424.º-A do Código Civil, e passou os casos de urgência para a alínea b) do n.º 4. Esse artigo 6.º dá nova redação ao artigo 54.º e deixa o artigo 56.º como estava. A remissão devia ser para a alínea b) do n.º 4.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1995-478043",
+  "https://diariodarepublica.pt/dr/detalhe/lei/8-2022-177350573"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-f8bd1af2c4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 22.º, n.º 4, do anexo i da Portaria n.º 1213/2010 cita as «subalíneas i), ii), iii) e v) do n.º 2 do artigo 3.º». No n.º 2 do artigo 3.º, as subalíneas estão na alínea c) e acabam na iv), já no texto de 2010. A Portaria n.º 193-A/2013 mudou a subalínea iii) e republicou o anexo com a mesma frase e as mesmas quatro subalíneas. O artigo 158.º, n.º 3, do Decreto-Lei n.º 62/2020 mantém a portaria em vigor, por isso o engano continua a contar.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1213-2010-306888",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/193-a-2013-499046",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978"
+ ]
+}

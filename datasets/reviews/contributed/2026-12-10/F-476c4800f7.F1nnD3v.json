@@ -1,0 +1,16 @@
+{
+ "finding": "F-476c4800f7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 19.º, n.º 3, da Portaria n.º 58/2015 obriga a alterar a candidatura, quando se transmite parte da superfície, «nos termos do disposto no n.º 1 do artigo 17.º». Esse n.º 1 permitia aumentar a superfície apoiada e fixava o momento do pedido. A Portaria n.º 4/2016 revogou os n.os 1 e 2 do artigo 17.º, na alínea e) do artigo 7.º, para acabar com a possibilidade de aumentar a área, com efeitos a 10 de fevereiro de 2015. O artigo 6.º deu nova redação ao artigo 17.º, e o artigo 19.º ficou a remeter para um número revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/58-2015-66639519",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/4-2016-73163704"
+ ]
+}

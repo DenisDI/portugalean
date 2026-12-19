@@ -1,0 +1,18 @@
+{
+ "finding": "F-ad21daa9c0",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 1.º da orgânica da DRPPIL, na redação do Decreto Regulamentar Regional n.º 11/2022/M, integra-a na Secretaria Regional de Inclusão Social e Cidadania e cita a alínea d) do n.º 1 do artigo 6.º do Decreto Regulamentar Regional n.º 10/2020/M. O artigo 4.º do Decreto Regulamentar Regional n.º 10/2023/M revogou essa alínea, por a direção regional ter mudado de secretaria, e o artigo 28.º do n.º 4/2024/M revogou todo o n.º 10/2020/M. A remissão está, por isso, desatualizada. Mas o artigo 24.º do Decreto Regulamentar Regional n.º 17/2026/M extinguiu a DRPPIL, e o artigo 27.º, n.º 3, mantém a orgânica dela em vigor «com as necessárias adaptações» até ser aprovada a do serviço que lhe sucede. Essa ressalva permite ler o artigo 1.º já adaptado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2022-185601685",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2023-213069636",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2026-1172217160"
+ ]
+}

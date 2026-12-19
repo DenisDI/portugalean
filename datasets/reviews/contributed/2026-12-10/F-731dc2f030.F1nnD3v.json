@@ -1,0 +1,17 @@
+{
+ "finding": "F-731dc2f030",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A norma que cita já foi revogada. O artigo 36.º do Decreto-Lei n.º 381/98 remete para o artigo 24.º da Lei n.º 57/98, que o artigo 46.º, n.º 1, da Lei n.º 37/2015 revogou, e o n.º 2 desse artigo manteve o Decreto-Lei n.º 381/98 até sair a nova regulamentação. Essa regulamentação é o Decreto-Lei n.º 171/2015, cujo artigo 38.º, alínea a), revoga o Decreto-Lei n.º 381/98 com exceção dos artigos 33.º e 38.º. O artigo 36.º não está ressalvado, e a destruição de documentos passou para o artigo 37.º do diploma de 2015.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1998-217324",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2015-70095697"
+ ]
+}

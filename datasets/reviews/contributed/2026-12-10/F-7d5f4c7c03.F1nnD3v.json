@@ -1,0 +1,17 @@
+{
+ "finding": "F-7d5f4c7c03",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 184.º, n.º 2, da Lei n.º 52/2008 é uma norma de apoio: diz que as referências a um decreto-lei em vários artigos da lei, entre eles os n.os 1 e 7 do artigo 30.º, se consideram feitas ao decreto-lei de regulamentação previsto no n.º 1, a publicar em 60 dias. Esse decreto-lei foi o n.º 28/2009, que invoca no artigo 1.º os n.os 1 e 2 do artigo 184.º. O artigo 187.º da Lei n.º 62/2013 revogou os artigos 1.º a 159.º da Lei n.º 52/2008, na alínea a), e o Decreto-Lei n.º 28/2009, na alínea c). Sem os artigos que explicava e sem o decreto-lei para que apontava, a norma já cumpriu a sua função.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2009-602981",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514"
+ ]
+}

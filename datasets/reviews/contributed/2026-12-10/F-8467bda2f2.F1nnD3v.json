@@ -1,0 +1,17 @@
+{
+ "finding": "F-8467bda2f2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º-A, n.º 3, da Portaria n.º 985/2009, na redação da Portaria n.º 95/2012, define microentidades pelos critérios do «artigo 2.º do Decreto-Lei n.º 36-A/2011». O artigo 13.º, alínea d), do Decreto-Lei n.º 98/2015 revogou esse artigo 2.º, com aplicação aos períodos iniciados em ou após 1 de janeiro de 2016. A definição de microentidade está agora no artigo 9.º, n.º 1, do Decreto-Lei n.º 158/2009, republicado em anexo ao Decreto-Lei n.º 98/2015. O artigo 13.º dessa republicação redireciona as referências ao Plano Oficial de Contabilidade, e não as que se fazem ao Decreto-Lei n.º 36-A/2011. A Portaria n.º 26/2022 ainda remete para a Portaria n.º 985/2009 «na atual redação».",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/95-2012-554385",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/26-2022-177363477"
+ ]
+}

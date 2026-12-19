@@ -1,0 +1,17 @@
+{
+ "finding": "F-d180225d65",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 1, alínea f), do regime anexo à Lei n.º 27/2002 admite a cessão de exploração ou a subcontratação «nos termos da alínea f) do artigo 12.º», que dava ao Ministro da Saúde a competência para autorizar esses contratos. O artigo 39.º, alínea a), do Decreto-Lei n.º 18/2017 revogou o anexo «com exceção dos artigos 10.º e 13.º». O artigo 10.º ficou em vigor e o 12.º não. O Decreto-Lei n.º 52/2022 revogou depois o Decreto-Lei n.º 18/2017, e o seu texto não menciona a Lei n.º 27/2002.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/27-2002-425487",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881"
+ ]
+}
