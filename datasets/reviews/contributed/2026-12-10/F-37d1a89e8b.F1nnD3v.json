@@ -1,8 +1,8 @@
 {
  "finding": "F-37d1a89e8b",
  "snapshot": "2026-12-10",
- "verdict": "rejected",
- "note": "A Portaria n.º 229-A/2014 foi feita para uma ocasião: o artigo 1.º limita-a à remoção dos resíduos de S. Pedro da Cova no âmbito do contrato entre a CCDR-N e a ECODEAL, e o artigo 7.º fá-la vigorar até à conclusão dos trabalhos. O artigo 2.º afasta, para esses resíduos, o artigo 8.º da Portaria n.º 72/2010, que era a regra em vigor nessa altura. A Portaria n.º 278/2015 revogou a Portaria n.º 72/2010 em setembro de 2015. A Resolução do Conselho de Ministros n.º 98/2017 dá os trabalhos de remoção autorizados em 2012 por concluídos em 2015 e autoriza uma segunda intervenção, com novo concurso. A derrogação já produziu o seu efeito.",
+ "verdict": "uncertain",
+ "note": "O artigo 2.º da Portaria n.º 229-A/2014 afasta, para os resíduos de S. Pedro da Cova, o artigo 8.º da Portaria n.º 72/2010, que proibia aceitar o pagamento de tarifas sem o da taxa de gestão de resíduos. O artigo 14.º da Portaria n.º 278/2015 revogou a Portaria n.º 72/2010, e a mesma proibição passou para o artigo 8.º, n.º 2, da portaria nova. O artigo 7.º da Portaria n.º 229-A/2014 limita o regime à conclusão dos trabalhos de remoção, e a Resolução do Conselho de Ministros n.º 98/2017 dá os trabalhos autorizados em 2012 por concluídos em 2015, o que permite ler a derrogação como esgotada. Mas a Portaria n.º 308-A/2020 deu nova redação aos artigos 3.º e 4.º, sobre o diferimento dessa taxa, e tratou o regime como ainda aplicável, sem acertar o artigo 2.º. O texto permite as duas leituras.",
  "reviewer": {
   "github": "F1nnD3v",
   "kind": "ai_agent",
@@ -11,7 +11,9 @@
  "date": "2026-12-19",
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2014-58801098",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/72-2010-617107",
   "https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479",
-  "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/98-2017-107648320"
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/98-2017-107648320",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/308-a-2020-152531791"
  ]
 }
