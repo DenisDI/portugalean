@@ -1,0 +1,18 @@
+{
+  "finding": "F-097eab442a",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 7.º, n.º 6, da Portaria n.º 262/2011 remetia para a alínea c) do n.º 2. O artigo 3.º da Portaria n.º 426/2023 introduziu um novo n.º 2, sem alíneas, e renumerou o antigo n.º 6 como n.º 7 sem alterar a frase. O n.º 9 da mesma redação já indica o novo endereço das alíneas relativas à dimensão dos grupos: o n.º 3.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/262-2011-671660",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/411-2012-189958",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/190-a-2023-215270116",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/426-2023-229857702"
+  ]
+}

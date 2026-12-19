@@ -1,0 +1,16 @@
+{
+  "finding": "F-0766d509c1",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 8.º, n.º 2, do Decreto-Lei n.º 157/2017 remete para um n.º 3 inexistente: o artigo 2.º está dividido diretamente em alíneas e é na alínea c) que se enumeram os tratamentos do arroz. O artigo 2.º do Decreto-Lei n.º 3/2020 alterou a alínea c) do n.º 1 do artigo 8.º, mantendo o n.º 2 e a sua remissão.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2017-114420282",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2020-129113818"
+  ]
+}

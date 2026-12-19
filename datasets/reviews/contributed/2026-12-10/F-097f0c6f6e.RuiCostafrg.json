@@ -1,0 +1,17 @@
+{
+  "finding": "F-097f0c6f6e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Na republicação da Portaria n.º 150/2016 pela Portaria n.º 139/2019, o artigo 6.º, n.º 4, aponta para uma alínea g) do número anterior. O n.º 3 não tem alíneas e trata da contabilidade organizada; a alínea g) que fixa a autonomia financeira mínima de 20 % pertence ao n.º 1. As Portarias n.os 244/2023 e 234/2025/1 não alteraram o artigo 6.º.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/139-2019-122279884",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/244-2023-216323582",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/234-2025-919314479"
+  ]
+}

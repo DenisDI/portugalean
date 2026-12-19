@@ -1,0 +1,16 @@
+{
+  "finding": "F-0900e95263",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 2.º, n.º 1, da Portaria n.º 105/2018 contém um lapso histórico: a lista das espécies está no artigo 1.º, não num número anterior. O preceito limita-se expressamente às épocas de 2018-2019 a 2020-2021; para as épocas de 2021-2022 a 2023-2024, o artigo 2.º, n.º 1, da Portaria n.º 100/2021 aponta expressamente para o artigo anterior. O lapso não constitui uma remissão quebrada aplicável no snapshot.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/105-2018-115132735",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/100-2021-163012629"
+  ]
+}
