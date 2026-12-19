@@ -415,6 +415,41 @@ class Citations(unittest.TestCase):
         citation = build_citations(text, tokenize(text))[0]
         self.assertEqual(text[citation.start : citation.end], "n.º 4 do artigo 256.º")
 
+    def test_external_division_and_standard_tails(self):
+        # Real sentences from Portaria n.º 254/2017 (art. 1.º, n.º 1), Portaria n.º 402/2015
+        # (art. 4.º, n.º 1), and Decreto-Lei n.º 133/2006 (art. 3.º, n.º 2).
+        def tails_for(text):
+            return [c.tail for c in build_citations(text, tokenize(text))]
+
+        self.assertEqual(
+            tails_for(
+                "previstos nas subalíneas i), iv), v) e vi) da alínea l) "
+                "do ponto 2 da Resolução do Conselho de Ministros (RCM) n.º 101-A/2017, de 12 de julho"
+            ),
+            ["ponto 2 da Resolução do Conselho de Ministros"],
+        )
+        self.assertEqual(
+            tails_for("atividades previstas nas alíneas a) e b) do parágrafo 316 das mesmas Orientações, e após aprovação"),
+            ["parágrafo 316 das mesmas Orientações"],
+        )
+        self.assertEqual(
+            tails_for("marcados em conformidade com o n.º 6 da norma EN611, parte 2, de modo permanente"),
+            ["norma EN611"],
+        )
+        # Negative guards: self-references, lower-case standard codes, prose, and bare points.
+        for text in (
+            "previsto na alínea a) do ponto 2 do presente diploma",
+            "nos termos do n.º 6 da norma de 2020",
+            "nos termos do n.º 6 da norma en611",
+            "nos termos do n.º 1 do ponto de vista da Administração",
+        ):
+            self.assertEqual(tails_for(text), [""], text)
+        self.assertEqual(tails_for("nos termos da alínea a) do ponto 2 do artigo 5.º"), ["", ""])
+
+        # Backtracking guard: long whitespace run after a standard code prefix stays linear.
+        adversarial = "nos termos do n.º 6 da norma EN" + " " * 10000 + "x"
+        self.assertEqual(tails_for(adversarial), [""])
+
 
 class Normalizer(unittest.TestCase):
     def test_article_designation(self):
