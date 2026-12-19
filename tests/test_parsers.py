@@ -415,6 +415,48 @@ class Citations(unittest.TestCase):
         citation = build_citations(text, tokenize(text))[0]
         self.assertEqual(text[citation.start : citation.end], "n.º 4 do artigo 256.º")
 
+    def test_artigo_with_numero_prefix(self):
+        # Diretiva n.º 3/2026, artigo 10.º, n.º 2
+        text = "produzindo os efeitos previstos no artigo n.º 68.º, n.º 5 do RRC."
+        citations = build_citations(text, tokenize(text))
+        self.assertEqual(len(citations), 1)
+        self.assertEqual(shape(citations[0]), {"artigo": ["68"], "numero": ["5"]})
+        self.assertEqual(citations[0].tail, "RRC")
+        # Decreto-Lei n.º 86-A/2010, annex, artigo 217.º, alínea a)
+        text = "os limites e os procedimentos previstos nos artigos n.os 219.º a 225.º;"
+        citations = build_citations(text, tokenize(text))
+        self.assertEqual(len(citations), 1)
+        self.assertEqual(shape(citations[0]), {"artigo": ["219", "225"]})
+        self.assertTrue(citations[0].artigo.plural)
+        # Known grammar example in docs/limitations.md and CONTRIBUTING.md
+        text = "nos termos do artigo n.º 14 do Decreto Legislativo Regional n.º 3/2015/A"
+        citations = build_citations(text, tokenize(text))
+        self.assertEqual(len(citations), 1)
+        self.assertEqual(shape(citations[0]), {"artigo": ["14"]})
+        self.assertIsNotNone(citations[0].inst)
+        self.assertEqual(
+            (citations[0].inst.inst["type"], citations[0].inst.inst["number"], citations[0].inst.inst["year"], citations[0].inst.inst["region"]),
+            ("declegreg", "3", 2015, "a"),
+        )
+        # Ascending chain with redundant n.º after artigo
+        text = "nos termos do n.º 2 do artigo n.º 68.º do Código Civil"
+        citations = build_citations(text, tokenize(text))
+        self.assertEqual(len(citations), 1)
+        self.assertEqual(shape(citations[0]), {"artigo": ["68"], "numero": ["2"]})
+        self.assertIsNotNone(citations[0].inst)
+        self.assertEqual(citations[0].inst.inst["text"], "Código Civil")
+        # Negative and boundary guards
+        self.assertEqual(cite("nos termos do artigo, n.º 3"), [{"numero": ["3"]}])
+        self.assertEqual(cite("nos termos do presente artigo n.º 2"), [{"artigo": "rel:presente"}, {"numero": ["2"]}])
+        self.assertEqual(cite("nos termos deste artigo n.º 2"), [{"artigo": "rel:presente"}, {"numero": ["2"]}])
+        self.assertEqual(cite("nos termos do mesmo artigo n.º 2"), [{"artigo": "rel:anafora"}, {"numero": ["2"]}])
+        self.assertEqual(cite("nos termos do artigo n.º 14/2015"), [])
+        self.assertEqual(cite("artigo n.º 2.3"), [])
+        self.assertEqual(cite("nos termos do artigo n.º 14-A do Código Civil"), [{"artigo": ["14-A"]}])
+        self.assertEqual(cite("nos termos do artigo n.º 14-A/2015"), [])
+        self.assertEqual(cite("nos termos do artigo 14-A/2015"), [])
+        self.assertEqual(cite("nos termos do artigo n.º 519-F2/79"), [])
+
 
 class Normalizer(unittest.TestCase):
     def test_article_designation(self):
