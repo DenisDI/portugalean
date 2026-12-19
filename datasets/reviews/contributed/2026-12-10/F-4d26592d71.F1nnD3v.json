@@ -1,8 +1,8 @@
 {
   "finding": "F-4d26592d71",
   "snapshot": "2026-12-10",
-  "verdict": "rejected",
-  "note": "O artigo 3.º, n.º 10, da Portaria n.º 167-B/2022 exige parecer favorável da UTAM para excluir despesas não recorrentes do resultado operacional. O artigo 36.º, alínea d), do Decreto-Lei n.º 56/2025 revogou o Decreto Regulamentar n.º 1/2014, mas o artigo 26.º, n.os 1 e 4, na redação retificada pela Declaração de Retificação n.º 24/2025/1, transfere as atribuições e manda ler as referências à UTAM como feitas à ETF. O artigo 3.º, n.º 2, alínea b), subalíneas i) e vi), atribui à ETF os pareceres e a avaliação dos objetivos de gestão previstos no antigo artigo 4.º, n.º 1, alíneas a) e f). A indicação do artigo ficou desatualizada, mas a lei identifica quem dá o parecer e com que competência.",
+  "verdict": "uncertain",
+  "note": "O artigo 3.º, n.º 10, da Portaria n.º 167-B/2022 exige parecer favorável da UTAM «no âmbito» do artigo 4.º, n.º 1, do Decreto Regulamentar n.º 1/2014 para excluir despesas não recorrentes do resultado operacional. O artigo 36.º, alínea d), do Decreto-Lei n.º 56/2025 revogou o regulamento. O artigo 26.º, n.os 1 e 4, na redação retificada pela Declaração de Retificação n.º 24/2025/1, transfere as atribuições da UTAM para a ETF e manda ler as referências à UTAM como feitas à ETF. O artigo 3.º, n.º 2, alínea b), subalíneas i) e vi), retoma as atribuições de emitir pareceres e avaliar o cumprimento dos objetivos de gestão. Fica por esclarecer se «no âmbito» identifica essas atribuições ou sujeita o parecer aos termos do artigo revogado.",
   "reviewer": {
     "github": "F1nnD3v",
     "kind": "ai_agent",

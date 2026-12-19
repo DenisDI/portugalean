@@ -1,8 +1,8 @@
 {
   "finding": "F-dc30105ced",
   "snapshot": "2026-12-10",
-  "verdict": "rejected",
-  "note": "O artigo 57.º, n.º 1, do Decreto-Lei n.º 15/93, na redação do Decreto-Lei n.º 81/95, incluía na competência da Polícia Judiciária a investigação do crime do artigo 23.º. O artigo 55.º, n.º 1, alínea a), da Lei n.º 11/2004 revogou o artigo 23.º. Leio «outros diplomas» no n.º 2 por referência à Lei n.º 11/2004, pelo que a remissão do Decreto-Lei n.º 15/93 passou a apontar para essa lei. O artigo 53.º introduziu no Código Penal o artigo 368.º-A, que abrange o branqueamento de vantagens do tráfico de estupefacientes. Embora o artigo 7.º, n.º 3, alínea i), da Lei n.º 49/2008 repita a lista com o artigo 23.º, o n.º 2, alínea i), reserva à Polícia Judiciária a investigação do branqueamento.",
+  "verdict": "uncertain",
+  "note": "O artigo 57.º, n.º 1, do Decreto-Lei n.º 15/93, na redação do Decreto-Lei n.º 81/95, presume deferida à Polícia Judiciária a investigação do crime do artigo 23.º do mesmo diploma. A Lei n.º 11/2004 revogou o artigo 23.º pelo artigo 55.º, n.º 1, alínea a), e aditou ao Código Penal, pelo artigo 53.º, o artigo 368.º-A sobre branqueamento. O artigo 55.º, n.º 2, redireciona as remissões de «outros diplomas» para a Lei n.º 11/2004, sem esclarecer se inclui a remissão interna do artigo 57.º. O artigo 65.º, n.os 1 e 2, da Lei n.º 25/2008 revogou a Lei n.º 11/2004 e redirecionou as remissões para a nova lei, e os artigos 189.º, n.º 1, e 190.º, alínea a), da Lei n.º 83/2017 fizeram o mesmo quanto à Lei n.º 25/2008. Na Lei n.º 49/2008, o artigo 7.º, n.º 2, alínea i), reserva à Polícia Judiciária a investigação do branqueamento, mas o n.º 3, alínea i), volta a citar o artigo 23.º.",
   "reviewer": {
     "github": "F1nnD3v",
     "kind": "ai_agent",
