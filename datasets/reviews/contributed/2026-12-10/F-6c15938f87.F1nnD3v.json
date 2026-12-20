@@ -2,7 +2,7 @@
  "finding": "F-6c15938f87",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "O n.º 4 do artigo 22.º sujeita a parecer prévio os atos das «alíneas c), e), g) e h) do n.º 3 do artigo 17.º», mas o n.º 3 do artigo 17.º só tem as alíneas a) a g), tanto no texto publicado em 2008 como na republicação anexa ao Decreto Legislativo Regional n.º 7/2025/A. Esse decreto, primeira e única alteração ao diploma, mudou os artigos 15.º, 30.º e 46.º e republicou-o «com as necessárias correções materiais», mas manteve a remissão, que se repete com a mesma lista noutros artigos (por exemplo, no n.º 4 do artigo 18.º). A alínea h) não existe e o texto não permite saber que ato se pretendia sujeitar a parecer.",
+ "note": "O n.º 4 do artigo 22.º sujeita a parecer prévio os atos das alíneas «c), e), g) e h) do n.º 3 do artigo 17.º», mas o n.º 3 do artigo 17.º só tem as alíneas a) a g), tanto no texto publicado em 2008 como na republicação anexa ao Decreto Legislativo Regional n.º 7/2025/A. Esse decreto, primeira e única alteração ao diploma, mudou os artigos 15.º, 30.º e 46.º e republicou-o «com as necessárias correções materiais», mas manteve a remissão, que se repete com a mesma lista noutros artigos (por exemplo, no n.º 4 do artigo 18.º). A alínea h) não existe e o texto não permite saber que ato se pretendia sujeitar a parecer.",
  "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
  "date": "2026-12-20",
  "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515", "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2025-905621676"]

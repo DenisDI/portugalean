@@ -2,7 +2,7 @@
  "finding": "F-acbf277d7b",
  "snapshot": "2026-12-10",
  "verdict": "rejected",
- "note": "O artigo 176.º da Lei n.º 52/2008 é uma norma transitória: diz que a regra do n.º 1 do artigo 51.º (mandato de cinco anos do Presidente do Supremo Tribunal de Justiça, sem reeleição) só se aplica aos mandatos iniciados depois da entrada em vigor dessa lei. O artigo 187.º, alínea a), da Lei n.º 62/2013 revogou os artigos 1.º a 159.º da Lei n.º 52/2008, entre eles o artigo 51.º, mas não o artigo 176.º, e a mesma regra passou para o artigo 61.º, n.º 1, da Lei n.º 62/2013, com a mesma redação. A remissão serviu uma só vez, para os mandatos em curso em 2008, e a norma está esgotada; não há regra viva que fique sem objeto.",
+ "note": "O artigo 176.º da Lei n.º 52/2008 é uma norma transitória: diz que a regra do n.º 1 do artigo 51.º (mandato de cinco anos do Presidente do Supremo Tribunal de Justiça, sem reeleição) só se aplica aos mandatos iniciados depois da entrada em vigor dessa lei. O artigo 187.º, alínea a), da Lei n.º 62/2013 revogou os artigos 1.º a 159.º da Lei n.º 52/2008, entre eles o artigo 51.º, mas não o artigo 176.º, e a mesma regra passou para o artigo 61.º, n.º 1, da Lei n.º 62/2013, com a mesma redação. A remissão serviu uma só vez, para os mandatos em curso à data da entrada em vigor da Lei n.º 52/2008, e a norma está esgotada; não há regra viva que fique sem objeto.",
  "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
  "date": "2026-12-20",
  "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251", "https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514"]
