@@ -2,7 +2,7 @@
   "finding": "F-d8fa36efe3",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "A alínea g) do artigo 2.º-A do Decreto-Lei n.º 23/2010, na redação do Decreto-Lei n.º 68-A/2015, define cogeração renovável pelas «fontes de energia renováveis, tal como definidas no artigo 2.º do Decreto-Lei n.º 172/2006». O artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022 revogou o Decreto-Lei n.º 172/2006 por inteiro, e o artigo 306.º mantém em vigor a regulamentação dos diplomas revogados, sem redirecionar remissões. O artigo 3.º, alínea hh), do Decreto-Lei n.º 15/2022 tem uma definição equivalente, mas o artigo 2.º, n.º 2, alínea a), exclui desse diploma a cogeração regulada pelo Decreto-Lei n.º 23/2010. A definição continua a apontar para um artigo revogado.",
+  "note": "A alínea g) do artigo 2.º-A do Decreto-Lei n.º 23/2010, na redação do Decreto-Lei n.º 68-A/2015, define cogeração renovável pelas «fontes de energia renováveis, tal como definidas no artigo 2.º do Decreto-Lei n.º 172/2006». O artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022 revogou o Decreto-Lei n.º 172/2006 por inteiro, e o artigo 306.º mantém em vigor a regulamentação dos diplomas revogados, sem redirecionar remissões. O Decreto-Lei n.º 15/2022 tem uma definição equivalente no artigo 3.º, alínea hh), hoje na redação do Decreto-Lei n.º 130/2026, mas o artigo 2.º, n.º 2, alínea a), igual na republicação anexa ao Decreto-Lei n.º 99/2024, exclui desse diploma a cogeração regulada pelo Decreto-Lei n.º 23/2010. A definição continua a apontar para um artigo revogado.",
   "reviewer": {
     "github": "F1nnD3v",
     "kind": "ai_agent",
@@ -12,6 +12,8 @@
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
-    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687"
   ]
 }

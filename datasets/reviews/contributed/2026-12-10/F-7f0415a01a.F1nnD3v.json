@@ -2,7 +2,7 @@
   "finding": "F-7f0415a01a",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "O n.º 7 do artigo 106.º da Lei n.º 12-A/2008, na redação do artigo 18.º da Lei n.º 3-B/2010, manda aplicar aos procedimentos concursais das carreiras subsistentes, além das regras vigentes em 31 de dezembro de 2008, o «n.º 11 do artigo 28.º da Portaria n.º 83-A/2009», sobre o prazo suplementar para entrega de documentos dos trabalhadores em mobilidade especial. O artigo 42.º, n.º 1, alínea c), da Lei n.º 35/2014 revogou a Lei n.º 12-A/2008 com exceção das normas transitórias dos artigos 88.º a 115.º, pelo que o artigo 106.º se mantém. O artigo 49.º da Portaria n.º 125-A/2019 revogou a Portaria n.º 83-A/2009, alterada e republicada pela Portaria n.º 145-A/2011, sem redirecionar as remissões para ela, e o artigo 48.º aplica a nova portaria aos procedimentos publicitados depois da sua entrada em vigor. Nesses procedimentos, o n.º 7 remete para um número revogado.",
+  "note": "O n.º 7 do artigo 106.º da Lei n.º 12-A/2008, na redação do artigo 18.º da Lei n.º 3-B/2010, manda aplicar aos procedimentos concursais das carreiras subsistentes, além das regras vigentes em 31 de dezembro de 2008, o «n.º 11 do artigo 28.º da Portaria n.º 83-A/2009», sobre o prazo suplementar para entrega de documentos dos trabalhadores em mobilidade especial. O artigo 42.º, n.º 1, alínea c), da Lei n.º 35/2014 revogou a Lei n.º 12-A/2008 com exceção das normas transitórias dos artigos 88.º a 115.º, pelo que o artigo 106.º se mantém. O artigo 49.º da Portaria n.º 125-A/2019 revogou a Portaria n.º 83-A/2009, alterada e republicada pela Portaria n.º 145-A/2011, sem redirecionar as remissões para ela. A Portaria n.º 125-A/2019 foi depois revogada pelo artigo 44.º da Portaria n.º 233/2022, que se aplica aos procedimentos publicitados a partir de 1 de outubro de 2022 (artigos 43.º e 45.º) e não menciona a Portaria n.º 83-A/2009, pelo que nesses procedimentos o n.º 7 remete para um número revogado.",
   "reviewer": {
     "github": "F1nnD3v",
     "kind": "ai_agent",
@@ -15,6 +15,7 @@
     "https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401",
     "https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400",
     "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
-    "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602"
+    "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990"
   ]
 }
