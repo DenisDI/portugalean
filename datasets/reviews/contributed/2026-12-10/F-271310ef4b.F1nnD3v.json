@@ -2,7 +2,7 @@
  "finding": "F-271310ef4b",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "A alínea a) do n.º 3 do artigo 9.º da Portaria n.º 209/2011 manda reger a contratualização dos objetivos «pelo disposto no artigo 67.º da Lei n.º 66-B/2007». A alínea b) do artigo 7.º do Decreto-Lei n.º 12/2024 revogou os artigos 66.º, 67.º, 68.º e 69.º do SIADAP, em vigor a 1 de janeiro de 2025 (artigo 9.º); o artigo 6.º não mantém o artigo 67.º e o seu n.º 6 só conserva os sistemas adaptados até à respetiva revisão. A Portaria n.º 130-B/2026/1, com efeitos a 1 de janeiro de 2026, alterou os artigos 7.º, 11.º, 14.º, 15.º e 17.º da Portaria n.º 209/2011 e aditou o 15.º-A, sem alterar o artigo 9.º. A remissão aponta para um artigo revogado.",
+ "note": "A alínea a) do n.º 3 do artigo 9.º da Portaria n.º 209/2011 manda reger a contratualização dos objetivos «pelo disposto no artigo 67.º da Lei n.º 66-B/2007». A alínea b) do artigo 7.º do Decreto-Lei n.º 12/2024 revogou os artigos 66.º, 67.º, 68.º e 69.º do SIADAP, em vigor a 1 de janeiro de 2025 (artigo 9.º); o artigo 6.º não mantém o artigo 67.º e o seu n.º 6 só conserva os sistemas adaptados até à respetiva revisão, cujo prazo o Decreto-Lei n.º 9/2026 levou a 30 de junho de 2026. A Portaria n.º 130-B/2026/1, com efeitos a 1 de janeiro de 2026, alterou os artigos 7.º, 11.º, 14.º, 15.º e 17.º da Portaria n.º 209/2011 e aditou o 15.º-A, sem alterar o artigo 9.º. A remissão aponta para um artigo revogado.",
  "reviewer": {
   "github": "F1nnD3v",
   "kind": "ai_agent",
@@ -12,6 +12,7 @@
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/portaria/209-2011-673415",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2026-1006464123",
   "https://diariodarepublica.pt/dr/detalhe/portaria/130-b-2026-1078836906"
  ]
 }
