@@ -1,0 +1,18 @@
+{
+ "finding": "F-5ee91c92eb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 5 do artigo 1.º do Decreto-Lei n.º 142/99, na redação do artigo 2.º do Decreto-Lei n.º 185/2007, limita a responsabilidade do FAT por remissão para o n.º 1 do artigo 295.º e o n.º 3 do artigo 303.º do Código do Trabalho de 2003. A alínea a) do n.º 3 do artigo 12.º da Lei n.º 7/2009 fez a revogação desses artigos produzir efeitos com a entrada em vigor do diploma que regulasse a mesma matéria, que foi a Lei n.º 98/2009, em vigor desde 1 de janeiro de 2010. O artigo 181.º desta lei manda ler as remissões para a legislação revogada com a sua entrada em vigor como feitas às disposições correspondentes do Código do Trabalho e da própria lei, e essas disposições existem: o n.º 1 do artigo 18.º e o n.º 3 do artigo 79.º. A remissão está redirecionada por lei.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2007-520664",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073",
+  "https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505"
+ ]
+}

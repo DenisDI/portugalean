@@ -1,0 +1,18 @@
+{
+ "finding": "F-8f76d63837",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 156.º do RJACSR, aprovado pelo Decreto-Lei n.º 10/2015, impõe sigilo a quem conhece os dados do cadastro comercial «nos termos do n.º 1 do artigo 17.º da Lei n.º 67/98». O n.º 1 do artigo 66.º da Lei n.º 58/2019 revogou a Lei n.º 67/98 sem norma que redirecione as remissões; o dever de confidencialidade está agora no n.º 2 do seu artigo 10.º. O n.º 3 do artigo 67.º da Lei n.º 59/2019 redireciona as remissões para a Lei n.º 67/98 apenas quanto a tratamentos pelas autoridades competentes em matéria penal, e o cadastro tem os fins do artigo 149.º do RJACSR. A remissão aponta para uma lei revogada.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

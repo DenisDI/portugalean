@@ -1,0 +1,18 @@
+{
+ "finding": "F-830028031b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea b) do n.º 2 do artigo 4.º do Regulamento da CMVM n.º 7/2003, na redação do Regulamento da CMVM n.º 2/2018, fixa a taxa pela «modificação, retirada ou revisão da oferta prevista nos artigos 128.º, 129.º e 172.º» do Código dos Valores Mobiliários. O artigo 172.º, «Revisão da oferta», na redação do Decreto-Lei n.º 357-A/2007 retificada pela Declaração de Rectificação n.º 117-A/2007, permitia ao oferente reduzir em pelo menos 2 % o preço anunciado, e foi revogado pela alínea g) do artigo 21.º da Lei n.º 99-A/2021. O artigo 16.º da mesma lei aditou o artigo 128.º-A, também «Revisão da oferta», mas a lei não tem norma que redirecione as remissões para o artigo 172.º. A remissão aponta para um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2018-115596283",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

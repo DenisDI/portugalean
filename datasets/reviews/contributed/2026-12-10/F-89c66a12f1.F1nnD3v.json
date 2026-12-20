@@ -1,0 +1,17 @@
+{
+ "finding": "F-89c66a12f1",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 3.º da Portaria n.º 275/2010 aplica à reapreciação das alterações da autorização as taxas das alíneas a), b) e c) do artigo 2.º; a alínea c) era a apreciação do pedido de autorização de serviço comum. O artigo 4.º da Portaria n.º 44/2026/1 revogou a alínea c), e o seu artigo 2.º alterou os artigos 2.º, 4.º e 5.º sem atualizar o artigo 3.º. Mas o artigo 3.º da mesma portaria aplica as taxas atualizadas «apenas aos requerimentos apresentados após a sua entrada em vigor», o que deixa os pedidos anteriores no regime antigo. Para esses pedidos a remissão ainda pode servir, por isso a leitura é incerta.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/275-2010-614976",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/189-2015-67590381",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/44-2026-1027770662"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-be718e9a69",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea a) do n.º 1 do artigo 47.º do Decreto-Lei n.º 310/2002, na redação do Decreto-Lei n.º 204/2012, pune a violação dos deveres das alíneas b), c), d), e) e i) do artigo 8.º, que eram deveres do guarda-noturno. A alínea b) do n.º 1 do artigo 42.º da Lei n.º 105/2015 revogou os artigos 4.º a 9.º-I do decreto-lei, e a lei nova tem os seus deveres no artigo 8.º e as coimas no artigo 35.º, sem norma que redirecione as remissões antigas. O artigo 41.º põe os guardas em atividade sob a lei nova e não mantém o artigo 8.º antigo. A remissão aponta para alíneas revogadas.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799",
+  "https://diariodarepublica.pt/dr/detalhe/lei/105-2015-70095691"
+ ]
+}

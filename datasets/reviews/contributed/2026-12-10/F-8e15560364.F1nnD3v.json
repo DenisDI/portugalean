@@ -1,0 +1,18 @@
+{
+ "finding": "F-8e15560364",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 64.º do Regulamento Específico da Área Temática Ação Climática e Sustentabilidade, anexo à Portaria n.º 125/2024/1, não está dividido em números e remete para os objetivos «previstos no número anterior». Os objetivos estão no artigo 63.º, e o artigo 71.º, com a mesma construção, diz «previstos no artigo anterior». As Portarias n.os 208/2024/1, 208/2025/1 e 275/2026/1 alteraram outros artigos, a última o artigo 63.º, e o artigo 64.º mantém a redação original. O número citado não existe; a remissão devia ser para o artigo anterior.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/125-2024-858167926",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/208-2024-887665682",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/208-2025-917272307",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714"
+ ]
+}

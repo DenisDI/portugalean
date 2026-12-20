@@ -1,0 +1,16 @@
+{
+ "finding": "F-a730ed10fd",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 3 do artigo 141.º do Decreto-Lei n.º 176/2006 remete para os «artigos 14.º a 39.º», que são a secção i, «Disposições gerais», do capítulo ii, «Autorização de introdução no mercado». O artigo 11.º do Decreto-Lei n.º 128/2013 revogou alguns artigos desse intervalo, entre eles os artigos 32.º a 36.º, 38.º e 39.º, e a republicação no anexo II do mesmo decreto-lei imprime o artigo 141.º com o mesmo intervalo e o artigo 39.º como revogado. O intervalo delimita a secção, que continua a ter artigos em vigor, e a revogação do último não deixa a remissão sem objeto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2006-540387",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-054fbd6003",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º do Decreto-Lei n.º 165-C/2009 aditou ao Decreto-Lei n.º 165/2006 o artigo 36.º-A com seis números, e o n.º 4 obriga o Instituto Camões, I. P., ao pagamento das contribuições para o regime geral, que é o caso cuja taxa o artigo 90.º do Decreto Regulamentar n.º 1-A/2011 fixa. As republicações do Decreto-Lei n.º 165/2006 feitas pelo Decreto-Lei n.º 234/2012 e pelo Decreto-Lei n.º 65-A/2016 também imprimem o n.º 4. O texto consolidado do DRE corta o artigo na alínea b) do n.º 1: o erro é da consolidação, a reportar ao DRE. A revogação do Decreto-Lei n.º 165/2006 pela alínea a) do n.º 1 do artigo 57.º do Decreto-Lei n.º 226/2026 entra em vigor a 11 de dezembro de 2026, nos termos do artigo 60.º, depois desta versão.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-a-2011-406905",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887"
+ ]
+}

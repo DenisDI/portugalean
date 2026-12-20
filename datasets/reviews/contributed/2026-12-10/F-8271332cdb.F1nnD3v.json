@@ -1,0 +1,16 @@
+{
+ "finding": "F-8271332cdb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º do Decreto-Lei n.º 250/2012 deu nova redação ao n.º 8 do artigo 46.º e ao artigo 114.º do Código do Registo Comercial. O artigo 114.º, a que o Decreto-Lei n.º 247-B/2008 dera quatro números, passou a ter oito: os n.os 1 a 3 são novos, os n.os 4 a 7 são os antigos n.os 1 a 4, e o n.º 8 manda notificar o interessado quando não forem pagos os emolumentos e taxas devidos e não tiver havido rejeição. O texto consolidado do DRE acaba no n.º 7, por isso o n.º 8 citado existe e o erro é da consolidação, a reportar ao DRE.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2012-191168",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360"
+ ]
+}

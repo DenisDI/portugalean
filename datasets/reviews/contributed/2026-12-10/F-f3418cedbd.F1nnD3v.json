@@ -1,0 +1,17 @@
+{
+ "finding": "F-f3418cedbd",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 6.º da Portaria n.º 82-B/2020 aditou ao regulamento aprovado pela Portaria n.º 50/2016 o artigo 23.º, «Norma Transitória», que derroga, «no período de 18 de março a 31 de dezembro de 2020», a subalínea iv) da alínea b) do n.º 4 do artigo 8.º, sobre bens de custo unitário igual ou inferior a mil euros, na redação da Portaria n.º 400/2019. O artigo 2.º da Portaria n.º 176/2021, de 20 de agosto, revogou essa subalínea. A derrogação esgotou-se a 31 de dezembro de 2020, antes da revogação, e a remissão já não tem efeito a corrigir.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/82-b-2020-130954770",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/400-2019-126774995",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/176-2021-169945280"
+ ]
+}
