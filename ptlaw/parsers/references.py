@@ -161,6 +161,10 @@ _REGISTER_ENTRY = re.compile(r"\b(?:descrit|inscrit|registad)[oa]s?\b[^;]{0,400}
 _MATRIZ_ENTRY = re.compile(r"\bmatriz\s+predial\b[^;]{0,120}\bsob\s+o\s+artigo\s+$", re.IGNORECASE)
 _ORDINAL_NUMBER = re.compile(r"\d+\.[ºo°]")
 _SUFFIXED_ARTICLE = re.compile(rf"\d{{1,4}}{_ORD}{_SUFFIX}")
+_SAME_PROVISION = re.compile(r"(?:\s*,\s*|\s+)(?:(?:amb[oa]s|tod[oa]s)\s+)?do\s+mesmo\s+preceito\b", re.IGNORECASE)
+# Portaria 57/2015, art. 4.º: "n.os 2, 3 e 3-A do mesmo preceito".
+# Only this explicit owner distinguishes 3-A here from the start of an act number.
+_QUALIFIED_NUM = r"\d{1,3}(?:-[A-Za-z])?"
 # Portaria 218/2014, art. 9.º: "nº 2 do mesmo artigo 5º". A bare nº
 # can also number an act or an address. Require the article in this form.
 _SHORT_NUM = rf"nº(?=\s+\d{{1,3}}\s+do\s+(?:mesmo|referido)\s+artigo[^\S\r\n]+{_PRINTED_ORDINAL})"
@@ -170,7 +174,8 @@ _SHORT_NUM = rf"nº(?=\s+\d{{1,3}}\s+do\s+(?:mesmo|referido)\s+artigo[^\S\r\n]+{
 _NUM = re.compile(
     rf"(?<![A-Za-zÀ-ÿ])(?:(?P<head>n\.\s?[ºo°]s?|números?|{_SHORT_NUM})\s+"
     r"|(?P<sup>n\.\s?<sup>\s*[ºo°]s\s*</sup>(?:\s*<sup>\s+</sup>)?)\s*)"
-    rf"(?P<list>{_NUMVAL}(?:{_LIST_SEP}{_NUMVAL})*)(?P<open>\s+e\s+seguintes)?",
+    rf"(?:(?P<qualified>{_QUALIFIED_NUM}(?:{_LIST_SEP}{_QUALIFIED_NUM})*)(?={_SAME_PROVISION.pattern})|"
+    rf"(?P<list>{_NUMVAL}(?:{_LIST_SEP}{_NUMVAL})*))(?P<open>\s+e\s+seguintes)?",
     re.IGNORECASE,
 )
 # Numbers of a table or annex, or a list ending in "13.º e os anexos iv e v
@@ -495,6 +500,10 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
             continue
         if match["sup"] and _OTHER_NUMBERING.match(text, match.end()):
             continue
+        if match["qualified"]:
+            items = _items(match["qualified"], match.start("qualified"), _QUALIFIED_NUM, str.upper)
+            found.append(Token("numero", match.start(), match.end(), items))
+            continue
         plural = match["sup"] is not None or match["head"].lower().endswith("s")
         listing = match.group("list")
         if not plural and not _LIST_THEN_OF.match(text, match.end("list")):
@@ -734,6 +743,7 @@ class Citation:
     coordinated_with_next: bool = False  # joined to the next chain by "e", "ou", ","
     tail: str = ""  # "do regime jurídico ...": what the article belongs to, when not recognised
     tokens: list[Token] = field(default_factory=list)
+    same_provision: bool = False  # "do mesmo preceito", possibly shared by a list
 
     def lowest(self) -> str:
         for level in ("sub", "alinea", "numero", "artigo"):
@@ -826,7 +836,10 @@ def build_citations(text: str, tokens: list[Token]) -> list[Citation]:
                 used[last + 1] = True
                 last += 1
 
-        if citation.inst is None and top.kind != "rel":
+        # "DO MESMO PRECEITO" can otherwise look like a capitalised act name.
+        if citation.inst is None and citation.artigo is None and _SAME_PROVISION.match(text, top.end):
+            citation.same_provision = True
+        elif citation.inst is None and top.kind != "rel":
             # "artigo 22.º-A do regime jurídico das obras ...": the provision belongs to
             # something this parser cannot name. It is then not a provision of this law.
             tail = _TAIL.match(text, top.end)
@@ -860,6 +873,14 @@ def build_citations(text: str, tokens: list[Token]) -> list[Citation]:
             starts_low = LEVELS.get(following.lowest(), 3) <= LEVELS.get(current.highest(), 3)
             if (goes_higher and starts_low) or (names_more and LEVELS.get(following.lowest(), 3) <= LEVELS.get(current.highest(), 3)):
                 current.shares_head_with_next = True
+    # "No n.º 2 e no n.º 3 do mesmo preceito": a single qualifier can
+    # govern a whole list. Walk it once, stopping at an explicit owner.
+    for i in reversed(range(len(citations) - 1)):
+        current = citations[i]
+        if current.coordinated_with_next and citations[i + 1].same_provision and not (
+            current.artigo or current.inst or current.tail or any(t.kind == "rel" for t in current.tokens)
+        ):
+            current.same_provision = True
     return citations
 
 

@@ -81,6 +81,18 @@ class Citations(unittest.TestCase):
         found = cite("aplica-se o disposto na alínea m) do n.º 1 do artigo 3.º e no artigo 498.º")
         self.assertEqual(found, [{"artigo": ["3"], "numero": ["1"], "alinea": ["m"]}, {"artigo": ["498"]}])
 
+    def test_suffixed_numero_qualified_by_same_provision(self):
+        # Portaria 57/2015, art. 4.º: 3-A is part of the list, not an act.
+        text = "as disposições previstas nos n.os 2, 3 e 3-A do mesmo preceito."
+        citation, = build_citations(text, tokenize(text))
+        self.assertEqual(shape(citation), {"numero": ["2", "3", "3-A"]})
+        self.assertEqual(text[citation.start:citation.end], "n.os 2, 3 e 3-A")
+        self.assertTrue(citation.same_provision)
+        self.assertEqual(cite("No n.º 3-A do mesmo preceito."), [{"numero": ["3-A"]}])
+        self.assertEqual(cite("No n.º 3-a do mesmo preceito."), [{"numero": ["3-A"]}])
+        self.assertEqual(cite("Nos n.os 3-A e 4 do mesmo preceito."), [{"numero": ["3-A", "4"]}])
+        self.assertEqual(cite("n.º 3-A/2015"), [])
+
     def test_suffixed_article(self):
         self.assertEqual(cite("ao abrigo do estabelecido no n.º 2 do artigo 28.º-A, consideram-se")[0]["artigo"], ["28-A"])
 

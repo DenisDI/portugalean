@@ -139,6 +139,83 @@ class Pipeline(unittest.TestCase):
         updated = self.ws.reference("b1/art-2195/al-b", "n.º 2 do artigo 2192.º")
         self.assertEqual((updated["status"], updated["target_id"]), (M.RESOLVED, f"{CC}#b1/art-2192/n-2"))
 
+    def test_same_provision_does_not_default_to_the_citing_article(self):
+        # DLR 13/2010/A, art. 2.º, also republished by DLR 17/2019/A.
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+
+        def statuses(text):
+            article = dict(corpus.prov[f"{CC}#b1/art-2192"], text=text)
+            ctx = ArticleContext(corpus, article)
+            return [t.status for i in range(len(ctx.citations)) for t, _ in resolve_citation(ctx, i)]
+
+        # Alínea a) names article 6 of the POTRAA rules, outside b)'s sentence.
+        text = "b) Dos n.os 3 e 4 do mesmo preceito, para todo o território da Região Autónoma dos Açores."
+        self.assertEqual(statuses(text), [M.AMBIGUOUS, M.AMBIGUOUS])
+        # Even a coincidental local match (live or repealed) cannot establish the antecedent.
+        self.assertEqual(statuses("Nos n.os 2 e 3 do mesmo preceito."), [M.AMBIGUOUS, M.AMBIGUOUS])
+        self.assertEqual(statuses("Na alínea b) do mesmo preceito."), [M.AMBIGUOUS])
+        self.assertEqual(statuses("Nos n.os 2 e 3."), [M.RESOLVED, M.RESOLVED_REVOKED])
+        self.assertEqual(statuses("No n.º 2, ao abrigo do mesmo preceito."), [M.RESOLVED])
+        self.assertEqual(statuses("No n.º 2, no n.º 3 ou no n.º 4 do mesmo preceito."), [M.AMBIGUOUS] * 3)
+        self.assertEqual(statuses("Na alínea a) e na alínea b) DO MESMO\nPRECEITO."), [M.AMBIGUOUS] * 2)
+        self.assertEqual(statuses("No n.º 2. No n.º 3 do mesmo preceito."), [M.RESOLVED, M.AMBIGUOUS])
+        self.assertEqual(statuses("No n.º 2 do presente artigo e no n.º 3 do mesmo preceito."),
+                         [M.RESOLVED, M.AMBIGUOUS])
+
+        for text in (
+            "No n.º 2 e no n.º 3, ambos do mesmo preceito.",
+            "Nas alíneas a) e b), ambas do mesmo preceito legal.",
+            "Nos n.os 2 e 3, todos do mesmo preceito.",
+            "Nos n.os 2 e 3, do mesmo preceito.",
+            "No n.º 2 e no número anterior do mesmo preceito.",
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(statuses(text), [M.AMBIGUOUS] * 2)
+        self.assertEqual(statuses("No n.º 99. No n.º 3 do mesmo preceito."), [M.TARGET_MISSING, M.AMBIGUOUS])
+        self.assertEqual(statuses("No n.º 2 do mesmo preceito e no n.º 3."), [M.AMBIGUOUS, M.RESOLVED_REVOKED])
+
+    def test_same_provision_in_parallel_alineas(self):
+        # DL 252/2000, arts. 34, 35 and 41: sibling alíneas refer to the
+        # previous número, sometimes through an intervening "mesmo número".
+        from ptlaw.analysis.pipeline import Unit
+
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+        article = corpus.prov[f"{CC}#b1/art-1775"]
+
+        def last(*parts, intro=""):
+            ctx = ArticleContext(corpus, dict(article, text=intro + "\n".join(parts)))
+            first, second = ctx.units
+            first.start = first.end = second.start = 0
+            second.end = len(ctx.text)
+            start = len(intro)
+            for part in parts:
+                end = start + len(part)
+                second.children.append(Unit(second.id + "/al-" + part[0], "alinea", part[0], start, end, second, []))
+                start = end + 1
+            return [(t.status, t.target_id) for i, citation in enumerate(ctx.citations)
+                    if citation.start >= second.children[-1].start for t, _ in resolve_citation(ctx, i)]
+
+        lead = "a) Com as competências previstas nas alíneas a) a c) do número precedente;"
+        tail = "b) Com as competências previstas nas alíneas d) e e) do mesmo preceito."
+        expected = [(M.RESOLVED, article["id"] + "/n-1/al-" + letter) for letter in "de"]
+        self.assertEqual(last(lead, tail), expected)
+        for same in ("mesmo número", "mesmo  número", "MESMO\nNÚMERO"):
+            with self.subTest(same=same):
+                self.assertEqual(last(lead.replace("número precedente", "n.º 1"),
+                                      f"b) Alínea c) do {same};", "c" + tail[1:]), expected)
+        shared = "b) Na alínea d) e na alínea e) do n.º 3 do mesmo preceito."
+        self.assertEqual(last(lead, shared), [(M.AMBIGUOUS, None)] * 2)
+        self.assertEqual(last(lead, tail, intro="2 - Sem prejuízo do artigo 5.º:\n"), [(M.AMBIGUOUS, None)] * 2)
+        for owner in ("n.º 2", "n.º 1 do artigo anterior", "n.os 1 e 2", "n.º 1 do mesmo preceito", "n.º 1 e seguintes"):
+            with self.subTest(owner=owner):
+                self.assertEqual(last(lead.replace("número precedente", owner), tail), [(M.AMBIGUOUS, None)] * 2)
+        self.assertEqual(last(lead.replace("a) a c)", "x) a z)"), tail), [(M.AMBIGUOUS, None)] * 2)
+        self.assertEqual(last(lead, "b) Alínea z) do mesmo preceito."), [(M.AMBIGUOUS, None)])
+
     def test_numeros_kept_in_force_by_another_provision(self):
         # DL 54/2024, art. 27.º, using the fixture's live n.º 2 and repealed n.º 3.
         conn = self.ws.db()

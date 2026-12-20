@@ -641,6 +641,7 @@ class ArticleContext:
         self.tokens = tokenize(self.text, corpus.known_pattern)
         self.citations = build_citations(self.text, self.tokens)
         self.inst_tokens = [t for t in self.tokens if t.kind == "inst"]
+        self._sentence_bounds: dict[tuple[int, int], list[tuple[int, int]]] = {}
 
     def unit_at(self, offset: int) -> Unit | None:
         """Smallest unit whose text contains ``offset``."""
@@ -663,7 +664,11 @@ class ArticleContext:
         start, end = self.own_segment(unit)
         if not (start <= offset < end):
             return start, end
-        for lo, hi in _sentences(self.text, start, end):
+        # Multiple items in one list share the same source segment.
+        key = (start, end)
+        if key not in self._sentence_bounds:
+            self._sentence_bounds[key] = _sentences(self.text, start, end)
+        for lo, hi in self._sentence_bounds[key]:
             if lo <= offset < hi:
                 return lo, hi
         return start, end
@@ -770,6 +775,51 @@ class ArticleContext:
                 return token
         return None
 
+    def parallel_alineas(self, index: int, unit: Unit | None) -> bool:
+        """DL 252/2000, arts. 34, 35 and 41: an adjacent sibling names the
+        preceding número. Keep the existing unique-alínea resolution only
+        when it agrees with that antecedent for every letter in the list."""
+        citation = self.citations[index]
+        if not unit or unit.kind != "alinea" or not unit.parent or unit.parent.kind != "numero":
+            return False
+        if not citation.alinea or citation.numero or citation.sub or not citation.alinea.items:
+            return False
+        # A following número can govern the whole list ("alínea d) e na
+        # alínea e) do n.º 3"). Its owner takes precedence over a sibling.
+        if citation.shares_head_with_next or self.article_cited_before(citation, unit, wide=True):
+            return False
+        parent = unit.parent
+        if not self.article["structure_ok"] or self.article["id"] in self.corpus.repeating:
+            return False
+        position = next((i for i, u in enumerate(self.units) if u is parent), None)
+        if not position or self.foreign_instrument_in_article(citation.start):
+            return False
+        previous = self.units[position - 1]
+        letters = {a.designation for a in previous.children if a.kind == "alinea"}
+        requested = {item.value for item in citation.alinea.items}
+        if not requested <= letters or any(
+            a.designation in requested for n in self.units if n is not previous for a in n.children if a.kind == "alinea"
+        ):
+            return False
+        # Art. 35.º has an intervening "do mesmo número". Do not jump over
+        # a different citation, an empty sibling or an explicit article.
+        for sibling in reversed(parent.children[:parent.children.index(unit)]):
+            if not index:
+                return False
+            index -= 1
+            prior = self.citations[index]
+            if self.unit_at(prior.start) is not sibling or not prior.alinea or prior.artigo or prior.inst or prior.tail:
+                return False
+            num = prior.numero
+            if prior.same_provision or not prior.alinea.items or any(i.value not in letters for i in prior.alinea.items):
+                return False
+            if not num or num.plural or num.open_ended:
+                return False
+            if num.which == "anafora" and self.text[num.start:num.end].casefold().split() == ["mesmo", "número"]:
+                continue
+            return num.which == "anterior" or (len(num.items) == 1 and num.items[0].value == previous.designation)
+        return False
+
     def article_of_a_later_member(self, index: int) -> Citation | None:
         """The next member of the same enumeration that names an article, when it cites a
         provision of that article: "na alínea a), na subalínea i) da alínea b) e na alínea c) do
@@ -830,11 +880,12 @@ def resolve_citation(ctx: ArticleContext, index: int) -> list[tuple[Target, bool
     """All references made by citation ``index`` of the article: (target, is_range_end)."""
     citation = ctx.citations[index]
     unit = ctx.unit_at(citation.start)
+    parallel = citation.same_provision and ctx.parallel_alineas(index, unit)
     out: list[tuple[Target, bool]] = []
     for combo in _combinations(citation):
         target = Target(M.RESOLVED, "explicit")
         try:
-            _resolve(ctx, index, citation, unit, combo, target)
+            _resolve(ctx, index, citation, unit, combo, target, parallel=parallel)
         except _Stop as stop:
             target.status, target.note = stop.status, stop.note
             for key, value in stop.fields.items():
@@ -1071,7 +1122,7 @@ def _recalled_owner(ctx: ArticleContext, index: int, number: str) -> tuple[dict,
     return ctx.corpus.instruments[first.instrument], first.body
 
 
-def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | None, combo: dict, target: Target) -> None:
+def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | None, combo: dict, target: Target, *, parallel: bool) -> None:
     corpus, source_inst, article = ctx.corpus, ctx.inst, ctx.article
     rel = {level: getattr(citation, level) for level in ("artigo", "numero", "alinea") if getattr(citation, level) is not None and getattr(citation, level).kind == "rel"}
     inherited: Citation | None = None
@@ -1200,9 +1251,14 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
             # "Não obstante o disposto no n.º 1 ... da obrigação referida na sua alínea b)":
             # the alínea belongs to whatever "sua" stands for.
             raise _Stop(M.AMBIGUOUS, "possessive form ('sua alínea'): refers to a provision named earlier", ref_type="relative")
-        if not anchored:
+        # Even "número anterior" loses its local anchor in "número anterior do mesmo preceito".
+        if not anchored or citation.same_provision:
             if ctx.article_cited_before(citation, unit) is not None:
                 raise _Stop(M.AMBIGUOUS, "no article named; another article is cited earlier in the sentence", ref_type="relative")
+            # DLR 13/2010/A, art. 2.º b): "Dos n.os 3 e 4 do mesmo preceito"
+            # looks back to a), even if the citing article has matching numbers.
+            if citation.same_provision and not parallel:
+                raise _Stop(M.AMBIGUOUS, "'do mesmo preceito' refers to a provision named earlier", ref_type="relative")
             later = None if citation.shares_head_with_next else ctx.article_of_a_later_member(index)
             if later is not None:
                 raise _Stop(M.AMBIGUOUS, f"no article named; '{ctx.text[later.start : later.end]}', later in the same enumeration, names one", ref_type="relative")
