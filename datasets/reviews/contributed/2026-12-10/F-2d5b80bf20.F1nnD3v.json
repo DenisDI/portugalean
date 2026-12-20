@@ -1,0 +1,17 @@
+{
+ "finding": "F-2d5b80bf20",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 26.º, n.º 1, do Decreto-Lei n.º 154/2013 afasta, na decisão de elaborar um plano municipal para um projeto PIN, o n.º 2 do artigo 77.º do Decreto-Lei n.º 380/99 (prazo para sugestões fixado na deliberação que determina a elaboração do plano). O Decreto-Lei n.º 80/2015, artigo 205.º, alínea a), revoga o Decreto-Lei n.º 380/99 e a mesma regra passa para o seu artigo 88.º, n.º 2, mas o decreto-lei não diz que as remissões para o diploma revogado se consideram feitas para as normas correspondentes (o artigo 201.º, n.º 3, só trata da Comissão Nacional da Reserva Ecológica Nacional). O artigo 26.º mantém a redação de 2013, pelo que cita um diploma revogado cuja regra está hoje noutro artigo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2013-504978",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743"
+ ]
+}

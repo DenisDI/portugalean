@@ -1,0 +1,17 @@
+{
+ "finding": "F-dc7ea363b8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º do anexo I do Decreto-Lei n.º 30/2019 remete para os n.os 3 e 4 do artigo 6.º da Lei n.º 36/2018; o n.º 4 fixava o preço das camas para estudantes não bolseiros (base de 2017/2018 atualizada pela inflação). O Decreto-Lei n.º 148/2026, artigo 36.º, alínea c), revoga esse n.º 4, e o artigo 18.º, n.º 7, passa a limitar o preço das camas das instituições de ensino superior ao custo e, para bolseiros, a 30 % do IAS, sem dizer o que acontece às remissões para o número revogado. O artigo 7.º do anexo I mantém a redação de 2019, pelo que a remissão para o n.º 4 ficou sem objeto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2019-120272925",
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2018-115764791",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2026-1149265697"
+ ]
+}

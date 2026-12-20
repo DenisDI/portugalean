@@ -1,0 +1,16 @@
+{
+ "finding": "F-f18f839c73",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 3.º da Lei n.º 49/2013 (crédito fiscal extraordinário ao investimento) concede a dedução relativa ao investimento feito entre 1 de junho e 31 de dezembro de 2013, com reporte do remanescente por cinco períodos de tributação. O artigo 4.º, n.º 3, remete para os períodos dos n.os 1 e 4 do artigo 3.º para definir as despesas elegíveis dessa dedução. A Lei n.º 2/2020, artigo 386.º, alínea c), revogou o artigo 3.º quando o regime já se tinha esgotado. É uma disposição que fez o seu trabalho uma vez, não um defeito.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2013-497799",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

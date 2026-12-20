@@ -1,0 +1,16 @@
+{
+ "finding": "F-6da0481e46",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 142.º, n.º 2, do Estatuto da Aposentação (Decreto-Lei n.º 498/72) remete para o n.º 3 do artigo 104.º, sobre o preparo de 200$00 do recurso gracioso. O Decreto-Lei n.º 214/83, artigo 3.º, revoga os artigos 104.º a 107.º, e o artigo 2.º adita o artigo 108.º-A (recurso hierárquico necessário), sem regra sobre as remissões para os artigos revogados. O artigo 142.º mantém a redação de 1972.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-ef7febbc02",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O Decreto Legislativo Regional n.º 26/2022/M aprova o orçamento da Região Autónoma da Madeira para 2023 (artigo 106.º: efeitos desde 1 de janeiro de 2023), e o artigo 60.º acrescenta 10 pontos percentuais às quotas do n.º 1 do artigo 71.º do Decreto Legislativo Regional n.º 27/2009/M. Esse número foi revogado mais tarde pelo artigo 5.º do Decreto Legislativo Regional n.º 23/2024/M, que entra em vigor a 1 de janeiro de 2025 (artigo 8.º) e tem uma regra transitória para o biénio 2023-2024 (artigo 4.º). É um orçamento anual que cita a lei do seu tempo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2022-205450899",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2024-901536099"
+ ]
+}

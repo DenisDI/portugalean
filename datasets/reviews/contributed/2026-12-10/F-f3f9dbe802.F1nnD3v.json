@@ -1,0 +1,17 @@
+{
+ "finding": "F-f3f9dbe802",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O Decreto-Lei n.º 84/2019 executa o Orçamento do Estado para 2019, e o artigo 210.º limita os seus efeitos até à entrada em vigor do decreto-lei de execução orçamental para 2020. O artigo 148.º, n.º 3, cita a alínea c) do n.º 9 do artigo 109.º da Lei n.º 62/2007 tal como existia nessa altura, na redação de 2007. A Lei n.º 32/2026 reescreveu depois o artigo 109.º do RJIES: revogou o n.º 8 e deu ao n.º 9 uma redação sem alíneas. É um ato feito para um ano que cita a lei do seu tempo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695"
+ ]
+}

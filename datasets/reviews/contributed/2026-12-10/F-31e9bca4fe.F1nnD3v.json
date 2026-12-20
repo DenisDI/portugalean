@@ -1,0 +1,16 @@
+{
+ "finding": "F-31e9bca4fe",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O Decreto-Lei n.º 7/2013 regula um concurso externo extraordinário, e o artigo 7.º, n.º 1, obriga os colocados a concorrer ao primeiro concurso interno realizado após a sua entrada em vigor, previsto na alínea a) do n.º 1 do artigo 5.º do Decreto-Lei n.º 132/2012. O artigo 10.º fixa a vigência do diploma até à publicação das listas definitivas dos concursos para o ano escolar de 2013-2014, ressalvando o artigo 9.º. A disposição caducou muito antes de o Decreto-Lei n.º 32-A/2023, artigo 57.º, revogar o Decreto-Lei n.º 132/2012.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2013-256466",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101"
+ ]
+}

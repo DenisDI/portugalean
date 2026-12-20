@@ -1,0 +1,19 @@
+{
+ "finding": "F-a2ece9fb0c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Na redação original da Portaria n.º 114/2020, a alínea c) do n.º 1 do artigo 6.º do Regulamento tratava da inscrição dos pescadores na segurança social, e é para ela que remete o artigo 9.º, n.º 4, alínea c). A Portaria n.º 204-A/2020 reestruturou o artigo 6.º, e a Declaração de Retificação n.º 40/2020 fixou o resultado: o n.º 1 passou a tratar dos armadores, sem alíneas, e o antigo n.º 1 passou a n.º 2. As Portarias n.os 204-A/2020, 258/2020 e 286-A/2020 reimprimiram o artigo 9.º, n.º 4, como «[...]», sem atualizar a remissão, que aponta hoje para uma alínea c) do n.º 1 que não existe.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/114-2020-133459193",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/204-a-2020-141182903",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2020-145440391",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/258-2020-147096352",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/286-a-2020-151064804"
+ ]
+}

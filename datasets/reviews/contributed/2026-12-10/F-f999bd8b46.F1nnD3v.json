@@ -1,0 +1,16 @@
+{
+ "finding": "F-f999bd8b46",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 31.º, n.º 2, alínea x), do Decreto-Lei n.º 306/2007 (redação do Decreto-Lei n.º 152/2017) cita o n.º 5 do artigo 19.º do mesmo decreto-lei. O Decreto-Lei n.º 69/2023, artigo 54.º, alínea a), revoga o Decreto-Lei n.º 306/2007, e o artigo 55.º, n.º 2, adia para 1 de janeiro de 2028 a revogação do artigo 14.º-A e das alíneas m) a p) do n.º 2 do artigo 31.º, não a da alínea x). A disposição citante caiu com o artigo citado, pelo que não há remissão viva a corrigir.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+ ]
+}

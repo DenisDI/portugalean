@@ -1,0 +1,17 @@
+{
+ "finding": "F-4349b86c2e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 23.º, n.º 2, alínea b), do Decreto-Lei n.º 381/98 remete para a alínea c) do n.º 2 do artigo 19.º da Lei n.º 57/98. A Lei n.º 37/2015, artigo 46.º, revoga a Lei n.º 57/98 e mantém o Decreto-Lei n.º 381/98 em vigor até à publicação da regulamentação, que veio com o Decreto-Lei n.º 171/2015: o seu artigo 38.º, alínea a), revoga o Decreto-Lei n.º 381/98, com exceção dos artigos 33.º e 38.º. A disposição citante foi revogada com o alvo; o texto consolidado do DRE não regista esta revogação.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1998-217324",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2015-70095697"
+ ]
+}
