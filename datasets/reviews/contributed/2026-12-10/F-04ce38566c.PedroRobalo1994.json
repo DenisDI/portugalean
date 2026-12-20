@@ -1,0 +1,17 @@
+{
+  "finding": "F-04ce38566c",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Confirmed in the acts as published. Decreto-Lei n.º 106/2002, artigo 21.º, cites 'A autorização referida no n.º 1 do artigo 32.º do Decreto-Lei n.º 427/89, de 7 de Dezembro, conjugado com o artigo 8.º do Decreto-Lei n.º 409/91, de 17 de Outubro'. Decreto-Lei n.º 427/89, artigo 32.º, n.º 1, governed prior authorization for accumulating private activities (with artigo 2.º, n.º 4, deferring application to local administration to a separate act). Lei n.º 12-A/2008, which applies to local administration (artigo 3.º, n.º 2), replaced the accumulation-of-private-functions regime in artigos 28.º and 29.º (effective 2008-03-01 under artigo 118.º, n.os 1 and 4) and expressly repealed both Decreto-Lei n.º 427/89 (artigo 116.º, alínea x)) and Decreto-Lei n.º 409/91 (artigo 116.º, alínea aa)), with all express repeals under artigo 116.º taking effect upon entry into force of the RCTFP under artigo 118.º, n.º 7. Lei n.º 12-A/2008 contains no redirect clause for references to artigo 32.º of Decreto-Lei n.º 427/89 (artigo 117.º only redirects escalão/mudança de escalão in n.º 4 and quadros de pessoal/lugares dos quadros in n.º 8) and no transitional saving keeping artigo 32.º alive (artigo 93.º, n.º 2, only references artigo 23.º, n.º 3, for prior substitution service time, while artigo 25.º, n.º 2, saves special laws such as Decreto-Lei n.º 106/2002 itself rather than the repealed Decreto-Lei n.º 427/89).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2002-303237",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663"
+  ]
+}

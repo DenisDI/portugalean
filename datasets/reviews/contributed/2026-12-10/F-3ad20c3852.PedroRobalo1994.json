@@ -1,0 +1,16 @@
+{
+  "finding": "F-3ad20c3852",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "An error of DRE's consolidation. In the original Decreto-Lei n.º 248/86, artigo 5.º had three números and artigo 10.º, n.º 2 cited 'o artigo 5.º, n.º 3'. Decreto-Lei n.º 76-A/2006, artigo 14.º (in force on 30 June 2006 per artigo 64.º, n.º 1), amended artigo 5.º to have only two números (moving publication to n.º 2) and simultaneously amended artigo 10.º, n.º 2 to cite 'o n.º 2 do artigo 5.º' (also amending artigo 6.º to read 'nos termos do n.º 2 do artigo anterior'). DRE's consolidated text of Decreto-Lei n.º 248/86 applies the 2006 wording of artigo 5.º while mistakenly retaining the 1986 wording of artigo 10.º, n.º 2 ('Todavia, ... preceituado na parte final do artigo 6.º ... artigo 5.º, n.º 3'). Error to report to DRE.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1986-219121",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286"
+  ]
+}

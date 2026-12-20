@@ -1,0 +1,17 @@
+{
+  "finding": "F-02ccbf12b3",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Covered by a statutory redirect clause that the program did not apply. Decreto-Lei n.º 299/99 regulates the Procuradoria-Geral da República's database on 'suspensão provisória de processos crime' (arts. 281.º and 282.º CPP), accessed by and communicated to Ministério Público magistrates and courts for criminal proceedings (Artigos 1.º, 5.º e 6.º, n.º 1); its Artigo 11.º ('Segurança da informação') cites 'sem prejuízo do disposto no artigo 15.º da Lei n.º 67/98, de 26 de Outubro' alongside eight security controls (alíneas a)–h)). Although Lei n.º 58/2019 repealed Lei n.º 67/98 without a redirect clause (Artigo 66.º, n.º 1; effective 2019-08-09 under Artigo 68.º, n.º 1), Lei n.º 59/2019 — entering into force on the same day (Artigo 71.º) — defines judicial authorities ('as autoridades judiciárias') as competent authorities (Artigo 3.º, n.º 3) and redirects all references to Lei n.º 67/98 to 'o regime da presente lei' where they concern personal data processed by competent authorities to prevent, detect, investigate, or prosecute criminal offences or execute criminal penalties (Artigo 67.º, n.º 3). Within Lei n.º 59/2019, data-processing security is governed by Artigo 31.º ('Segurança do tratamento'), whose n.º 2, alíneas a)–h) correspond to the eight security-control categories listed in Artigo 11.º of Decreto-Lei n.º 299/99 (plus alíneas i)–j) on recovery, reliability, and integrity). Note that Artigo 67.º, n.º 3 redirects generically to the regime rather than mapping article numbers (Artigo 15.º of Lei n.º 59/2019 governs direito de acesso, not security), and that Artigo 68.º, n.os 1–2 refers data in criminal files/judgments/criminal records to criminal-procedure law and judicial-system data to Lei n.º 34/2009, while processing outside Artigo 1.º purposes falls under RGPD and Lei n.º 58/2019 (Artigo 8.º, n.os 1–2; archiving/statistical/historical/scientific use for Artigo 1.º purposes remains within Lei n.º 59/2019 under Artigo 7.º, n.º 2).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-1999-426746",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+  ]
+}

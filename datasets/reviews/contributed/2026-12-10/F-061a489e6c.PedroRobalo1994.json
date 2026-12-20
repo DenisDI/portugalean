@@ -1,0 +1,17 @@
+{
+  "finding": "F-061a489e6c",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Confirmed in the acts as published. Lei n.º 7/2007, artigo 40.º, n.º 2, binds persons who learn of personal data in citizen card system files to professional secrecy 'nos termos do artigo 17.º da Lei n.º 67/98, de 26 de Outubro'. Lei n.º 58/2019, artigo 66.º, n.º 1, repeals Lei n.º 67/98 as a whole (effective the day after publication per artigo 68.º, n.º 1, i.e. 2019-08-09). A full reading of Lei n.º 58/2019 (artigos 1.º–68.º) confirms it contains no redirect clause for references to Lei n.º 67/98 and no saving clause keeping artigo 17.º alive: artigo 60.º only preserves CNPD's public register (artigo 31.º), publication of already-decided notifications/authorizations, and a GDPR artigo 35.º DPIA exemption for controllers under pre-existing authorizations; artigo 62.º, n.º 1, keeps in force data-protection provisions in special legislation (such as Lei n.º 7/2007 itself) insofar as they do not conflict with the GDPR and Lei n.º 58/2019; and artigo 10.º, n.º 2, and artigo 51.º impose confidentiality duties and criminalize breach of statutory secrecy without redirecting references to artigo 17.º of Lei n.º 67/98. Nor does Lei n.º 59/2019, artigo 67.º, n.º 3, redirect this citation, as it applies only to data processing by competent law-enforcement/judicial authorities for criminal-justice and public-security purposes (artigos 1.º and 3.º, n.º 3), not civil citizen-card identification files managed by DGRN (Lei n.º 7/2007, artigos 35.º and 38.º).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-2007-518073",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+  ]
+}

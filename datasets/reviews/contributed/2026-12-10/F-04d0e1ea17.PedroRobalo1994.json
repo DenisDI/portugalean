@@ -1,0 +1,18 @@
+{
+  "finding": "F-04d0e1ea17",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "The structural fact holds in the acts as published, but the effect of transitional and regulatory-saving clauses makes the verdict uncertain. Portaria n.º 243/2013 (itself enacted 'Ao abrigo do disposto nos n.os 4, 5 e 6 do artigo 33.º-G do Decreto-Lei n.º 172/2006') provides in artigo 1.º, n.º 2, that the applicable remuneration regime 'consta de portaria a aprovar pelo membro do Governo responsável pela área da energia, nos termos do disposto no n.º 4 do artigo 33.º-G do Decreto-Lei n.º 172/2006, de 23 de agosto' (a provision originally added by Decreto-Lei n.º 215-B/2012). Decreto-Lei n.º 76/2019, artigo 10.º, alínea b), expressly repealed artigo 33.º-G (republishing it as '(Revogado.)' in Anexo III), effective 2019-06-04 per artigo 12.º, n.º 1, with no redirect clause (artigo 9.º only applied DL 76/2019 to pending DGEG procedures 'sem prejuízo dos atos já praticados' and preserved certain lottery procedures with security already posted awaiting grid capacity). Subsequently, Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repealed Decreto-Lei n.º 172/2006 'na sua redação atual' (effective 2022-01-15 per artigo 307.º), also with no redirect clause, and replaced guaranteed remuneration for new plants with market-determined prices (artigo 17.º, n.º 1). However, DL 15/2022 does not expressly repeal Portaria n.º 243/2013: artigo 306.º keeps regulations relating to the repealed decree-laws in force 'em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização', while artigo 17.º, n.º 4, and artigo 278.º, n.º 1, preserve already-granted guaranteed remuneration regimes until their awarded terms expire. Consequently, artigo 1.º, n.º 2, is either impliedly superseded/spent under artigo 306.º insofar as it contemplates approving new remuneration portarias under the repealed artigo 33.º-G, n.º 4, or—for grandfathered regimes where artigos 3.º, 6.º, and 16.º cross-reference artigo 1.º, n.º 2—may still be doing its job by identifying pre-existing tariff portarias approved under that provision.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

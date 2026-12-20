@@ -1,0 +1,17 @@
+{
+  "finding": "F-04d8577564",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Confirmed in the acts as published. Resolução do Conselho de Ministros n.º 11-B/2011 (POPNSACV), artigo 74.º, n.º 10, states that the competent members of Government may annually approve special fishing-licence rules 'através de portaria prevista no n.º 3 do artigo 3.º do Decreto Regulamentar n.º 43/87, de 17 Julho, alterado pelos Decretos Regulamentares n.º 7/2000, de 30 de Maio, e n.º 15/2007, de 28 de Março, e no artigo 5.º do Decreto-Lei n.º 278/87, de 7 de Julho, na redacção dada pelo Decreto-Lei n.º 383/98, de 27 de Novembro'. Decreto Regulamentar n.º 7/2000 confirms artigo 3.º, n.º 3, provided for ministerial portarias regulating fishing gear and conditions. Decreto-Lei n.º 73/2020, artigo 52.º, alíneas b) and c), expressly repeals both Decreto-Lei n.º 278/87 and Decreto Regulamentar n.º 43/87 'na sua redação atual', effective 2021-01-01 per artigo 53.º. Its only legal-reference redirect clause (artigo 51.º) redirects 'porto de registo' to 'porto de referência' and does not redirect references to artigo 3.º, n.º 3, of Decreto Regulamentar n.º 43/87 (even though artigo 19.º, n.º 3, enacts an analogous portaria power). Artigo 49.º, n.º 4 ('Sem prejuízo do disposto nas alíneas b) e c) do artigo 52.º'), preserves existing regulations already approved under those repealed acts until revised, not the repealed enabling provision itself.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213"
+  ]
+}

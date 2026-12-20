@@ -1,0 +1,17 @@
+{
+  "finding": "F-19e0f9e2fc",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm (self-referential interpretative clause in an annual budget law referring to the amendment enacted in the immediately preceding article). Lei n.º 75-B/2020 (Orçamento do Estado para 2021, in force 1 January 2021 per artigo 445.º), artigo 364.º, expressly amends artigo 10.º of the Código do IRS (approved by Decreto-Lei n.º 442-A/88) and prints alínea d) of n.º 7 verbatim; artigo 365.º immediately qualifies the amendments introduced by that law to alíneas a), b), c) e d) do n.º 7 e ao n.º 8 do artigo 10.º as having interpretative nature ('com exceção da alínea d) do n.º 7 do artigo 10.º do Código do IRS na parte relativa à duração da prestação regular periódica'). Lei n.º 82-E/2014 as published (2014-12-31) predates the insertion of alíneas a)-e) into n.º 7 of artigo 10.º, and Decreto-Lei n.º 57/2024 leaves n.º 7 untouched ('7 - [...]'), revoking only alínea f) of n.º 5 within artigo 10.º (artigo 3.º, alínea c)). Regardless of any later change to artigo 10.º (such as on 2026-05-20), artigo 365.º characterizes only the amendment enacted by artigo 364.º of Lei n.º 75-B/2020 and is not a broken cross-reference.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2024-887319191"
+  ]
+}

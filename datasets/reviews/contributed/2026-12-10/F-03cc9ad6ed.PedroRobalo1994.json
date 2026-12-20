@@ -1,0 +1,16 @@
+{
+  "finding": "F-03cc9ad6ed",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Confirmed repealed-target reference. Lei n.º 2/2013, Artigo 26.º, n.º 3 opens with 'Sem prejuízo do disposto n.º 1 do artigo 33.º' (the missing 'no' is printed in the original 2013 act, not a consolidation error) before prohibiting territorial restrictions, establishment caps, minimum worker counts, price restrictions, and tied services. Lei n.º 12/2023 (28 March 2023) amends Artigo 26.º while keeping n.º 3 intact ('3 - [...]'), yet expressly repeals 'o n.º 1 do artigo 33.º da Lei n.º 2/2013, de 10 de janeiro' in Artigo 7.º, alínea a) (entry into force 30 days after publication; effects 90 days after publication, Artigos 9.º and 8.º). There is no redirect clause and no transitional saving keeping Artigo 33.º, n.º 1 alive; Artigo 5.º, n.º 6 only preserves statutory provisions defining 'atos próprios' (Artigo 30.º) pending revision of association statutes, not the derogations previously permitted by Artigo 33.º, n.º 1.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2013-588802",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785"
+  ]
+}

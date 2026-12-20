@@ -1,0 +1,18 @@
+{
+  "finding": "F-00e2928f1d",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Confirmed repealed-target reference. Lei n.º 55/2012, Artigo 27.º, n.º 4 is a contingent rule (not spent by a fixed date) lowering 'a percentagem prevista no n.º 3 do artigo 14.º' to 5% if one of the public TV broadcaster's channels is alienated. Neither intervening amendment altered Artigo 27.º, n.º 4 or Artigo 14.º, n.º 3: Lei n.º 28/2014 amended Artigo 14.º, n.º 2 (leaving n.º 3 intact via ellipsis) and repealed Artigo 27.º, n.º 3 (retroactively, leaving n.º 4 intact), and Lei n.º 82-B/2014 (Artigo 205.º) amended only Artigo 11.º, n.º 2 (VAT inclusion of the exhibition tax). Lei n.º 74/2020 (19 November 2020; Artigo 10.º, alínea b), effective 90 days after publication, i.e., 2021-02-17, under Artigo 13.º) expressly repeals 'o artigo 14.º' of Lei n.º 55/2012 and replaces the public broadcaster's investment obligation in new Artigo 14.º-A, n.º 10 (raising the rate from 8% to 10%), with no redirect clause (Artigo 8.º, n.º 2 only redirects ICP-ANACOM references) and no transitional saving for Artigo 14.º, n.º 3 or Artigo 27.º, n.º 4.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/55-2012-174871",
+    "https://diariodarepublica.pt/dr/detalhe/lei/28-2014-25343708",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
+    "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298"
+  ]
+}
