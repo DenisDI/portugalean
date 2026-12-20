@@ -1,0 +1,17 @@
+{
+ "finding": "F-e5952345a5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem, de forma. Na Lei Geral do Trabalho em Funções Públicas (anexo à Lei n.º 35/2014), o artigo 31.º, n.º 6, refere os montantes das «alíneas b), c) e d) do número anterior», mas o n.º 5 não tem alíneas. Os encargos estão nas alíneas do n.º 1, como o próprio n.º 5 diz («alínea b) e c) do n.º 1»). O PDF do Diário da República imprime o mesmo texto. A Declaração de Retificação n.º 37-A/2014 só corrige os artigos 184.º e 185.º. O sentido percebe-se, mas as alíneas citadas não existem no n.º 5.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/37-a-2014-56303285",
+  "https://files.diariodarepublica.pt/1s/2014/06/11700/0322003304.pdf"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-6ddaf9cff3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro do DRE: o ato que cita está revogado. A Portaria n.º 178-B/2016, artigo 12.º, revogou expressamente a Portaria n.º 278-C/2014, com efeitos a 1 de julho de 2016. O Decreto-Lei n.º 138-A/2010, citado no artigo 5.º da portaria de 2014, só foi revogado em 2022, pelo Decreto-Lei n.º 15/2022, artigo 305.º, alínea h). O DRE continua a apresentar a Portaria n.º 278-C/2014 como vigente. A corrigir no DRE: o estado dessa portaria.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-c-2014-66006094",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

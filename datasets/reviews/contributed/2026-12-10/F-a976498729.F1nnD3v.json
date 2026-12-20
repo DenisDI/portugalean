@@ -1,0 +1,17 @@
+{
+ "finding": "F-a976498729",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 18/2004/A, artigo 14.º, n.º 2: responsabiliza o condutor pelas contraordenações «previstas nas alíneas a) e b) do número anterior». O Decreto Legislativo Regional n.º 13/2025/A, artigo 4.º, alínea a), revogou a alínea a) do n.º 1 e não ajustou o n.º 2. A republicação anexa ao mesmo ato mostra a alínea a) revogada e o n.º 2 com o texto antigo. A remissão para a alínea b) continua certa, só falha a da alínea a). O Decreto Legislativo Regional n.º 40/2006/A não toca no artigo 14.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2004-268646",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2025-912066250",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/40-2006-546001"
+ ]
+}

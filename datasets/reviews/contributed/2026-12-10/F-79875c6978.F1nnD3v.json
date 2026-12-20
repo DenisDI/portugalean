@@ -1,0 +1,24 @@
+{
+ "finding": "F-79875c6978",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei de Proteção de Crianças e Jovens em Perigo, artigo 13.º-A, n.º 1, aditado pela Lei n.º 142/2015: remete o consentimento para o n.º 2 do artigo 7.º da Lei n.º 67/98. A Lei n.º 58/2019, artigo 66.º, n.º 1, revogou a Lei n.º 67/98 sem cláusula geral de conversão das remissões. A Lei n.º 59/2019, artigo 67.º, n.º 3, só redireciona as que respeitam ao tratamento de dados em matéria penal, o que não é o caso. As Leis n.os 23/2017, 26/2018, 23/2023, 37/2025 e 39/2025 e o Decreto-Lei n.º 39/2025 não tocam no artigo 13.º-A. A mesma frase cita também a alínea h) do artigo 3.º da Lei n.º 67/98, com o mesmo problema.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2017-107061811",
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2018-115643971",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2023-213498832",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2025-913048481",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2025-912256341"
+ ]
+}

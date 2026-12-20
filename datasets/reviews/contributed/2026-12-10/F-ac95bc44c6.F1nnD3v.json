@@ -1,0 +1,18 @@
+{
+ "finding": "F-ac95bc44c6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Citação de um facto passado. A Portaria n.º 102-A/2021, artigo 11.º, n.º 1, alínea b), identifica as empresas que em 2020 tiveram o apoio à retoma progressiva do artigo 4.º do Decreto-Lei n.º 46-A/2020. Esse apoio só existiu ao abrigo desse diploma e durante a sua vigência. O Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea ll), revogou-o, e o artigo 5.º, n.º 2, ressalva os efeitos dos factos ocorridos enquanto vigorou. A Portaria n.º 22/2022 só altera o artigo 16.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-a-2020-139209038",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/22-2022-177160323"
+ ]
+}

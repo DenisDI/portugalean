@@ -1,0 +1,16 @@
+{
+ "finding": "F-19e0f9e2fc",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A citação refere-se à redação dada pela própria lei. O artigo 365.º da Lei n.º 75-B/2020 atribui natureza interpretativa às alterações «introduzidas pela presente lei» às alíneas a) a d) do n.º 7 do artigo 10.º do Código do IRS, com exceção parcial da alínea d). Essa alínea existe na redação dada pelo artigo 364.º da mesma lei. O Decreto-Lei n.º 97/2026, artigo 5.º, deu depois ao n.º 7 uma redação só com as alíneas a) a c), mas isso não muda o objeto da norma interpretativa de 2020.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227"
+ ]
+}

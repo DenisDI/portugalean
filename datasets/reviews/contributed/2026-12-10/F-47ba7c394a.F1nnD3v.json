@@ -1,0 +1,16 @@
+{
+ "finding": "F-47ba7c394a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 270/2003, artigo 66.º-S, n.º 4, alínea b), aditado pelo Decreto-Lei n.º 27/2011: remete para os requisitos do «n.º 3 do artigo anterior», que é o artigo 66.º-R (manutenção de veículos). O Decreto-Lei n.º 85/2020, artigo 26.º, revogou os artigos 63.º-A a 66.º-R e deixou o 66.º-S. A manutenção dos veículos está agora no artigo 14.º do Decreto-Lei n.º 85/2020, mas não há cláusula que converta a remissão, e o regime transitório do artigo 25.º não conserva o artigo 66.º-R.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352"
+ ]
+}

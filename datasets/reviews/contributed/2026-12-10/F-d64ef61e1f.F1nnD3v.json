@@ -1,0 +1,20 @@
+{
+ "finding": "F-d64ef61e1f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE: o texto citado pertence a uma tabela que já foi substituída. Não é o artigo 18.º do Código do Registo Predial, mas o artigo 18.º da tabela de emolumentos também anexa ao Decreto-Lei n.º 224/84. A Portaria n.º 996/98, n.º 1.º, aprovou novas tabelas, e a do registo predial fixa ela própria os valores do processo pré-registral, sem citar o Decreto-Lei n.º 519-F2/79. O Decreto-Lei n.º 322-A/2001 revogou depois essa portaria, salvo nos emolumentos pessoais. O Decreto-Lei n.º 145/2019, artigo 14.º, alínea b), que revogou o artigo 68.º, já só refere a Portaria n.º 996/98 e o artigo 63.º quanto aos emolumentos pessoais. A corrigir no DRE: o estado da tabela de 1984.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-1984-591313",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1046-1991-288404",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/996-1998-216752",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-a-2001-330632",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2019-124917021",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050"
+ ]
+}

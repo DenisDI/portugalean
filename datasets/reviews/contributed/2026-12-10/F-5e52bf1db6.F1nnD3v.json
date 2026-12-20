@@ -1,0 +1,18 @@
+{
+ "finding": "F-5e52bf1db6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Disposição que já cumpriu a sua função. A Portaria n.º 97/2015, artigo 1.º, n.º 2, só descreve o objeto do ato: aprovar em 2015 a data prevista no n.º 1 do artigo 4.º do Decreto-Lei n.º 75/2012. O artigo 5.º fixou-a em 31 de dezembro de 2017 para a baixa tensão normal. O Decreto-Lei n.º 15/2022, artigo 305.º, alínea i), revogou o Decreto-Lei n.º 75/2012, e o seu artigo 289.º passou a fixar diretamente as datas de extinção das tarifas transitórias de eletricidade. A Portaria n.º 121-B/2025/1 só altera o artigo 4.º, sobre gás.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/97-2015-66868374",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2012-553927",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/121-b-2025-911850393"
+ ]
+}

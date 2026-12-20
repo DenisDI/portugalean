@@ -1,0 +1,18 @@
+{
+ "finding": "F-76ee9742a6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Leitura errada da citação. No Decreto-Lei n.º 109/94, artigo 46.º, n.º 2, «a integração prevista na alínea anterior» é a da alínea d) do n.º 1, que vem imediatamente antes e permite ao Conselho de Ministros integrar o campo de petróleo numa das concessões. O artigo 64.º, n.º 2, confirma-o: admite o resgate «quando ocorra a situação prevista na alínea d) do n.º 1 do artigo 46.º». O alvo existe. A Declaração de Rectificação n.º 64/94 só toca na alínea a) do artigo 46.º e a Lei n.º 82/2017 só altera o artigo 5.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1994-265543",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/64-1994-468804",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-2017-108021177",
+  "https://files.diariodarepublica.pt/1s/1994/04/096a00/19872000.pdf"
+ ]
+}

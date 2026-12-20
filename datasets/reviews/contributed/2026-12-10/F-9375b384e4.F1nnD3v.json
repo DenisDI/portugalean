@@ -1,0 +1,18 @@
+{
+ "finding": "F-9375b384e4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Regime de apoio temporário, já esgotado. A Portaria n.º 347-A/2017 aplica aos concelhos afetados pelos incêndios de 15 de outubro de 2017 o regime de estágios da Portaria n.º 131/2017, com adaptações. Os apoios desta secção têm «um período de vigência de três anos» (artigo 19.º, n.º 2), e a Portaria n.º 178/2019 limitou as novas candidaturas ao final de julho de 2019, até à conclusão dos processos (artigo 55.º, n.º 3). A Portaria n.º 206/2020 revogou a Portaria n.º 131/2017, mas o artigo 26.º, n.º 1, manteve-a para as candidaturas apresentadas ao seu abrigo. Para os processos que podiam existir, o alvo continuou aplicável.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/347-a-2017-114200691",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-2019-122529723",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624"
+ ]
+}

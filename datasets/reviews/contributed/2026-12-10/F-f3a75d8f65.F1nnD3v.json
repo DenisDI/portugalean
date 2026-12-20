@@ -1,0 +1,17 @@
+{
+ "finding": "F-f3a75d8f65",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O facto estrutural verifica-se: o Estatuto dos Benefícios Fiscais, artigo 33.º, n.º 15, cita as alíneas g) e h) do n.º 1, e a Lei n.º 64-B/2011, artigo 146.º, n.º 1, revogou os n.os 1 a 3 desse artigo. Mas o n.º 2 do mesmo artigo 146.º prorrogou os n.os 4 a 20 do artigo 33.º para efeitos da remissão do n.º 9 do artigo 36.º, o que pode manter as alíneas antigas como forma de identificar as entidades dispensadas. O n.º 4 do artigo 146.º só fixa a redação de 31 de dezembro de 2011 para a remissão do n.º 1 do artigo 36.º e nada diz sobre o n.º 15. As duas leituras são possíveis. A Lei n.º 20/2012 só revoga os n.os 6 e 19 do artigo 33.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-fbb70a6f81",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Disposição transitória do próprio ato que revoga o alvo. O Decreto Legislativo Regional n.º 17/2009/A, artigo 6.º, converte para a nova modalidade de afetação os trabalhadores a que se refere o n.º 3 do artigo 7.º do Decreto Legislativo Regional n.º 26/2008/A. O artigo 22.º, alínea d), do mesmo ato revoga esse n.º 3. A citação identifica de propósito quem estava abrangido pela regra antiga, e a transição fez-se com a entrada em vigor. O Decreto Legislativo Regional n.º 12/2018/A, artigo 4.º, revogou depois todo o artigo 7.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2008-454496",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-116747928"
+ ]
+}

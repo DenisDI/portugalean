@@ -1,0 +1,19 @@
+{
+ "finding": "F-fe8df9bf23",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Citação certa quando foi escrita, num ato de vigência limitada. O Regulamento da Medida n.º 7 do Programa AGRO (Portaria n.º 385-A/2003), artigo 16.º, cita as alíneas b) e c) do n.º 2 do artigo 19.º da Lei n.º 46/86. Esse artigo era então o da formação profissional e tinha essas alíneas. A Lei n.º 49/2005 republicou e renumerou a lei: a formação profissional passou para o artigo 22.º, com as mesmas alíneas no n.º 2, e o 19.º trata agora das modalidades. O Regulamento serve um programa do Quadro Comunitário de Apoio de 2000-2006 (Decreto-Lei n.º 163-A/2000) e remete para a lei do seu tempo. A Portaria n.º 445/2005 não altera o artigo 16.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-18",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/385-a-2003-409092",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/445-2005-532425",
+  "https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-a-2000-220892"
+ ]
+}
