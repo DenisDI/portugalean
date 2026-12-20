@@ -78,15 +78,22 @@ _ORDINAL_ITEM = re.compile(
     re.IGNORECASE,
 )
 
+# Keep the digit in "519-F2/79" with the act number (Decreto-Lei n.º 116/2008, artigo 27.º).
+_ACT_SUFFIX = r"-[A-Z]{1,2}\d*"
+
+# "no artigo n.º 68.º, n.º 5 do RRC" (Diretiva n.º 3/2026, art. 10.º, n.º 2),
+# "nos artigos n.os 219.º a 225.º" (Decreto-Lei n.º 86-A/2010, annex, art. 217.º, alínea a)),
+# "artigo n.º 14 do Decreto Legislativo Regional n.º 3/2015/A".
+# Exclude "artigo n.º 1 do artigo 63.º" (Decreto-Lei n.º 102-D/2020, annex, art. 90.º;
+# Decreto-Lei n.º 152-D/2017, art. 90.º), where "n.º 1" belongs to the following article.
 _ART = re.compile(
-    rf"\b(?P<head>artigos?|arts?\.(?:\s?[ºo°]s?)?)\s+(?P<list>(?:{_ARTNUM}|\d{{1,4}}(?!\d){_SUFFIX}?)(?:{_LIST_SEP}{_ARTNUM})*)"
+    rf"\b(?P<head>artigos?|arts?\.(?:\s?[ºo°]s?)?)\s+(?:n\.\s?[ºo°]s?\s+(?!\d{{1,4}}\s+d[oa]s?\s+(?:artigos?\b|arts?\.)))?"
+    rf"(?P<list>(?:{_ARTNUM}|\d{{1,4}}(?![\d/]|\.\d|(?:{_SUFFIX}|{_ACT_SUFFIX})/){_SUFFIX}?)(?:{_LIST_SEP}{_ARTNUM})*)"
     rf"(?P<open>\s+e\s+seguintes)?",
     re.IGNORECASE,
 )
 _ART_UNICO = re.compile(r"\bartigo\s+único\b", re.IGNORECASE)
 
-# Keep the digit in "519-F2/79" with the act number (Decreto-Lei n.º 116/2008, artigo 27.º).
-_ACT_SUFFIX = r"-[A-Z]{1,2}\d*"
 # Not a número: "n.º 35/2014" (an act), "n.os 22-A/2007" (acts in a plural list: "Leis
 # n.os 22-A/2007, de 29 de Junho, 66-A/2007 ..."), "n.º 7.3" (a decimal label: "ação n.º 7.3").
 # "artigos 90.º, n.º 1, e 90.º- B": leave the entire next article for the
