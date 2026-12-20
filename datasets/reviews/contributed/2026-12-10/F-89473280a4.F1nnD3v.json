@@ -1,0 +1,18 @@
+{
+ "finding": "F-89473280a4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 22.º, n.º 3, da Lei n.º 108/2017 ressalva «a competência dos membros do Governo responsáveis pelas áreas da administração interna e das florestas prevista no n.º 2 do artigo 37.º» do Decreto-Lei n.º 124/2006, na redação republicada pela Lei n.º 76/2017, que lhes dava a definição das orientações da fiscalização. O Decreto-Lei n.º 82/2021 revogou o Decreto-Lei n.º 124/2006 (artigo 80.º, alínea c)); o seu artigo 79.º, n.º 4, mantém transitoriamente os deveres de gestão de combustível na rede secundária e as contraordenações respetivas, não o artigo 37.º, e o seu artigo 71.º reparte a fiscalização por entidades sem reproduzir essa competência. Se o artigo 22.º ainda vigora, o n.º 3 remete para uma norma revogada. O próprio artigo 22.º é uma das «medidas urgentes» da lei (artigo 1.º, n.º 1), com prioridade definida pela carta de perigosidade para 2017 (n.º 2, alínea a)), e pode estar esgotado. As duas leituras são possíveis, pelo que fica incerto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/108-2017-114233329",
+  "https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2026-1085738182"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-02628336dd",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 11.º, n.º 1, do Decreto-Lei n.º 57-A/2024 manda aplicar normas do Decreto-Lei n.º 32-A/2023 aos procedimentos de concurso desse decreto-lei, cujo objeto, segundo o artigo 1.º, n.º 1, é o concurso externo extraordinário a realizar no ano letivo de 2024-2025; a Lei n.º 38/2025 e o Decreto-Lei n.º 108/2025 alteraram o artigo 1.º, mas reproduzem o n.º 1 como «1 - [...]». O artigo 28.º do Decreto-Lei n.º 209/2026 revoga o Decreto-Lei n.º 32-A/2023, salvo as disposições dos artigos 39.º e 40.º sobre técnicos especializados, o artigo 44.º e o anexo II, e o seu artigo 27.º, n.º 2, mantém-no aplicável aos concursos destinados a 2026/2027 e aos efeitos deles decorrentes. A remissão pertence a um diploma feito para um concurso de 2024-2025, que cita a lei do seu tempo; não é um defeito da lei em vigor.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2024-887747449",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2025-935913495",
+  "https://diariodarepublica.pt/dr/detalhe/lei/38-2025-913048482"
+ ]
+}

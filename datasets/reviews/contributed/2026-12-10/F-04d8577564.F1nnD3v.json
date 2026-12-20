@@ -1,0 +1,18 @@
+{
+ "finding": "F-04d8577564",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 74.º, n.º 10, da Resolução do Conselho de Ministros n.º 11-B/2011 permite aos membros do Governo aprovar anualmente requisitos para a pesca no parque «através de portaria prevista no n.º 3 do artigo 3.º do Decreto Regulamentar n.º 43/87»; a Declaração de Retificação n.º 10-B/2011 retifica o n.º 6 desse artigo, não o n.º 10. O Decreto-Lei n.º 73/2020 revogou o Decreto Regulamentar n.º 43/87 (artigo 52.º, alínea c)), mas o seu artigo 49.º, n.º 4, mantém em vigor, até à sua revisão, a regulamentação aprovada ao abrigo dele, e o seu artigo 19.º, n.º 3, retoma a mesma habilitação: portaria sobre as características das artes e as condições da pesca. Não há cláusula que redirecione a remissão, porque o artigo 51.º trata de «porto de registo». As portarias já aprovadas continuam a valer e a remissão ainda as identifica, pelo que fica incerto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-b-2011-178561",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213"
+ ]
+}

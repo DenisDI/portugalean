@@ -1,0 +1,19 @@
+{
+ "finding": "F-7e6c4bb956",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 2.º, n.º 2, alínea a), da Portaria n.º 178-B/2016 refere os clientes finais «que reúnam as condições previstas no artigo 5.º» do Decreto-Lei n.º 138-A/2010: contrato de fornecimento, uso doméstico em habitação permanente e potência contratada até 6,9 kVA, este limite na redação do Decreto-Lei n.º 172/2014; a Portaria n.º 45-B/2021 deixou o n.º 2 do artigo 2.º como «2 - [...]». O Decreto-Lei n.º 15/2022 revogou o Decreto-Lei n.º 138-A/2010 (artigo 305.º, alínea h)) e regula a tarifa social no capítulo XIII, artigos 196.º a 202.º, sem cláusula que mande ler as remissões para o diploma revogado como feitas às novas normas. O seu artigo 306.º mantém em vigor a regulamentação dos decretos-leis revogados, no que não contrarie o novo regime, até à sua atualização, e a consolidação do DRE não regista alterações à Portaria n.º 178-B/2016 posteriores à Portaria n.º 45-B/2021. As mesmas condições estão agora no artigo 200.º, n.º 1, do Decreto-Lei n.º 15/2022, e a portaria, em vigor, continua a remeter para um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/45-b-2021-158545440",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2014-58895505",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

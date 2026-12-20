@@ -1,0 +1,17 @@
+{
+ "finding": "F-00e2928f1d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 27.º, n.º 4, da Lei n.º 55/2012, norma transitória, fixa em 5 % «a percentagem prevista no n.º 3 do artigo 14.º» se o operador de serviço público de televisão alienar um dos seus canais. A Lei n.º 74/2020 revogou o artigo 14.º por inteiro (artigo 10.º, alínea b)) e pôs a obrigação do operador de serviço público no novo artigo 14.º-A, n.º 10, sem alterar o artigo 27.º e sem cláusula que mande ler as remissões para o artigo 14.º como feitas ao 14.º-A; o seu artigo 8.º, n.º 2, trata das referências ao ICP-ANACOM. A Lei n.º 28/2014 tinha revogado o n.º 3 do artigo 27.º, mas não o n.º 4, que conserva a redação original. A remissão aponta para um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-2012-174871",
+  "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-2014-25343708"
+ ]
+}

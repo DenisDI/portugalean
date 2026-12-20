@@ -1,0 +1,16 @@
+{
+ "finding": "F-0900e95263",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 2.º, n.º 1, da Portaria n.º 105/2018, tal como publicada, fala das «espécies cinegéticas referidas no número anterior», mas é o primeiro número do artigo; as espécies estão enumeradas no artigo 1.º, que é o que o artigo 3.º, n.º 1, cita («referidas no artigo 1.º»). Segundo a consolidação do DRE, as alterações posteriores incidiram sobre o artigo 4.º, e o artigo 2.º manteve a redação publicada. A portaria regeu as épocas venatórias de 2018-2019 a 2020-2021; a Portaria n.º 100/2021, que lhe sucedeu, escreve na mesma frase «referidas no artigo anterior». O erro vem da redação original, não de uma revogação posterior.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/105-2018-115132735",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/100-2021-163012629"
+ ]
+}

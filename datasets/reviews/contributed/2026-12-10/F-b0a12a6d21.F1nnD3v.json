@@ -1,0 +1,20 @@
+{
+ "finding": "F-b0a12a6d21",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 17.º, n.º 2, alínea a), subalínea i), da Portaria n.º 14/2015, na redação da Portaria n.º 60-E/2015, prevê, entre os elementos do pedido de inspeção de uma unidade de pequena produção da Categoria II, a declaração do produtor de que a tomada de carregamento está integrada na rede de mobilidade elétrica «observando o disposto nos artigos 25.º, 26.º e nos n.os 1 a 3 do artigo 27.º» do Decreto-Lei n.º 39/2010; este candidato é o n.º 1. Esse pedido de inspeção é o passo que torna definitivo o registo de uma nova unidade ao abrigo do Decreto-Lei n.º 153/2014 (artigo 16.º da portaria), e o Decreto-Lei n.º 162/2019 revogou o Decreto-Lei n.º 153/2014 (artigo 31.º), ressalvando os n.os 1 e 3 do artigo 29.º, que tratam de instalações não renováveis existentes e de contratos com o comercializador de último recurso, e mandou decidir os pedidos pendentes pelo novo regime (artigo 29.º, n.º 4). O Decreto-Lei n.º 39/2010 foi depois revogado por inteiro pelo artigo 45.º do Decreto-Lei n.º 93/2025, cujas disposições transitórias (artigo 44.º, alterado pelo Decreto-Lei n.º 155/2026) tratam da plataforma e dos operadores, não destes artigos. É uma remissão de uma norma esgotada para um diploma substituído por inteiro.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/14-2015-66321164",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/60-e-2015-66646047",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2019-125692189",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2026-1153698589"
+ ]
+}

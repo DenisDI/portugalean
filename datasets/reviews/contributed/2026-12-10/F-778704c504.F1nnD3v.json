@@ -1,0 +1,19 @@
+{
+ "finding": "F-778704c504",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º, n.º 1, da Portaria n.º 178-B/2016 refere as «prestações sociais previstas no n.º 2 do artigo 2.º» do Decreto-Lei n.º 138-A/2010; a Portaria n.º 45-B/2021 reescreveu outros números do artigo 5.º e deixou o n.º 1 como «1 - [...]». O Decreto-Lei n.º 15/2022 revogou o Decreto-Lei n.º 138-A/2010 (artigo 305.º, alínea h)) e regula a tarifa social no capítulo XIII, artigos 196.º a 202.º, sem cláusula que mande ler as remissões para o diploma revogado como feitas às novas normas. O seu artigo 306.º mantém em vigor a regulamentação dos decretos-leis revogados, no que não contrarie o novo regime, até à sua atualização, e a consolidação do DRE não regista alterações à Portaria n.º 178-B/2016 posteriores à Portaria n.º 45-B/2021. A lista dessas prestações está agora no artigo 196.º, n.º 2, do Decreto-Lei n.º 15/2022, e a portaria, em vigor, continua a remeter para um número revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/45-b-2021-158545440",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2020-149707127",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}
