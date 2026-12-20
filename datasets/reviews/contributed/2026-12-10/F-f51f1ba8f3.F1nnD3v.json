@@ -1,0 +1,17 @@
+{
+ "finding": "F-f51f1ba8f3",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 11.º da Portaria n.º 140/2012 existe «para cumprimento do disposto no n.º 4 do artigo 33.º do Decreto-Lei n.º 23/2010», artigo revogado pela alínea c) do n.º 1 do artigo 42.º do Decreto-Lei n.º 68-A/2015 sem norma que redirecione as remissões. O mesmo decreto-lei retoma a regra no n.º 4 do artigo 37.º, que, decorridos os prazos dos n.os 2 e 3, manda aplicar durante até 120 meses o regime remuneratório do artigo 10.º da Portaria n.º 140/2012. A comunicação do artigo 11.º continua a servir esse regime, pelo que a remissão tanto pode ler-se como feita ao n.º 4 do artigo 37.º do Decreto-Lei n.º 68-A/2015 como caduca.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272"
+ ]
+}

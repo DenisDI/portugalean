@@ -1,0 +1,17 @@
+{
+ "finding": "F-09f7a6b0f9",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 21.º do Decreto-Lei n.º 3/74 reparte a fiscalização entre a J.N.V. e a A.G.A. «nos termos do disposto na parte final do n.º 1 do artigo 3.º», que distingue produtos vínicos e não vínicos (redação do Decreto-Lei n.º 58/84). A alínea h) do artigo 9.º do Decreto-Lei n.º 178/99 revogou esse n.º 1 apenas «para os produtos do sector vitivinícola». Para as bebidas espirituosas não vínicas o n.º 1 continua em vigor e a remissão tem destino; para os produtos vínicos não tem. A consolidação do DRE mostra o n.º 1 como «(Revogado)» sem esta limitação.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1974-303114",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1984-661498",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1999-321573"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-6bd1ce5a6d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 6.º-A da Portaria n.º 91/2020, aditado pela Portaria n.º 26-A/2021, regula os comprovativos que os mutuários do empréstimo do IHRU previsto no artigo 5.º da Lei n.º 4-C/2020 enviam enquanto usufruem dele. A alínea d) do artigo 2.º da Lei n.º 31/2023 declarou revogada a Lei n.º 4-C/2020, numa lei que regista a cessação de vigência das leis da pandemia, e o n.º 2 do artigo 3.º ressalva os efeitos futuros de factos ocorridos durante a sua vigência. A portaria executa esse regime temporário e a remissão identifica o empréstimo concedido ao abrigo dele, por isso não há remissão a atualizar.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/91-2020-131393119",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/26-a-2021-156252085",
+  "https://diariodarepublica.pt/dr/detalhe/lei/4-c-2020-131193441",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-baa57152dd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 53.º do Código do Registo Civil, na redação do Decreto-Lei n.º 273/2001, manda lavrar por transcrição, entre outros, os assentos a que se refere «o artigo 82.º». O n.º 2 do artigo 22.º do Decreto-Lei n.º 324/2007 revogou o artigo 82.º, e o mesmo diploma imprimiu o n.º 2 do artigo 53.º como «2 - ...», mantendo a remissão. A republicação anexa mostra o n.º 2 do artigo 53.º com «o artigo 82.º» e, mais à frente, o artigo 82.º como «(Revogado.)».",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527"
+ ]
+}

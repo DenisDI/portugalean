@@ -1,0 +1,17 @@
+{
+ "finding": "F-795ef8d5ed",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 35/2023 define os países de referência «a considerar em 2023» (n.º 1 do artigo 1.º), e o n.º 1 do artigo 2.º remete para os n.os 1 e 5 do artigo 10.º do Decreto-Lei n.º 97/2015. O artigo 61.º do Decreto-Lei n.º 118/2026, em vigor desde 1 de julho de 2026 (artigo 63.º), revogou o Decreto-Lei n.º 97/2015, salvo o artigo 38.º, e o artigo 62.º manda ler as referências ao diploma revogado como feitas às disposições correspondentes do novo decreto-lei. A referenciação internacional de preços está agora no artigo 15.º desse decreto-lei, e a portaria esgotou o seu objeto com o ano de 2023.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/35-2023-206564388",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-706ee0fc46",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 4 do artigo 2.º do Decreto-Lei n.º 38/94 remete para o n.º 2 do artigo 12.º do EBF de 1989, a regra de caducidade dos benefícios condicionados. O n.º 3 do artigo 3.º do Decreto-Lei n.º 108/2008 manda ler as remissões para a numeração antiga como feitas para as disposições correspondentes, e a tabela do anexo I faz corresponder o antigo artigo 12.º ao artigo 14.º («Extinção dos benefícios fiscais»). O n.º 2 do artigo 14.º atual tem a mesma redação, por isso a remissão continua a ter destino.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-1994-521453",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221"
+ ]
+}

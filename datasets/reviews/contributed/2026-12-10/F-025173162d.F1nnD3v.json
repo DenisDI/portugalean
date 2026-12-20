@@ -1,0 +1,17 @@
+{
+ "finding": "F-025173162d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 5 do artigo 6.º da Portaria n.º 223-A/2018 remete para a alínea b) do n.º 6 do artigo 46.º (organização da disciplina de Instrumento), que a Portaria n.º 65/2022 manteve. A alínea a) do artigo 5.º da Portaria n.º 29/2025/1 revogou os artigos 44.º a 48.º «sem prejuízo do disposto no n.º 3 do artigo seguinte», e o n.º 3 do artigo 6.º mantém-nos «transitoriamente em vigor até à publicação do novo regime de frequência e de matrícula dos cursos artísticos especializados». A consolidação do DRE ainda dá o artigo 46.º como em vigor por força dessa norma, por isso a remissão tem hoje destino. Deixa de o ter quando esse novo regime for publicado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/223-a-2018-115886163",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/65-2022-178478635",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/29-2025-906519105"
+ ]
+}

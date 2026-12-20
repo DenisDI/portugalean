@@ -1,0 +1,16 @@
+{
+ "finding": "F-1b6e53e706",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O Regulamento n.º 1128/2024 cria o novo capítulo V (RADE, artigos 66.º a 79.º), e o n.º 5 do artigo 70.º remete para os critérios «previstos nos n.os 2 e 3 do artigo 12.º do presente Regulamento». A republicação anexa ao mesmo regulamento imprime o n.º 3 do artigo 12.º como «(Revogado.)». A Declaração de Retificação n.º 877/2024/2 apenas republica o anexo II. O regulamento remete, no texto que ele próprio aprova, para um número que dá como revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/1128-2024-890219460",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/877-2024-892738910"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-ee4ef60cb1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 11.º do Decreto-Lei n.º 152/2005, na redação do Decreto-Lei n.º 35/2008, ressalva as contraordenações «previstas no artigo 8.º do Decreto-Lei n.º 119/2002». A alínea a) do artigo 22.º do Decreto-Lei n.º 85/2014 revogou o Decreto-Lei n.º 119/2002, com exceção dos artigos 5.º, 5.º-A e 7.º-A, e a alínea b) revogou alíneas do mesmo n.º 1 do artigo 11.º sem tocar na ressalva. O Decreto-Lei n.º 85/2014 tem contraordenações próprias (artigo 16.º), mas não tem norma que redirecione as remissões para o artigo 8.º revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2005-248263",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2008-247445",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2002-288443",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2014-25345968"
+ ]
+}

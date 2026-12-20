@@ -1,0 +1,16 @@
+{
+ "finding": "F-de9f2c8752",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 222.º-E do CIRE, aditado pelo artigo 4.º do Decreto-Lei n.º 79/2017, remete para os atos de especial relevo «definidos no n.º 2 e nas alíneas d), e), f) e g) do n.º 2 do artigo 161.º». No artigo 161.º, o n.º 2 não tem alíneas: as alíneas a) a g) que enumeram esses atos estão no n.º 3. A Lei n.º 9/2022 imprimiu o n.º 2 do artigo 222.º-E como «2 - ...», sem corrigir a remissão. O sentido é o n.º 3, mas o texto aponta para alíneas que não existem.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684",
+  "https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547"
+ ]
+}

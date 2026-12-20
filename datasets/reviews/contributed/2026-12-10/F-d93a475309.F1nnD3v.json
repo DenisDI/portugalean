@@ -1,0 +1,17 @@
+{
+ "finding": "F-d93a475309",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 5.º da Portaria n.º 243/2013 aplica ao procedimento concursal «os critérios gerais de seleção previstos no artigo 33.º-F do Decreto-Lei n.º 172/2006». A alínea b) do artigo 10.º do Decreto-Lei n.º 76/2019 revogou o artigo 33.º-F, e a republicação anexa imprime-o como «(Revogado.)»; a alínea d) do artigo 305.º do Decreto-Lei n.º 15/2022 revogou depois o Decreto-Lei n.º 172/2006 inteiro. O artigo 306.º do Decreto-Lei n.º 15/2022 mantém em vigor a regulamentação dos diplomas revogados no que não o contrarie, por isso a portaria continua aplicável, mas a remissão aponta para um artigo revogado em 2019 sem norma que a redirecione.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

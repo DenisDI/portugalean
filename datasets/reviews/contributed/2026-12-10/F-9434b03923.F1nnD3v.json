@@ -1,0 +1,16 @@
+{
+ "finding": "F-9434b03923",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. O artigo 5.º do Decreto-Lei n.º 214/2015 revogou o n.º 2 do artigo 14.º do Decreto-Lei n.º 48/2009, e a republicação anexa a esse diploma imprime «2 - [Revogado].». A remissão para as «alíneas c), d), f), j), l) e m) do artigo anterior» está nesse número revogado; o DRE continua a mostrar a redação de 2009.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2015-70402849",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2009-602046"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-c2fd64d442",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 2 do artigo 24.º do Código Fiscal do Investimento da Madeira admite a cumulação do RFAI-RAM com a DLRR-RAM dentro dos limites «previstos nos n.os 5 e 6 do artigo anterior», que são os do artigo 23.º. O artigo 3.º do Decreto Legislativo Regional n.º 6/2023/M aditou o artigo 23.º-A, com um só parágrafo, e a republicação anexa a esse diploma imprime o n.º 2 do artigo 24.º igual, pelo que à letra o «artigo anterior» passou a ser o 23.º-A. A leitura que o legislador quis continua a ser o artigo 23.º, porque republicou as duas normas lado a lado. Além disso, o artigo 4.º do Decreto Legislativo Regional n.º 33/2023/M revogou os artigos 27.º a 34.º (DLRR-RAM), com efeitos desde 1 de janeiro de 2023 (artigo 5.º), o que pode ter deixado sem objeto esta regra de cumulação.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2016-74811912",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2023-206158537",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2023-216512881"
+ ]
+}
