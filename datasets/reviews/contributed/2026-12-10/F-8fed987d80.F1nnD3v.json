@@ -1,0 +1,18 @@
+{
+  "finding": "F-8fed987d80",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 1.º do DRR n.º 37/2020/M integra a DRA na Secretaria Regional de Agricultura e Desenvolvimento Rural «a que se refere a alínea b) do n.º 1 do artigo 5.º» do DRR n.º 11/2020/M, revogado pelo artigo 26.º do DRR n.º 9/2024/M. O artigo 21.º, n.º 5, deste último manteve o DRR n.º 37/2020/M em vigor, com as devidas adaptações, até às novas orgânicas. O artigo 9.º do DRR n.º 29/2024/M, que aprova a nova orgânica da DRA, revogou depois o DRR n.º 37/2020/M, na parte das atribuições que regula com a sua entrada em vigor a 13 de novembro de 2024 (n.º 2, alínea a)); o novo artigo 1.º remete para o artigo 5.º do DRR n.º 16/2024/M. A norma que cita já não está em vigor.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/37-2020-135056059",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2020-128326625",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2024-848804210",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/29-2024-896297378"
+  ]
+}

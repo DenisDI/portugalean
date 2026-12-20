@@ -1,0 +1,16 @@
+{
+  "finding": "F-ed759af141",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Na redação original da Lei n.º 19/2012, o n.º 1 do artigo 30.º ressalva «o disposto no n.º 3 do artigo seguinte», isto é, do artigo 31.º. A Lei n.º 17/2022 aditou o artigo 30.º-A (dados pessoais, com dois números) e deixou o n.º 1 do artigo 30.º como «[...]», mas a republicação no seu anexo I (artigo 8.º, n.º 1) imprime «sem prejuízo do disposto no n.º 3 do artigo 31.º», o número que permite à AdC usar como prova a informação classificada como confidencial. A consolidação do DRE manteve «artigo seguinte», que agora apontaria para o artigo 30.º-A. O erro é da consolidação; a republicação faz parte da lei.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2012-553391",
+    "https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042"
+  ]
+}

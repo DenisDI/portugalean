@@ -1,0 +1,16 @@
+{
+  "finding": "F-9ba705e24b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O n.º 2 do artigo 7.º do DLR n.º 27/2012/M remete o funcionamento da BEP-RAM para decreto regulamentar regional, «sem prejuízo da aplicabilidade do regime referido no número anterior até à sua entrada em vigor». O artigo 43.º, alínea b), do DLR n.º 11/2018/M revogou o n.º 1 do artigo 7.º e não o n.º 2; o seu artigo 2.º, n.º 4, repete a regra do n.º 1 (as referências à Bolsa de Emprego Público reportam-se à BEP-RAM), e o preâmbulo indica o DRR n.º 10/2013/M, de 28 de junho, como a regulamentação da BEP-RAM. A parte final do n.º 2 é uma regra transitória que se esgotou com esse decreto regulamentar, antes da revogação do n.º 1.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2012-174828",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134"
+  ]
+}

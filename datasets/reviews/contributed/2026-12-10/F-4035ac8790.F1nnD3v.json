@@ -1,0 +1,17 @@
+{
+  "finding": "F-4035ac8790",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A alínea g) do n.º 2 do artigo 31.º do Decreto-Lei n.º 306/2007, na redação do Decreto-Lei n.º 152/2017, cita o n.º 5 do artigo 10.º. O artigo 54.º, alínea a), do Decreto-Lei n.º 69/2023 revogou todo o Decreto-Lei n.º 306/2007, e o artigo 55.º, n.º 2, adia para 1 de janeiro de 2028 a revogação do artigo 14.º-A e das alíneas m), n), o) e p) do n.º 2 do artigo 31.º. A alínea g) não está nessa lista e caiu em 2023 com o resto do diploma, por isso não há remissão em vigor a corrigir.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-2007-640931",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+  ]
+}

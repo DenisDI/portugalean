@@ -1,0 +1,15 @@
+{
+  "finding": "F-a760d1aa30",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "No n.º 2 do artigo 17.º do regulamento anexo à Portaria n.º 316/2023, «n.º 5» não é uma remissão: é o último número do 2.º sorteio, feito sobre «um universo de 5 números compreendidos entre o n.º 1 e o n.º 5». O programa leu-o como um n.º 5 do próprio artigo. Não há citação a corrigir.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/316-2023-223154125"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-421314bb1c",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A alínea a) do n.º 1 do artigo 30.º da Lei n.º 49/86 autoriza o Governo a dar nova redação à alínea d) do artigo 36.º do Código da Contribuição Industrial. A alínea existia: o artigo 1.º do Decreto-Lei n.º 258/86 deu nova redação ao artigo 36.º, já com uma alínea d). O artigo 2.º do Decreto-Lei n.º 173/87, feito ao abrigo dos n.os 1 e 6 do artigo 30.º da Lei n.º 49/86, alterou a «alínea d) do artigo 36.º do CCI, introduzida pelo Decreto-Lei n.º 258/86». A consolidação do Código no DRE não inclui o Decreto-Lei n.º 258/86, por isso o programa não encontrou a alínea.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/49-1986-627050",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-1986-219140",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-1987-666319"
+  ]
+}

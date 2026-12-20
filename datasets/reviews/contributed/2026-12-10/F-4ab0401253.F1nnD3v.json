@@ -1,0 +1,18 @@
+{
+  "finding": "F-4ab0401253",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O n.º 5 do artigo 12.º do DLR n.º 17/2009/A aplica-se a trabalhadores «que tenham mantido o vínculo de nomeação nos termos do artigo 7.º do Decreto Legislativo Regional n.º 26/2008/A». Esse artigo 7.º era a regra de transição de 2008: os nomeados definitivamente mantinham a nomeação, salvo se optassem pelo contrato no prazo de 90 dias. O artigo 4.º do DLR n.º 12/2018/A revogou-o, e a republicação imprime «(Revogado.)», mas a remissão identifica trabalhadores por um facto já ocorrido, que a revogação não apaga. O DLR n.º 1/2023/A reescreveu o n.º 3 do artigo 12.º e manteve o n.º 5 («5 - [...]»).",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2008-454496",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-116747928",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2023-205758501"
+  ]
+}

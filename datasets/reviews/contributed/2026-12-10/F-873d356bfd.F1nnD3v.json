@@ -1,0 +1,16 @@
+{
+  "finding": "F-873d356bfd",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 56.º-A do Código do Imposto do Selo, aditado pelo artigo 243.º da Lei n.º 114/2017, obriga «as entidades referidas no artigo anterior» a apresentar a declaração mensal do artigo 52.º-A. O artigo 17.º, alínea c), do Decreto-Lei n.º 49/2025 revogou os artigos 52.º e 56.º do Código, com entrada em vigor a 1 de julho de 2025 (artigo 18.º, n.º 1), e não revoga nem altera os artigos 52.º-A e 56.º-A. O decreto-lei não diz a que entidades passa a referir-se o artigo 56.º-A, e a norma transitória do seu artigo 16.º trata do Código do IVA. A remissão ficou sem objeto.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926"
+  ]
+}
