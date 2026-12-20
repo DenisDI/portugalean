@@ -2,8 +2,8 @@
  "finding": "F-fa0ff120cb",
  "snapshot": "2026-12-10",
  "verdict": "rejected",
- "note": "O artigo 32.º da Lei do Orçamento do Estado para 2004 só tem o n.º 1: a alínea a) autoriza o Governo a transpor a Directiva 2003/48/CE e a alínea b) diz que «o sentido e a extensão da legislação a aprovar pelo Governo, nos termos do número anterior, são os seguintes». A alínea b) foi escrita como se fosse um n.º 2, e o «número anterior» aponta para a autorização da alínea a), que existe. É, além disso, uma autorização legislativa em matéria fiscal da lei do Orçamento para 2004, que caducou no fim desse ano económico (artigo 165.º, n.º 5, da Constituição), e o artigo 32.º não foi alterado. A remissão não é um defeito a corrigir.",
+ "note": "No n.º 1 do artigo 32.º da Lei do Orçamento do Estado para 2004, a alínea a) autoriza o Governo a transpor a Directiva 2003/48/CE e a alínea b) diz que «o sentido e a extensão da legislação a aprovar pelo Governo, nos termos do número anterior, são os seguintes»; o n.º 2 do mesmo artigo trata de outra directiva, a 2003/49/CE. A alínea b) foi escrita como se fosse um número próprio, e o «número anterior» aponta para a autorização da alínea a), que existe. É, além disso, uma autorização legislativa em matéria fiscal da lei do Orçamento para 2004, que caducou no fim desse ano económico (artigo 165.º, n.º 5, da Constituição, no texto publicado com a Lei Constitucional n.º 1/2004), e o artigo 32.º não foi alterado. A remissão não é um defeito a corrigir.",
  "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
  "date": "2026-12-20",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556"]
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556", "https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783"]
 }
