@@ -1,9 +1,0 @@
-{
- "finding": "F-ea8a01ba9a",
- "snapshot": "2026-12-10",
- "verdict": "rejected",
- "note": "The program misread 'referido decreto-lei'. Portaria n.º 60-E/2015, artigo 17.º, n.º 2, alínea a), subalínea i), cites 'o n.º 1 do artigo 6.º do Decreto-Lei n.º 39/2010, de 26 de abril, alterado pela Lei n.º 64-B/2011 ... e pelos Decretos-Leis n.os 170/2012 ... e 90/2014', then 'os artigos 25.º, 26.º e os n.os 1 a 3 do artigo 27.º do referido decreto-lei'. The decree-law referred to is Decreto-Lei n.º 39/2010, not Lei n.º 64-B/2011 (a law, the State Budget for 2012). Decreto-Lei n.º 90/2014 gave artigo 27.º of Decreto-Lei n.º 39/2010 new wording with n.os 1 ('[...]'), 2 and 3, so n.os 1 to 3 existed then. Decreto-Lei n.º 93/2025, artigo 45.º, has since repealed Decreto-Lei n.º 39/2010 as a whole.",
- "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
- "date": "2026-12-16",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/60-e-2015-66646047", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2010-614137", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885", "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303"]
-}

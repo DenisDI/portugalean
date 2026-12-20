@@ -262,7 +262,7 @@
  },
  "lean": {
   "toolchain": "leanprover/lean4:v4.36.0",
-  "version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
   "build_and_audit_passed": true,
   "theorems_audited": 123,
   "axioms": [

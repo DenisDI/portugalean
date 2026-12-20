@@ -1,9 +1,0 @@
-{
- "finding": "F-893db0b5b6",
- "snapshot": "2026-12-10",
- "verdict": "rejected",
- "note": "The program misreads the sentence. RGICSF artigo 145.º-X, n.º 16, in the wording given by Lei n.º 23-A/2022, reads 'créditos elegíveis referidos no n.º 1 artigo 138.º-AQ, na alínea a) do n.º 1 do artigo 138.º-AR e no n.º 2 do artigo 138.º-AV': the 'do' is missing, but the número belongs to artigo 138.º-AQ, whose n.º 1 ('São créditos elegíveis de uma entidade de resolução') exists in the same law. It is not n.º 1 of artigo 145.º-X.",
- "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
- "date": "2026-12-16",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612"]
-}

@@ -1,9 +1,0 @@
-{
- "finding": "F-13853e8ce3",
- "snapshot": "2026-12-10",
- "verdict": "rejected",
- "note": "Anexo I of Decreto-Lei n.º 103/2023, artigo 36.º, n.º 5, in the wording of Decreto-Lei n.º 118/2023 (artigo 3.º), excepts 'a remuneração base dos trabalhadores médicos que segue o regime previsto no n.º 2 do artigo 4.º do presente decreto-lei'. The program read this as artigo 4.º of Anexo I (Missão), which has no números. The cited provision is artigo 4.º, n.º 2, of the decree-law itself, which as published and as reworded by Decreto-Lei n.º 118/2023, artigo 2.º, sets the remuneration levels of the médicos in dedicação plena; Anexo I, artigo 27.º, n.º 2, uses the same words for the same rule: 'considerando-se no caso do pessoal médico o disposto no artigo 4.º do presente decreto-lei'. The cited provision exists and fits the sentence.",
- "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
- "date": "2026-12-15",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2023-808125339", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279"]
-}

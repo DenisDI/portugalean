@@ -362,7 +362,7 @@ marked 12 uncertain and rejected none. The cross-check found the citing words fo
 
 For the whole corpus the same evidence was gathered for every candidate (2,529 requests to
 DRE at one per second). The report names, for each candidate, the act in which its words
-were found: 2,124 of the 2,496 on the board. AI agents have read it for every candidate, thirteen
+were found: 2,117 of the 2,484 on the board. AI agents have read it for every candidate but 14, thirteen
 samples of 952 candidates in all among them, and their readings are in `datasets/reviews/contributed/`
 (PROGRESS.md has the result). Those readings are shown on the board and are not an input to `analyze`.
 
