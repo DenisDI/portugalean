@@ -1,0 +1,16 @@
+{
+ "finding": "F-62bd597258",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 27.º da Lei n.º 5/2015 atribui à ASAE os processos das contraordenações «previstas nas alíneas a) a h) do n.º 1 do artigo anterior»; em 2015 a alínea i), a única que faltava, cabia à AT (n.º 2). O artigo 9.º do Decreto-Lei n.º 9/2021 reescreveu o artigo 26.º: o n.º 1 ficou com as alíneas a) a c) (antigas a), g) e h)), as antigas b) a f) passaram para o n.º 2, alíneas a) a e), e as alíneas d) a i) do n.º 1 foram revogadas pela alínea f) do artigo 181.º. Esse artigo 9.º não alterou o artigo 27.º, e o decreto-lei entrou em vigor 180 dias após a publicação (artigo 183.º). As alíneas d) a h) do n.º 1 estão revogadas, e as infrações do novo n.º 2 ficaram fora da letra do n.º 1 do artigo 27.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/5-2015-66195398",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

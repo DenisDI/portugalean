@@ -1,0 +1,19 @@
+{
+ "finding": "F-8f8a27b61a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 9 do artigo 19.º do DLR n.º 12/2008/A começa «Sem prejuízo do disposto no artigo 11.º da Lei n.º 64/93», que obrigava os titulares de altos cargos públicos a depositar na Procuradoria-Geral da República uma declaração de inexistência de incompatibilidades. A alínea b) do n.º 1 do artigo 24.º da Lei n.º 52/2019, em vigor desde o primeiro dia da XIV Legislatura (artigo 26.º), revogou a Lei n.º 64/93; o n.º 2 só a mantém para os titulares da alínea b) do n.º 2 do artigo 1.º, na redação da Lei n.º 28/95, ou seja, os membros dos Governos Regionais, e os gestores das empresas do setor empresarial regional são altos cargos públicos da Lei n.º 52/2019 (alínea c) do n.º 1 do artigo 3.º). O DLR n.º 20/2026/A, de 20 de novembro, republicou o DLR n.º 12/2008/A no anexo IV (artigo 10.º), com entrada em vigor com o próximo orçamento regional (artigo 11.º), e voltou a imprimir o n.º 9 com a mesma remissão. A remissão aponta para um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2008-249269",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-1995-434626",
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-2019-123610180",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270"
+ ]
+}

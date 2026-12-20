@@ -1,0 +1,19 @@
+{
+ "finding": "F-59ac39db2e",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "A alínea b) do n.º 1 do artigo 1.º do Decreto-Lei n.º 35-B/2016 aplica a correção cambial «aos abonos previstos no n.º 1 do artigo 61.º do Decreto-Lei n.º 40-A/98», os abonos mensais dos diplomatas nos serviços externos. O artigo 102.º do Decreto-Lei n.º 21/2025 revogou o Decreto-Lei n.º 40-A/98, com entrada em vigor 60 dias após a publicação (artigo 103.º); os abonos equivalentes estão no n.º 1 do artigo 73.º e não encontrei cláusula de remissão. Porém, o n.º 2 do artigo 99.º mantém em vigor as normas habilitantes do Decreto-Lei n.º 40-A/98 e os atos delas decorrentes até à entrada em vigor dos despachos e portarias do novo diploma, o que pode abranger o n.º 1 do artigo 61.º, que remetia o montante dos abonos para despacho conjunto. O Decreto-Lei n.º 226/2026, de 10 de dezembro, deu nova redação à alínea e) do n.º 1 do artigo 1.º e manteve a alínea b) como «[…]», tal como o Decreto-Lei n.º 32/2023. A remissão está desatualizada, mas a norma transitória permite ler que ainda produz efeitos.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-b-2016-74843538",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2023-212665075",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-49dd950140",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 6.º (Disposições finais) da Portaria n.º 278-C/2014 obrigava os comercializadores a comunicar aos clientes, «até 31 de março de 2015», a informação prevista no artigo 8.º do Decreto-Lei n.º 138-A/2010. Esse decreto-lei só foi revogado em 2022, pela alínea h) do artigo 305.º do Decreto-Lei n.º 15/2022. A obrigação esgotou-se em 2015, anos antes da revogação; a citação descreve um dever com prazo já cumprido e não é defeito.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-c-2014-66006094",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

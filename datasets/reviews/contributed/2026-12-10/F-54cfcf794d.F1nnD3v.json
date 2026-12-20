@@ -1,0 +1,17 @@
+{
+ "finding": "F-54cfcf794d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 2.º do Decreto-Lei n.º 126-A/2021 deu nova redação ao artigo 18.º do Decreto-Lei n.º 64/2007: o n.º 1 regula o título de autorização de funcionamento, o n.º 2 aparece como «2 - [...]» e o n.º 3 diz «A inexistência do título previsto no número anterior [...]». Esse n.º 2 tinha sido revogado pela alínea b) do artigo 5.º do Decreto-Lei n.º 33/2014, e a republicação anexa ao Decreto-Lei n.º 126-A/2021 imprime «2 - (Revogado.)». O título está no n.º 1, pelo que a remissão para o número anterior aponta para um número revogado. Nota lateral: o n.º 3 remete para o «artigo 15.º-B» no artigo de alteração e para o «artigo 15.º-A» na republicação.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2021-176907514"
+ ]
+}

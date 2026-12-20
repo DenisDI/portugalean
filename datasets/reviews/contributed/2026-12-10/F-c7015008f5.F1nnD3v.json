@@ -1,0 +1,17 @@
+{
+ "finding": "F-c7015008f5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 130.º do Decreto-Lei n.º 9/2021 deu nova redação ao artigo 46.º do Decreto-Lei n.º 81/2013, e a alínea e) do n.º 2 passou a punir «a inobservância do disposto no artigo 57.º, relativamente ao período transitório para as explorações já licenciadas ou autorizadas em regimes anteriores». O artigo 57.º tinha sido revogado pela alínea b) do artigo 23.º do Decreto-Lei n.º 165/2014 («Os artigos 57.º a 64.º»), em vigor no primeiro dia útil do segundo mês após a publicação (artigo 24.º). A norma transitória do artigo 20.º desse decreto-lei aplica o novo regime aos pedidos de regularização pendentes e não mantém o artigo 57.º. A remissão, reescrita em 2021, aponta para um artigo revogado desde 2015.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2014-58752835",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

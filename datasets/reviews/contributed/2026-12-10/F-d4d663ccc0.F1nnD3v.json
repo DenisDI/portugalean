@@ -1,0 +1,18 @@
+{
+ "finding": "F-d4d663ccc0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea m) do artigo 3.º do Decreto-Lei n.º 10/2010 define «Melhores técnicas disponíveis» como «as técnicas definidas na alínea l) do artigo 2.º do Decreto-Lei n.º 173/2008». A alínea e) do artigo 119.º do Decreto-Lei n.º 127/2013 revogou o Decreto-Lei n.º 173/2008, com entrada em vigor no dia seguinte ao da publicação (artigo 120.º), e não encontrei nesse decreto-lei cláusula que redirecione as remissões; a definição equivalente está no n.º 1 do artigo 31.º. O Decreto-Lei n.º 31/2013 alterou os artigos 11.º, 19.º, 26.º, 28.º, 36.º, 37.º, 40.º, 47.º e 50.º e os anexos III e VI do Decreto-Lei n.º 10/2010, não o artigo 3.º. A definição remete para um diploma revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2010-617112",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2008-453550",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2013-258479"
+ ]
+}

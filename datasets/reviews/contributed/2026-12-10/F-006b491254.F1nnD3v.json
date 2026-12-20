@@ -1,0 +1,17 @@
+{
+ "finding": "F-006b491254",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 1.º do Decreto-Lei n.º 28-B/2020 estabelece o regime sancionatório dos deveres dos artigos 12.º e 13.º do Decreto-Lei n.º 10-A/2020, «que constituem parte integrante da Lei n.º 1-A/2020 [...] nos termos do artigo 2.º da referida lei»; a menção ao artigo 2.º serve apenas para explicar por que razão esses deveres integram a lei. Os deveres já não existem: a alínea a) do n.º 1 do artigo 2.º do Decreto-Lei n.º 66-A/2022 considera revogados os artigos 12.º e 13.º do Decreto-Lei n.º 10-A/2020, e a alínea a) do artigo 2.º da Lei n.º 31/2023 considera revogada a Lei n.º 1-A/2020, com exceção do artigo 5.º. A norma ficou sem objeto com o fim das medidas da COVID-19; é uma norma esgotada, não um defeito de remissão.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-7e02e941be",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 11.º do DLR n.º 12/2010/M, na redação do DLR n.º 31/2013/M, remete para a influência dominante «nos termos do n.º 1 do artigo 3.º do Decreto Legislativo Regional n.º 13/2010/M», o regime do setor empresarial da Madeira; o DLR n.º 6/2015/M voltou a alterar o artigo 11.º mas imprimiu o n.º 1 como «1 - [...]». O artigo 3.º do DLR n.º 15/2021/M revogou o DLR n.º 13/2010/M, e o artigo 61.º do regime aprovado em anexo determina que «Quaisquer remissões para o regime jurídico do SERAM, aprovado pelo Decreto Legislativo Regional n.º 13/2010/M [...] consideram-se feitas para as disposições equivalentes do presente diploma». A disposição equivalente existe: o artigo 8.º desse regime define a influência dominante. A remissão continua a funcionar por força do artigo 61.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2010-333364",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2010-333368",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800"
+ ]
+}

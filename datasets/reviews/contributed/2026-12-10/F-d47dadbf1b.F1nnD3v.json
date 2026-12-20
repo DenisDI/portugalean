@@ -1,0 +1,18 @@
+{
+ "finding": "F-d47dadbf1b",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 55.º da Lei n.º 34/2009 ressalva a aplicação dos «artigos 35.º a 49.º da Lei da Protecção de Dados Pessoais, aprovada pela Lei n.º 67/98», que eram as contraordenações e os crimes dessa lei. O n.º 1 do artigo 66.º da Lei n.º 58/2019 revogou a Lei n.º 67/98 sem cláusula de remissão. Mas o n.º 3 do artigo 67.º da Lei n.º 59/2019 manda ler as referências à Lei n.º 67/98 como feitas para o seu regime quando digam respeito ao tratamento de dados pelas autoridades competentes para prevenção, deteção, investigação ou repressão de infrações penais, e a Lei n.º 34/2009 abrange também os dados dos processos penais tratados pelos tribunais e pelo Ministério Público. A remissão funciona nessa parte e fica sem alvo para os dados dos processos cíveis e administrativos, dos julgados de paz e da mediação; o texto permite as duas leituras.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/34-2009-492407",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-76d000ab19",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º do Despacho Normativo n.º 61-A/95, como publicado, tem um só corpo sem números, com as alíneas a) a g) dos regimes de apoio do SIMIT; as alíneas e) (Acções de Demonstração) e g) (Equipas de Animação) existem, e o «n.º 1» do n.º 1 do artigo 7.º é um lapso que não impede identificar o alvo. A norma está, além disso, esgotada: o n.º 2 do artigo 1.º do Despacho Normativo n.º 63/99 fixou em 30 de novembro de 1999 a data limite para a receção de candidaturas aos regimes previstos no artigo 2.º, e o n.º 1 do artigo 7.º só regula a apresentação dessas candidaturas. Não é um defeito com efeito atual.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-a-1995-392853",
+  "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-1999-642740"
+ ]
+}

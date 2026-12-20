@@ -1,0 +1,16 @@
+{
+ "finding": "F-aac2d7bfa1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º do Decreto-Lei n.º 57/2008 sujeita o titular de um código de conduta ilegal «ao disposto nos artigos 15.º, 16.º, 20.º e 21.º». O artigo 14.º do Decreto-Lei n.º 109-G/2021, em vigor desde 28 de maio de 2022 (artigo 15.º), revogou o artigo 15.º (responsabilidade civil), cuja regra passou, pelo artigo 5.º do mesmo decreto-lei, para o n.º 3 do artigo 14.º («o consumidor lesado [...] é ressarcido nos termos gerais»). O artigo 18.º manteve a redação de 2008 e não encontrei no Decreto-Lei n.º 109-G/2021 cláusula que redirecione as remissões para o artigo 15.º. A remissão aponta para um artigo revogado; o equivalente é hoje o n.º 3 do artigo 14.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2008-246504",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207"
+ ]
+}

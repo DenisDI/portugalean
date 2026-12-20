@@ -1,0 +1,15 @@
+{
+ "finding": "F-d288d2fa65",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A frase está no n.º 3 do artigo 46.º da Lei n.º 26/2016 republicada em anexo à Lei n.º 68/2021 (artigo 12.º: «É republicada, em anexo à presente lei, a Lei n.º 26/2016»). Nessa republicação o artigo 10.º (Divulgação ativa de informação) tem a alínea c) do n.º 1; o programa leu o artigo 10.º da própria Lei n.º 68/2021 (Monitorização), porque a página consolidada junta o anexo ao corpo da lei. A norma é ainda um período transitório que terminou em 1 de maio de 2017. Não é defeito.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042"
+ ]
+}

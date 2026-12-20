@@ -1,0 +1,16 @@
+{
+ "finding": "F-43e10634e8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 5 do artigo 6.º da Portaria n.º 150/2016 diz «A condição prevista na alínea g) do número anterior não se aplica [...]», mas o n.º 4 não tem alíneas; a condição de autonomia financeira está na alínea g) do n.º 1 (o n.º 4 tem o mesmo lapso). A redação vem da versão original de 2016, e a Portaria n.º 139/2019, que alterou a alínea c) do n.º 1 do artigo 6.º e republicou o diploma, reproduziu-a sem correção. No texto consolidado o artigo 6.º mantém a versão de 2019. A remissão aponta para uma alínea inexistente; o alvo pretendido é a alínea g) do n.º 1.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/150-2016-74539106",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/139-2019-122279884"
+ ]
+}
