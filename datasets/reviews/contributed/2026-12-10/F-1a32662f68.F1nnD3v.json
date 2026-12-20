@@ -1,0 +1,9 @@
+{
+ "finding": "F-1a32662f68",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A subalínea v) da alínea a) do n.º 1 do artigo 118.º, na redação da Lei n.º 94/2021, fixa em 15 anos a prescrição dos crimes dos artigos 8.º, 9.º, 10.º, 10.º-A, 11.º e 12.º da Lei n.º 50/2007. A Lei n.º 14/2024 revogou toda a Lei n.º 50/2007 (artigo 37.º, alínea b)), em vigor desde 3 de fevereiro de 2024, passou esses crimes para os seus artigos 14.º a 18.º e 22.º e atualizou a Lei n.º 5/2002 (artigo 35.º), mas não alterou o Código Penal nem tem norma que converta as remissões. A Lei n.º 4/2024, publicada quatro dias antes, deu nova redação ao n.º 5 do artigo 118.º e imprimiu o n.º 1 sem alterações («1 - [...]»), e nenhum ato posterior corrigiu a subalínea. A remissão só serve hoje para factos praticados antes da revogação; para os crimes da Lei n.º 14/2024 aponta para artigos revogados.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804", "https://diariodarepublica.pt/dr/detalhe/lei/4-2024-836604893", "https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334"]
+}

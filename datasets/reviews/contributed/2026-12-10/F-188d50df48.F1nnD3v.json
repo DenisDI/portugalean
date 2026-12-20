@@ -1,0 +1,9 @@
+{
+ "finding": "F-188d50df48",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º, n.º 1, da Lei n.º 60/2005 é uma norma de transição: o tempo de serviço dos n.os 1 e 4 do artigo 37.º-A do Estatuto da Aposentação «é progressivamente aumentado até atingir 40 anos em 2013», e o anexo II publicado com a lei fixa os degraus de 2006 a 2013. O n.º 4 do artigo 37.º-A só foi revogado pelo artigo 7.º, n.º 4, da Lei n.º 11/2014, publicada em 6 de março de 2014 e em vigor no dia seguinte, depois de o faseamento ter terminado. Hoje o n.º 1 do artigo 37.º-A, na redação do artigo 4.º do Decreto-Lei n.º 108/2019, exige 40 anos de exercício efetivo de funções. A remissão pertence a uma norma que cumpriu a sua função até 2013 e não deixa nenhuma regra viva sem objeto.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066", "https://diariodarepublica.pt/dr/detalhe/lei/11-2014-572144", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2019-123930786"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-c3da9dff74",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea mm) do n.º 1 do artigo 61.º do Decreto-Lei n.º 145/2009 pune, entre outros, o incumprimento «nos n.os 1 e 2 do artigo 47.º», mas o artigo 47.º («Publicidade junto de profissionais de saúde») tem um só parágrafo desde a publicação. A Declaração de Retificação n.º 60-A/2009 não corrige essa alínea nem o artigo 47.º, e a Lei n.º 51/2014 e o Decreto-Lei n.º 9/2021, que alteraram o artigo 61.º, deixaram a alínea mm) como estava («mm) ...;» e «mm) [...]»). O artigo 53.º do Decreto-Lei n.º 29/2024 revogou o Decreto-Lei n.º 145/2009, mas o artigo 52.º, n.º 5, mantém em vigor o capítulo XIII, onde está o artigo 47.º, e as alíneas mm) e nn), até haver novo ato sobre a publicidade de dispositivos médicos. A remissão continua em vigor e aponta para números que nunca existiram.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558", "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320", "https://diariodarepublica.pt/dr/detalhe/lei/51-2014-56346571", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"]
+}

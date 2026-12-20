@@ -1,0 +1,9 @@
+{
+ "finding": "F-c9d9d658a8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Na redação original da Lei n.º 14/79, o artigo 79.º regulava o voto por correspondência e o seu n.º 11 previa o recibo entregue em duplicado pelo presidente da câmara municipal, que é o «duplicado do recibo» de que fala a alínea f) do n.º 2 do artigo 105.º. O artigo 1.º da Lei n.º 10/95 deu ao artigo 79.º uma redação com três números, o artigo 2.º substituiu aquele regime pelo voto antecipado dos artigos 79.º-A a 79.º-C, e a alínea f) ficou como estava («f) ...»). As Leis Orgânicas n.os 3/2010 e 3/2018 voltaram a alterar o artigo 79.º, que hoje tem cinco números, sem tocar no artigo 105.º, e a Lei Orgânica n.º 2/2026 também não lhe toca. Desde 1995 a alínea f) remete para um número que não existe e para um mecanismo que a lei já não prevê.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/14-1979-382590", "https://diariodarepublica.pt/dr/detalhe/lei/10-1995-230524", "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947", "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196", "https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2026-1151256045"]
+}

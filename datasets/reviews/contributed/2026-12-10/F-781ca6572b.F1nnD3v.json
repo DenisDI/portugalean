@@ -1,0 +1,9 @@
+{
+ "finding": "F-781ca6572b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 9.º do Decreto-Lei n.º 84/2022, na redação do artigo 4.º do Decreto-Lei n.º 23/2023, remete para as obrigações «previstas no artigo anterior», o artigo 8.º. O artigo 3.º do Decreto-Lei n.º 85/2025 revogou os artigos 5.º e 8.º (n.º 1) e diz no n.º 2 que «as remissões feitas para os artigos revogados no número anterior têm-se por referentes, com as devidas adaptações, ao n.º 1 do artigo 22.º-A e aos n.os 1 e 2 do artigo 25.º da Diretiva (UE) 2018/2001». O próprio ato revogatório fixou, assim, o destino desta remissão. Depois disso, o artigo 65.º do Decreto-Lei n.º 219-A/2026 revogou todo o Decreto-Lei n.º 84/2022, incluindo o artigo 9.º (alínea c)), e o Decreto-Lei n.º 85/2025 (alínea d)).",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"]
+}

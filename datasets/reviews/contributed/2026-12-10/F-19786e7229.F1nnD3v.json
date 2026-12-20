@@ -1,0 +1,9 @@
+{
+ "finding": "F-19786e7229",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 15.º remete para o «n.º 3 do artigo anterior», que na redação original de 2009 era o n.º 3 do artigo 14.º (alteração da taxa nominal por modificação da taxa de referência). A Lei n.º 57/2020 aditou o artigo 14.º-A, um parágrafo único sem números (artigo 3.º), e no artigo 2.º alterou apenas os artigos 14.º e 30.º, sem ajustar o artigo 15.º; desde então o «artigo anterior» é o 14.º-A, que não tem n.º 3. O Decreto-Lei n.º 103/2025 (artigo 7.º) acrescentou um novo n.º 4 ao artigo 14.º e manteve o n.º 3, mas também não corrigiu a remissão. O sentido pretendido recupera-se pelo conteúdo, mas a remissão escrita aponta para um número que não existe.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264", "https://diariodarepublica.pt/dr/detalhe/lei/57-2020-141377977", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232"]
+}
