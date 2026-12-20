@@ -737,6 +737,46 @@ class NotTodaysText(unittest.TestCase):
         ):
             self.assertEqual(redirected(clause), [], clause)
 
+    def test_clause_that_repeals_acts_as_a_whole(self):
+        from ptlaw.analysis.pipeline import _whole_act_repeals
+
+        def repealed(text: str) -> list[tuple[str, list[str]]]:
+            return [(f"{info['type']} {info['number']}/{info['year']}", sorted(kept)) for info, kept, _ in _whole_act_repeals(text)]
+
+        for clause, acts in (
+            # Decreto-Lei n.º 171/2015, artigo 38.º: it keeps two articles of the first act.
+            ("São revogados:\na) O Decreto-Lei n.º 381/98, de 27 de novembro, alterado pelos Decretos-Leis n.os 20/2007, de 23 de janeiro, e 288/2009, de 8 de outubro, com exceção do artigo 33.º e do artigo 38.º, que se mantêm em vigor até à entrada em vigor do despacho e da portaria previstos, respetivamente, no n.º 2 do artigo 23.º e no n.º 1 do artigo 35.º do presente decreto-lei;\nb) O Decreto-Lei n.º 62/99, de 29 de março, alterado pelo Decreto-Lei n.º 288/2009, de 8 de outubro;\nc) O Decreto-Lei n.º 323-E/2000, de 20 de dezembro.",
+             [("dec-lei 381/1998", ["33", "38"]), ("dec-lei 62/1999", []), ("dec-lei 323-e/2000", [])]),
+            # Portaria n.º 242/2012, artigo 32.º
+            ("É revogada a Portaria n.º 550-E/2004, de 21 de maio, na sua redação atual, e a Portaria n.º 91/2012, de 30 de março.",
+             [("port 550-e/2004", []), ("port 91/2012", [])]),
+            # Decreto-Lei n.º 37/2018, artigo 85.º: an alínea that ends in a comma.
+            ("1 - São revogados:\na) O Decreto-Lei n.º 163/93, de 7 de maio, na sua redação atual;\nb) O Decreto-Lei n.º 135/2004, de 3 de junho, na sua redação atual,\nc) O Decreto-Lei n.º 163/2013, de 6 de dezembro.\n2 - Os acordos gerais de adesão e os acordos de colaboração celebrados ao abrigo dos regimes referidos no número anterior que ainda vigorem",
+             [("dec-lei 163/1993", []), ("dec-lei 135/2004", []), ("dec-lei 163/2013", [])]),
+            # Decreto-Lei n.º 18/2008, artigo 14.º, n.º 1, alíneas e) to g): a range of articles kept.
+            ("1 - São revogados: \ne) O Decreto-Lei n.º 196/99, de 8 de Junho; \nf) O Decreto-Lei n.º 197/99, de 8 de Junho, com excepção dos artigos 16.º a 22.º e 29.º; \ng) O n.º 9 do artigo 107.º do Decreto-Lei n.º 555/99, de 16 de Dezembro; \n",
+             [("dec-lei 196/1999", []), ("dec-lei 197/1999", ["16", "17", "18", "19", "20", "21", "22", "29"])]),
+            # Decreto-Lei n.º 55/2018, artigo 37.º: the first repeal is put off by a calendar.
+            ("São revogados:\na) O Decreto-Lei n.º 139/2012, de 5 de julho, na sua redação atual, de acordo com a calendarização de produção de efeitos fixada no artigo seguinte;\nb) Os artigos 4.º e 5.º do Decreto-Lei n.º 176/2012, de 2 de agosto, na sua redação atual;\nc) A Portaria n.º 341/2015, de 9 de outubro.",
+             [("port 341/2015", [])]),
+            # Decreto-Lei n.º 322-A/2001, artigo 2.º, n.º 1, alíneas a) to c): some provisions of the Portaria are kept.
+            ("1 - São revogados:\na) O Decreto-Lei n.º 171/91, de 10 de Maio;\nb) A Portaria n.º 996/98, de 25 de Novembro, excepto nas disposições relativas aos emolumentos pessoais e respectivas regras de distribuição;                  \nc) A Portaria n.º 709/2000, de 4 de Setembro;",
+             [("dec-lei 171/1991", []), ("port 709/2000", [])]),
+            # Lei n.º 36/2021, artigo 19.º: parts of other acts are not acts repealed as a whole.
+            ("São revogados:\na) O n.º 2 do artigo 3.º da Lei n.º 9/79, de 19 de março;\nq) O Decreto-Lei n.º 57/78, de 1 de abril, exceto para efeitos do disposto no n.º 4 do artigo 17.º;\ns) O Decreto-Lei n.º 52/80, de 26 de março;",
+             [("dec-lei 52/1980", [])]),
+        ):
+            self.assertEqual(repealed(clause), acts, clause)
+        for clause in (
+            # Decreto-Lei n.º 29/2024, artigo 53.º: its artigo 52.º keeps parts of the act in force.
+            "Sem prejuízo do disposto no artigo anterior, é revogado o Decreto-Lei n.º 145/2009, de 17 de junho, na sua redação atual.",
+            # Decreto-Lei n.º 139/2019, artigo 39.º: parts of articles are kept.
+            "É revogado o Decreto-Lei n.º 11/2008, de 17 de janeiro, na sua redação atual, com exceção do n.º 1 do artigo 44.º-A e dos n.os 1 e 3 do artigo 44.º-B.",
+            # Portaria n.º 181/2017, artigo 8.º: the repeal is put off.
+            "1 - É revogada a Portaria n.º 145/2010, de 10 de março, com efeitos a partir de 31 de julho de 2017.\n2 - Sem prejuízo do disposto no número anterior, a consulta de certidões permanentes de registo de nascimento mantém-se disponível até ao termo do respetivo prazo de validade.",
+        ):
+            self.assertEqual(repealed(clause), [], clause)
+
     def test_citation_of_what_an_act_repealed_and_a_clause_names_by_number(self):
         """The clause counts for the instruments it names, in the act that repealed their articles."""
         from ptlaw.db import SCHEMA
@@ -792,6 +832,75 @@ class NotTodaysText(unittest.TestCase):
         self.assertEqual(status("91/2000", not_named), M.RESOLVED_REVOKED)
         self.assertEqual(status("92/2000", other_repealer), M.RESOLVED_REVOKED)
         self.assertEqual(status("93/2000", repealed_twice), M.RESOLVED_REVOKED)
+
+    def test_citing_act_repealed_by_a_clause_that_dre_does_not_record(self):
+        """Decreto-Lei n.º 381/98 cites Lei n.º 57/98, which Lei n.º 37/2015 repealed. Decreto-Lei
+        n.º 171/2015, artigo 38.º, repealed Decreto-Lei n.º 381/98 but for two articles, and DRE
+        shows all 41 articles of it in force, with no note of that repeal."""
+        from ptlaw.db import SCHEMA
+
+        clause = (
+            "São revogados:\na) O Decreto-Lei n.º 381/98, de 27 de novembro, alterado pelos Decretos-Leis n.os 20/2007, de 23 de janeiro, e 288/2009, "
+            "de 8 de outubro, com exceção do artigo 33.º e do artigo 38.º, que se mantêm em vigor até à entrada em vigor do despacho e da portaria "
+            "previstos, respetivamente, no n.º 2 do artigo 23.º e no n.º 1 do artigo 35.º do presente decreto-lei;\nb) O Decreto-Lei n.º 62/99, de 29 de "
+            "março, alterado pelo Decreto-Lei n.º 288/2009, de 8 de outubro;\nc) O Decreto-Lei n.º 323-E/2000, de 20 de dezembro."
+        )
+        destroyed = (  # Decreto-Lei n.º 381/98, artigo 36.º, n.º 1, alínea b)
+            "b) Os documentos contendo informação sobre identificação criminal que já não possa ser mantida em ficheiro, "
+            "nos termos do artigo 24.º da Lei n.º 57/98, de 18 de Agosto;"
+        )
+
+        def corpus(*elsewhere: str, dre_note: bool = False, amended_on: str = "2009-10-08") -> Corpus:
+            conn = sqlite3.connect(":memory:")
+            conn.row_factory = sqlite3.Row
+            conn.executescript(SCHEMA)
+            for ord_, (inst, kind, numero, published, articles) in enumerate((
+                ("pt/lei/57/1998", "Lei", "57/98", "1998-08-18", [("24", "(Revogado.)", "revoked", "1998-08-18")]),
+                ("pt/dec-lei/381/1998", "Decreto-Lei", "381/98", "1998-11-27", [("33", "O certificado pode ser remetido directamente aos interessados, mediante prévio pagamento da franquia postal e das despesas de remessa, nas condições a fixar por despacho do director-geral da Administração da Justiça.", "in_force", amended_on), ("36", destroyed, "in_force", "1998-11-27")]),
+                ("pt/dec-lei/171/2015", "Decreto-Lei", "171/2015", "2015-08-25", [("38", clause, "in_force", "2015-08-25"), *((str(40 + i), text, "in_force", "2015-08-25") for i, text in enumerate(elsewhere))]),
+            )):
+                acronimo = "lei" if kind == "Lei" else "dec-lei"
+                conn.execute(
+                    "INSERT INTO instrument (id, slug, name, tipo_diploma, acronimo, numero, ano, publication_date, dre_tipo, dre_key, source_url, original_url, as_of, principal_body, bodies)"
+                    " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, '', ?, '2026-12-10', 0, '[]')",
+                    (inst, inst, f"{kind} n.º {numero}", kind, acronimo, numero, int(published[:4]), published, acronimo, inst, f"https://dre.example/{inst}"),
+                )
+                for designation, text, status, version in articles:
+                    art = f"{inst}#b0/art-{designation}"
+                    conn.execute(
+                        "INSERT INTO provision (id, instrument_id, article_id, kind, body, label, designation, text, ord, level, status, version_date, provenance, content_hash)"
+                        " VALUES (?, ?, ?, 'artigo', 0, ?, ?, ?, ?, 3, ?, ?, 'dre:fragment', '')",
+                        (art, inst, art, f"Artigo {designation}.º", designation, text, ord_ * 100 + int(designation), status, version),
+                    )
+            conn.execute("INSERT INTO amendment (provision_id, seq, action, amending_url, raw) VALUES ('pt/lei/57/1998#b0/art-24', 0, 'revogado', 'https://dre.example/pt/lei/37/2015', '')")
+            if dre_note:  # DRE notes the repeal on one article and leaves the others in force on purpose
+                conn.execute("INSERT INTO amendment (provision_id, seq, action, amending_url, raw) VALUES ('pt/dec-lei/381/1998#b0/art-33', 0, 'revogado', 'https://dre.example/pt/dec-lei/171/2015', '')")
+            return Corpus(conn)
+
+        def reading(corpus: Corpus, designation: str):
+            article = corpus.prov[f"pt/dec-lei/381/1998#b0/art-{designation}"]
+            ctx = ArticleContext(corpus, dict(article, text=destroyed))
+            ref, = [r for i in range(len(ctx.citations)) for r, _ in resolve_citation(ctx, i)]
+            self.assertEqual(ref.target_id, "pt/lei/57/1998#b0/art-24")
+            return ref.status, ref.note
+
+        status, note = reading(corpus(), "36")
+        self.assertEqual(status, M.HISTORICAL)
+        self.assertIn("Artigo 38.º of Decreto-Lei n.º 171/2015 repeals the citing act as a whole", note)
+        # Artigo 33.º is kept by the clause.
+        self.assertEqual(reading(corpus(), "33")[0], M.RESOLVED_REVOKED)
+        for repealing_act_keeps in (
+            # Lei n.º 37/2015, artigo 46.º, n.º 2, in the act that repeals.
+            "2 - O Decreto-Lei n.º 381/98, de 27 de novembro, alterado pelos Decretos-Leis n.os 20/2007, de 23 de janeiro, e 288/2009, de 8 de outubro, mantém-se em vigor até à publicação da regulamentação referida no artigo anterior.",
+            # Decreto-Lei n.º 15/2022, artigo 306.º: nothing named, the regulation kept.
+            "A regulamentação vigente e relativa aos decretos-leis revogados nos termos do artigo anterior, bem como as respetivas disposições sancionatórias, mantém-se em vigor, em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização.",
+            # Decreto-Lei n.º 62/99, artigo 9.º, n.º 2: the act named again, to apply it.
+            "2 - O acesso, por outras entidades, ao ficheiro onomástico de identificação criminal e de contumazes e ao ficheiro central do registo de contumácias rege-se pelas disposições aplicáveis da Lei n.º 57/98, de 18 de Agosto, e do Decreto-Lei n.º 381/98, de 27 de Novembro.",
+        ):
+            self.assertEqual(reading(corpus(repealing_act_keeps), "36")[0], M.RESOLVED_REVOKED, repealing_act_keeps)
+        # DRE recorded the repeal on one article only, or an article was changed after the clause.
+        self.assertEqual(reading(corpus(dre_note=True), "36")[0], M.RESOLVED_REVOKED)
+        self.assertEqual(reading(corpus(amended_on="2016-01-01"), "36")[0], M.RESOLVED_REVOKED)
 
     def test_clause_that_reprints_another_act(self):
         # Decreto-Lei n.º 136/2014, artigo 10.º
