@@ -2,7 +2,7 @@
  "finding": "F-f97ad773ee",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "O n.º 4 do artigo 164.º do Código do Notariado dá valor de certidão aos documentos recebidos por telecópia «nos termos da alínea l) do n.º 2 do artigo 4.º», que em 1995 era a transmissão por telecópia. O artigo 3.º do Decreto-Lei n.º 250/96 passou essa alínea a j) («[Anterior alínea l).]») sem atualizar o artigo 164.º. A alínea a) do artigo 10.º da Lei n.º 69/2023 revogou depois o artigo 4.º do Código do Notariado inteiro, e o n.º 4 do artigo 164.º continua em vigor com a remissão.",
+ "note": "O n.º 4 do artigo 164.º do Código do Notariado dá valor de certidão aos documentos recebidos por telecópia «nos termos da alínea l) do n.º 2 do artigo 4.º», que em 1995 era a transmissão por telecópia. O artigo 3.º do Decreto-Lei n.º 250/96 passou essa alínea a j) («[Anterior alínea l).]») sem atualizar o artigo 164.º; antes, o Decreto-Lei n.º 40/96 alterara o artigo 4.º e mantivera a alínea l) («l) ...»), e mais tarde o Decreto-Lei n.º 194/2003 revogou o n.º 3 do artigo 164.º, não o n.º 4. A alínea a) do artigo 10.º da Lei n.º 69/2023 revogou depois o artigo 4.º do Código do Notariado inteiro, e o n.º 4 do artigo 164.º continua em vigor com a remissão.",
  "reviewer": {
   "github": "F1nnD3v",
   "kind": "ai_agent",
@@ -12,6 +12,8 @@
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1995-478043",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1996-145862",
-  "https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115"
+  "https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1996-469654",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966"
  ]
 }
