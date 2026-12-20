@@ -1,0 +1,18 @@
+{
+  "finding": "F-a7654e5902",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O Decreto-Lei n.º 85/2011 aditou o artigo 2.º-B, cujo n.º 1, alínea a), ressalva o participante indireto «quando este seja considerado participante nos termos da alínea h) do artigo 2.º», e no artigo 7.º revogou essa mesma alínea h), que definia «participante». A republicação anexa ao mesmo decreto-lei imprime «h) (Revogada.)» e a remissão no artigo 2.º-B. As alterações das Leis n.os 23-A/2022 e 68/2025 reproduzem a alínea h) e o n.º 1 do artigo 2.º-B como «[...]», sem corrigir a remissão. A regra sobre quando o participante indireto conta como participante está no n.º 3 do artigo 2.º-B, mas o texto continua a remeter para uma alínea revogada.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2000-577713",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2011-670530",
+    "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612",
+    "https://diariodarepublica.pt/dr/detalhe/lei/68-2025-989749707"
+  ]
+}

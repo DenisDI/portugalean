@@ -1,0 +1,16 @@
+{
+  "finding": "F-6de50a1300",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 40.º do Decreto-Lei n.º 310/82, com a epígrafe «Normas de transição», afasta no n.º 12 os n.os 1 e 2 do artigo 10.º para os médicos que já tinham iniciado o internato à data da entrada em vigor do diploma, em 1982. O artigo 33.º, alínea a), do Decreto-Lei n.º 128/92 revogou depois o artigo 10.º, relativo aos internatos médicos. A norma de transição esgotou-se com os internatos iniciados antes de 1982, e a revogação posterior do artigo 10.º não cria um defeito.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258"
+  ]
+}

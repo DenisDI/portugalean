@@ -1,0 +1,16 @@
+{
+  "finding": "F-c4a72e3194",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 2.º do Despacho Normativo n.º 61-A/95 não tem números: enumera os regimes de apoio do SIMIT nas alíneas a) a g), e as alíneas e) e g) citadas no artigo 7.º, n.º 1, existem. O «n.º 1» é um lapso de forma que não deixa dúvida sobre o alvo. Além disso, o artigo 1.º, n.º 2, do Despacho Normativo n.º 63/99 fixou em 30 de novembro de 1999 a data limite para a receção de candidaturas aos regimes do SIMIT, pelo que a regra sobre a apresentação de candidaturas está esgotada.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-a-1995-392853",
+    "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-1999-642740"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-26112d79b4",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 654.º do Código Administrativo, na redação do artigo 9.º do Decreto-Lei n.º 30/70, manda aplicar ao provimento por contrato do pessoal auxiliar, especializado e operário os §§ 1.º e 2.º do artigo 469.º, cujo § 1.º enumera as normas gerais dos contratos de provimento. O artigo 65.º, alínea d), do Decreto-Lei n.º 247/87 revogou o artigo 469.º e deixou de fora o artigo 654.º. O mesmo decreto-lei passou a prover o pessoal dos quadros das autarquias locais por nomeação (artigo 41.º) e converteu em nomeação o pessoal contratado ou assalariado desses quadros (artigo 43.º), o que permite ler o artigo 654.º como tacitamente revogado ou sem objeto. O texto não decide entre essa leitura e a de uma remissão que ficou a apontar para uma norma revogada.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1970-227236",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1987-419013"
+  ]
+}

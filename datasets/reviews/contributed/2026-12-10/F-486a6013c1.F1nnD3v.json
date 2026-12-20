@@ -1,0 +1,19 @@
+{
+  "finding": "F-486a6013c1",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O n.º 3 do artigo 7.º da Portaria n.º 82-C/2020 ressalva a «duração dos projetos prevista no n.º 3 do artigo 5.º da Portaria n.º 128/2009», que limita a 12 meses os projetos do contrato emprego-inserção. A Portaria n.º 82-C/2020 cria uma medida temporária e excecional para a pandemia, e o artigo 10.º, n.º 1, na redação da Portaria n.º 314/2021, fixa o fim da sua produção de efeitos em 31 de março de 2022. A Portaria n.º 128/2009 foi revogada em 2025 pelo artigo 19.º da Portaria n.º 118/2025/1, cujo artigo 20.º, n.º 1, mantém o regime antigo para as candidaturas apresentadas ao seu abrigo até ao fim dos respetivos processos. A remissão está num ato temporário esgotado e apontava para uma norma em vigor durante toda a sua aplicação. O DRE mostra ainda a redação original do n.º 3 («três meses»), que o artigo 2.º da Portaria n.º 162/2020 substituiu, mas a remissão é a mesma nas duas redações.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/82-c-2020-130956136",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/162-2020-136900602",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/314-2021-176317415",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/128-2009-601747",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451"
+  ]
+}

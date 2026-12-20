@@ -1,0 +1,17 @@
+{
+  "finding": "F-89750f7b12",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 37.º, n.º 4, da Lei n.º 146/2015 manda aplicar ao certificado provisório o disposto nas «alíneas c), d) e e) do n.º 3 e no n.º 4 do artigo anterior», que na versão original eram três casos de caducidade e a regra da inspeção aprofundada. O artigo 5.º do Decreto-Lei n.º 101-F/2020 deu nova redação ao artigo 36.º: o n.º 3 passou a tratar da prorrogação do certificado e não tem alíneas, as antigas alíneas c) a e) passaram a alíneas d) a f) do n.º 5 e o antigo n.º 4 passou a n.º 6. O artigo 37.º não consta da lista de artigos alterados, e o anexo IX, que devia republicar a Lei n.º 146/2015, imprime sob esse título o texto de outro diploma, no DRE e no PDF oficial. A Lei n.º 29/2018 apenas aditou os artigos 38.º-A e 38.º-B.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/146-2015-70236274",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706",
+    "https://diariodarepublica.pt/dr/detalhe/lei/29-2018-115698899"
+  ]
+}

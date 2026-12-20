@@ -1,0 +1,16 @@
+{
+  "finding": "F-384c092490",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O n.º 8 do artigo 26.º da Lei n.º 11/2011, aditado pelo artigo 2.º do Decreto-Lei n.º 139-E/2023, imputa ao inspetor, em comparticipação com as entidades gestoras, as contraordenações das «alíneas d) a j) do n.º 2». O artigo 47.º do Decreto-Lei n.º 132/2026 revogou os n.os 1 a 4 e 6 do artigo 26.º, mas não o n.º 8, e a norma transitória do artigo 45.º não trata desta remissão. Desde a entrada em vigor do decreto-lei, 90 dias após a publicação (artigo 48.º), o n.º 8 remete para alíneas de um número revogado.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-e-2023-835994081",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618"
+  ]
+}
