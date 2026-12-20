@@ -377,6 +377,7 @@ class Corpus:
         # how many more a body has with a number, and the labels it did not read as an article.
         self.twins: Counter[tuple[str, int, str]] = Counter()
         self.unread: dict[tuple[str, str], str] = {}
+        self.unlabelled: dict[tuple[str, int, str], str] = {}
         for row in conn.execute("SELECT * FROM provision ORDER BY instrument_id, ord"):
             self.prov[row["id"]] = row
             if "~" in row["id"] and row["article_id"]:
@@ -385,8 +386,12 @@ class Corpus:
                 self.articles[(row["instrument_id"], row["body"])].append(row["id"])
             elif row["kind"] == "artigo" and row["designation"]:
                 self.twins[(row["instrument_id"], row["body"], row["designation"])] += 1
-            elif row["kind"] == "artigo" and (bare := _BARE_ARTICLE_LABEL.match(row["label"] or "")):
-                self.unread[(row["instrument_id"], bare.group(1) + (f"-{bare.group(2)}" if bare.group(2) else ""))] = row["label"].strip()
+            elif row["kind"] == "artigo" and (bare := _BARE_ARTICLE_LABEL.match(row["label"] or row["dre_identificacao"] or "")):
+                number = bare.group(1) + (f"-{bare.group(2)}" if bare.group(2) else "")
+                if row["label"]:
+                    self.unread[(row["instrument_id"], number)] = row["label"].strip()
+                else:
+                    self.unlabelled[(row["instrument_id"], row["body"], number)] = row["dre_identificacao"]
             elif row["provenance"] == "derived:text":
                 self.children[row["parent_id"]].append(row["id"])
         # Instruments with at least one article in force.
@@ -975,6 +980,8 @@ def resolve_citation(ctx: ArticleContext, index: int) -> list[tuple[Target, bool
         if target.approved_by and target.status in (M.TARGET_MISSING, M.RESOLVED_REVOKED, M.RESOLVED_SUSPENDED):
             target.note = f"the text says the thing named was approved by {target.approved_by}, which is not the instrument found; was: {target.status} ({target.note})".replace(" ()", "")
             target.status = M.AMBIGUOUS
+        if target.status == M.TARGET_MISSING and target.method == "self_reference" and ctx.article["body"]:
+            _check_annex_reference(ctx, citation, combo, target)
         # Preserve named owners and historical readings. Even a successful local
         # lookup can be a coincidence when the número belongs to a base.
         if (target.status in (M.RESOLVED, M.TARGET_MISSING, M.RESOLVED_REVOKED, M.RESOLVED_SUSPENDED)
@@ -990,6 +997,60 @@ def resolve_citation(ctx: ArticleContext, index: int) -> list[tuple[Target, bool
                 target.status = M.AMBIGUOUS
         out.append((target, any(item is not None and item.range_role == "end" for item in combo.values())))
     return out
+
+
+def _check_annex_reference(ctx: ArticleContext, citation: Citation, combo: dict, target: Target) -> None:
+    """A number missing in the annex might be in the decree-law itself."""
+    corpus, inst = ctx.corpus, ctx.inst["id"]
+    name = (target.instrument_text or "").lower()
+    if (ctx.inst["acronimo"] != "dec-lei" or (inst, ctx.article["body"]) in corpus.reprints
+            or not combo["artigo"] or citation.artigo.which or len(citation.artigo.items) != 1
+            or name not in ("presente decreto-lei", "presente diploma")):
+        return
+    annex = re.search(r"(?:^|>)\s*Anexo\b([^>]*)", ctx.article["path"] or "", re.IGNORECASE)
+    if not annex:
+        return
+    # DL 61/2013, annex I, art. 1.º, n.º 7: "artigo 6.º-D do presente decreto-lei".
+    # DRE gives it an Identificacao in the decree but no label to index it under.
+    if target.target_id is None:
+        label = corpus.unlabelled.get((inst, 0, target.article))
+        if name == "presente decreto-lei" and label:
+            target.status, target.body = M.UNVERIFIABLE, 0
+            target.note = f"DRE identifies artigo {label} in the decree-law but gives it no article label"
+        return
+
+    # DL 103/2023, annex I, art. 36.º: "n.º 2 do artigo 4.º do presente decreto-lei".
+    # Test the whole address, including any alínea below the missing número.
+    if (not combo["numero"] or len(citation.numero.items) != 1 or citation.sub
+            or (citation.alinea and (not combo["alinea"] or len(citation.alinea.items) != 1))):
+        return
+    main = f"{inst}#b0/art-{target.article}"
+    row = corpus.prov.get(main)
+    if not row or not row["structure_ok"] or row["status"] != "in_force" or "anexo" in (row["path"] or "").lower():
+        return
+    if main in corpus.repeating or corpus.twins[(inst, 0, target.article)]:
+        return
+    address = f"{main}/n-{target.numero}"
+    if address not in corpus.prov or corpus.prov[address]["status"] != "in_force":
+        return
+    alinea = combo["alinea"].value if combo["alinea"] else None
+    if alinea:
+        address += f"/al-{alinea}"
+        if address not in corpus.prov or corpus.prov[address]["status"] != "in_force":
+            return
+    # DL 240/2004, annex I, art. 2.º: "n.º 4 do artigo 5.º do presente diploma".
+    # Art. 5.º itself refers back to "artigos 2.º e 3.º do anexo I". Without
+    # that link, "diploma" can also mean the text the decree approves.
+    if name == "presente diploma":
+        # "do anexo I da Diretiva 2014/65/UE" (DL 172/2006, art. 2.º) names another annex.
+        label = annex.group(1).strip()
+        back = rf"\bdo\s+anexo\s+{re.escape(label)}(?:\s*[:;.]|\s+do\s+presente\s+(?:diploma|decreto-lei)\b)"
+        if not label or not re.search(back, row["text"] or "", re.IGNORECASE):
+            target.status, target.note = M.AMBIGUOUS, f"'presente diploma' may mean the decree-law, which has {address}"
+            return
+    target.status, target.body, target.target_id, target.alinea = M.RESOLVED, 0, address, alinea
+    target.confidence = "medium"
+    target.note = f"'{target.instrument_text}' in the annex refers to the decree-law, which has the cited provision"
 
 
 def _amending_clause(ctx: ArticleContext, citation: Citation, unit: Unit | None) -> bool:
