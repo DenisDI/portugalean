@@ -678,6 +678,80 @@ class NotTodaysText(unittest.TestCase):
         # Lei n.º 52/2008, artigo 184.º: the provisions cited are those that contain the references.
         self.assertFalse(_REFERENCES_TO.search("As referências à lei de processo constantes no "))
 
+    def test_clause_on_how_a_reference_made_in_what_it_cites_is_read(self):
+        from ptlaw.analysis.pipeline import _MADE_TO, _REFERENCES_IN
+
+        for before, after in (
+            # Decreto-Lei n.º 141/2015, artigo 6.º, n.º 1
+            ("1 - No processo de fusão do IICT, I.P., a referência efetuada no ", ", aprovada pela Lei n.º 35/2014, de 20 de junho, alterada pela Lei n.º 82-B/2014, de 31 de dezembro, considera-se feita ao reitor da UL"),
+            # Decreto Legislativo Regional n.º 29/2016/M, artigo 3.º (artigo 24.º-A of Decreto Legislativo Regional n.º 34/2012/M)
+            ("1 - As referências ao Instituto da Segurança Social, IP, constantes nos ", " do Decreto-Lei n.º 64/2007, de 14 de março, com as alterações introduzidas pelos Decretos-Leis n.os99/2011, de 28 de setembro, e 33/2014, de 4 de março, no que à segurança social respeita, consideram-se reportadas, na Região Autónoma da Madeira, ao ISSM, IP-RAM."),
+        ):
+            self.assertTrue(_REFERENCES_IN.search(before) and _MADE_TO.search(after), before)
+        # Lei n.º 52/2008, artigo 184.º, n.º 2: after the verb is where the references go.
+        self.assertFalse(_REFERENCES_IN.search("As referências à aprovação de decreto-lei no n.º 1 do artigo 20.º consideram-se feitas ao decreto-lei referido no "))
+
+    def test_reference_made_in_a_repealed_provision(self):
+        """A clause on how a reference made in what it cites is read has nothing to read once that is repealed."""
+        from ptlaw.db import SCHEMA
+
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        conn.executescript(SCHEMA)
+        # Lei n.º 52/2008, artigo 184.º, n.º 2, as published; Lei n.º 62/2013, artigo 187.º, alínea a), repealed its artigos 1.º to 159.º.
+        clause = (
+            "As referências à aprovação de decreto-lei no n.º 1 do artigo 20.º, no artigo 22.º, no n.º 3 do artigo 29.º, nos n.os 1 e 7 do artigo 30.º, "
+            "no n.º 1 do artigo 74.º, no n.º 1 do artigo 78.º, no n.º 4 do artigo 82.º, no n.º 3 do artigo 83.º, no n.º 3 do artigo 91.º, no n.º 1 do artigo 110.º, "
+            "no n.º 3 do artigo 136.º e no artigo 148.º consideram-se feitas ao decreto-lei referido no número anterior."
+        )
+        # Decreto Legislativo Regional n.º 21/2010/M, artigo 3.º, n.º 5, as republished by Decreto Legislativo Regional n.º 21/2018/M;
+        # Decreto-Lei n.º 45/2019, artigo 41.º, alínea b), repealed that número.
+        regional = (
+            "A referência feita ao Comandante Operacional Distrital no n.º 3 do artigo 40.º do Decreto-Lei n.º 241/2007, de 21 de junho, alterado pela Lei n.º 48/2009, "
+            "de 4 de agosto, pelo Decreto-Lei n.º 249/2012, de 21 de novembro, e pela Lei n.º 38/2017, de 2 de junho, considera-se reportada na Região Autónoma da Madeira "
+            "ao Presidente do Conselho Diretivo do Serviço Regional de Proteção Civil, IP-RAM."
+        )
+        # Decreto Legislativo Regional n.º 2/2005/A, artigo 9.º: the alíneas say what the references are to. Read as uncertain, and it stays a candidate.
+        entities = "As referências às entidades a que aludem as alíneas a) e b) do n.º 3 do artigo 16.º da Lei n.º 2/2004, de 15 de Janeiro, reportam-se aos departamentos regionais e ao Conselho do Governo Regional."
+        ord_ = 0
+
+        def add(inst: str, tipo: str, numero: str, articles: dict[str, str]) -> None:
+            nonlocal ord_
+            acronimo, year = inst.split("/")[1], inst.split("/")[3]
+            conn.execute(
+                "INSERT INTO instrument (id, slug, name, tipo_diploma, acronimo, numero, ano, publication_date, dre_tipo, dre_key, source_url, original_url, as_of, principal_body, bodies)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, '2000-01-01', ?, ?, '', ?, '2026-12-10', 0, '[]')",
+                (inst, inst, f"{tipo} n.º {numero}", tipo, acronimo, numero, int(year), acronimo, inst, f"https://dre.example/{inst}"),
+            )
+            for designation, status in articles.items():
+                ord_ += 1
+                art = f"{inst}#b0/art-{designation}"
+                conn.execute(
+                    "INSERT INTO provision (id, instrument_id, article_id, kind, body, label, designation, text, ord, level, status, version_date, provenance, content_hash)"
+                    " VALUES (?, ?, ?, 'artigo', 0, ?, ?, 'Texto.', ?, 3, ?, '2000-01-01', 'dre:fragment', '')",
+                    (art, inst, art, f"Artigo {designation}.º", designation, ord_, status),
+                )
+                if status == "revoked":
+                    conn.execute("INSERT INTO amendment (provision_id, seq, action, amending_url, raw) VALUES (?, 0, 'revogado', 'https://dre.example/repealer', '')", (art,))
+
+        cited = ("20", "22", "29", "30", "74", "78", "82", "83", "91", "110", "136", "148")
+        add("pt/lei/52/2008", "Lei", "52/2008", {**{number: "revoked" for number in cited}, "184": "in_force"})
+        add("pt/dec-lei/241/2007", "Decreto-Lei", "241/2007", {"40": "revoked"})
+        add("pt/lei/2/2004", "Lei", "2/2004", {"16": "revoked"})
+        add("pt/declegreg/21/2010/m", "Decreto Legislativo Regional", "21/2010/M", {"3": "in_force"})
+        corpus = Corpus(conn)
+
+        def statuses(citing: str, text: str) -> list[tuple[str, str]]:
+            ctx = ArticleContext(corpus, dict(corpus.prov[citing], text=text))
+            refs = [ref for i in range(len(ctx.citations)) for ref, _ in resolve_citation(ctx, i)]
+            return [(ref.target_id.split("/art-")[1], ref.status) for ref in refs if ref.target_id and not ref.target_id.startswith(citing)]
+
+        made_in = statuses("pt/lei/52/2008#b0/art-184", clause)
+        self.assertEqual([number for number, _ in made_in], ["20", "22", "29", "30", "30", "74", "78", "82", "83", "91", "110", "136", "148"])
+        self.assertEqual({status for _, status in made_in}, {M.HISTORICAL})
+        self.assertEqual(statuses("pt/declegreg/21/2010/m#b0/art-3", regional), [("40", M.HISTORICAL)])
+        self.assertEqual(statuses("pt/declegreg/21/2010/m#b0/art-3", entities), [("16", M.RESOLVED_REVOKED)] * 2)
+
     def test_act_that_redirects_references_to_what_it_repeals(self):
         for clause in (
             "Quando disposições legais ou contratuais remeterem para preceitos legais revogados pelo presente decreto-lei, entende-se que a remissão vale para as correspondentes disposições do RJACSR, salvo se a interpretação daquelas impuser solução diferente.",

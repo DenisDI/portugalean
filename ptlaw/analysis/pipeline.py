@@ -151,6 +151,19 @@ _BUDGET_YEAR = re.compile(r"\bOrçamento\b.*?\b(?:para\s+(?:o\s+ano\s+de\s+)?|do
 # artigo 219.º do Código de Processo Civil consideram-se feitas para o n.º 14 do artigo 246.º do
 # mesmo diploma" (Decreto-Lei n.º 87/2024, art. 12.º): the clause names the old provision on purpose.
 _REFERENCES_TO = re.compile(r"\b(?:refer[êe]ncias|remiss[õo]es)\b[^;:]{0,200}?\b(?:para|a|ao|aos|à|às)\s+(?:[oa]s?\s+)?$", re.IGNORECASE)
+# A clause may instead say how a reference made IN the provision it cites is to be read: "As
+# referências à aprovação de decreto-lei no n.º 1 do artigo 20.º, no artigo 22.º, [...] e no artigo
+# 148.º consideram-se feitas ao decreto-lei referido no número anterior" (Lei n.º 52/2008, art. 184.º,
+# n.º 2, whose artigos 1.º a 159.º Lei n.º 62/2013 repealed); "a referência efetuada no n.º 5 do
+# artigo 251.º da Lei Geral do Trabalho em Funções Públicas [...] considera-se feita ao reitor da UL"
+# (Decreto-Lei n.º 141/2015, art. 6.º, n.º 1). It names the provision to find the words it replaces,
+# and once that provision is repealed it has nothing left to read. The citation comes between the
+# keyword and the verb, after "no" or "nos"; a citation after the verb is where the references now go.
+# Not "As referências às entidades a que aludem as alíneas a) e b) do n.º 3 do artigo 16.º da Lei
+# n.º 2/2004 [...] reportam-se aos departamentos regionais" (Decreto Legislativo Regional
+# n.º 2/2005/A, art. 9.º), where the provision cited says what the references are to.
+_REFERENCES_IN = re.compile(r"\b(?:refer[êe]ncias?|remiss(?:ão|[õo]es))\b(?:(?!\b(?:consideram?|entendem?|reportam?|têm|tem)-se\b)[^;:])*?\bn[oa]s?\s+$", re.IGNORECASE)
+_MADE_TO = re.compile(r"\b(?:consideram?|entendem?)-se\s+(?:feit|efe(?:c)?tuad|reportad)[oa]s?\b|\breportam?-se\b", re.IGNORECASE)
 # The act that repeals may say what becomes of the references to what it repeals: "Todas as
 # referências aos diplomas ora revogados entendem-se feitas para as correspondentes normas da
 # presente lei" (Lei n.º 35/2014, art. 42.º, n.º 3); "As remissões legais e regulamentares para os
@@ -1079,6 +1092,9 @@ def _speaks_of_the_past(ctx: ArticleContext, citation: Citation, unit: Unit | No
     lo, hi = ctx.sentence_of(citation.start, unit)
     if _REFERENCES_TO.search(ctx.text, lo, citation.start) and _READ_AS.search(ctx.text, citation.end, hi):
         return "a clause that says how references to what it cites are to be read"
+    if target.status == M.RESOLVED_REVOKED and _REFERENCES_IN.search(ctx.text, lo, citation.start) and _MADE_TO.search(ctx.text, citation.end, hi):
+        # Only a repealed one: a provision that is not there may be a wrong number in the clause.
+        return "a clause that says how a reference made in what it cites is to be read, which has nothing left to read since that was repealed"
     if target.status != M.TARGET_MISSING and _REVIVES.search(ctx.text, lo, citation.start):
         return "the sentence revives what it cites, which it knows to be repealed"
     if target.status != M.TARGET_MISSING and target.instrument == ctx.inst["id"] and _TAKES_EFFECT.match(ctx.text, citation.end):
