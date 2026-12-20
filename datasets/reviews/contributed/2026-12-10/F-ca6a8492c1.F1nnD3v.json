@@ -1,0 +1,17 @@
+{
+ "finding": "F-ca6a8492c1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 9 do artigo 72.º do Regulamento do POOC Vilamoura-Vila Real de Santo António, na redação da Resolução do Conselho de Ministros n.º 65/2016, remete para o «n.º 3 do artigo 127.º do Decreto-Lei n.º 48/96, de 15 de maio, alterado pelo Decreto-Lei n.º 10/2015». O Decreto-Lei n.º 48/96, sobre os horários dos estabelecimentos comerciais, foi publicado com os artigos 1.º a 8.º, e o Decreto-Lei n.º 10/2015 alterou os seus artigos 1.º, 3.º, 4.º, 4.º-A e 5.º. A regra citada está no n.º 3 do artigo 127.º do RJACSR, anexo ao Decreto-Lei n.º 10/2015: «Os estabelecimentos de bebidas podem servir produtos confecionados, pré-confecionados ou pré-preparados [...]». O diploma citado está errado, e o DRE mostra o n.º 9 em vigor com esta redação.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2016-75554999",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1996-469018",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-43102a3c5f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "No Código dos Valores Mobiliários, o n.º 2 do artigo 44.º não tem alíneas e os elementos a), b) e c) do registo da emissão estão no n.º 1. O texto do Decreto-Lei n.º 486/99 e a republicação anexa ao Decreto-Lei n.º 357-A/2007 dizem «alíneas a), b) e c) do número anterior», mas a republicação do Código anexa à Lei n.º 35/2018 (anexo IV) imprime «alíneas a), b) e c) do n.º 1», embora o artigo dessa lei que altera o Código não inclua o artigo 44.º. A Lei n.º 99-A/2021 alterou os artigos 43.º e 45.º sem tocar no 44.º e não republicou o Código. O texto consolidado do DRE mantém a redação de 1999 e não acompanha a republicação de 2018: é um erro a comunicar ao DRE, com a ressalva de que a correção foi feita por republicação e não por alteração expressa do artigo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-aa2ce84e6b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 12.º-A do Decreto-Lei n.º 176/2003, aditado pelo Decreto-Lei n.º 245/2008, manda delimitar o agregado familiar, para o abono de família pré-natal, «nos termos dos artigos 8.º e 8.º-A». O artigo 8.º foi revogado pelo artigo 24.º, alínea b), do Decreto-Lei n.º 70/2010, cujo artigo 23.º determina que «Todas as disposições legais, regulamentares ou outras que façam referência a agregado familiar, rendimentos, ou a capitação de rendimentos do agregado familiar relativas a prestações, apoios sociais ou subsídios, quando sujeitos a condição de recursos, devem ser entendidas de acordo com o disposto no presente decreto-lei». As prestações por encargos familiares estão no âmbito desse decreto-lei (artigo 1.º, n.º 1, alínea a)), e o DRE mostra o artigo 23.º em vigor com a redação de 2010. O próprio ato revogatório diz como ler a remissão, e o artigo 8.º-A continua em vigor.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2003-652702",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2008-443898",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683"
+ ]
+}

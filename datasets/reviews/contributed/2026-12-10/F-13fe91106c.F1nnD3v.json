@@ -1,0 +1,17 @@
+{
+ "finding": "F-13fe91106c",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 2 do artigo 5.º do Decreto-Lei n.º 24/2014 remete para as «alíneas d), e), f), g), h), i), q) e u) do n.º 1 do artigo anterior», redação dada pelo Decreto-Lei n.º 78/2018 quando o artigo anterior era o 4.º, sobre a informação pré-contratual. O artigo 12.º do Decreto-Lei n.º 109-G/2021 aditou os artigos 4.º-A e 4.º-B, e o seu artigo 6.º deixou os n.os 1 e 2 do artigo 5.º em «[...]», escrevendo «n.º 1 do artigo 4.º» por extenso nos n.os 5 e 6. Lido à letra, o artigo anterior ao 5.º é agora o 4.º-B («Sistemas de avaliação»), cujo n.º 1 tem as alíneas a) a d); lido pela história da norma, continua a ser o artigo 4.º. O texto admite as duas leituras.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2014-572450",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2018-116673878",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-5e348a76fa",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 17.º do Decreto Legislativo Regional n.º 7/99/A, na redação do Decreto Legislativo Regional n.º 15/2002/A, permite ao SRPCBA obter a colaboração de oficiais na reserva e reforma «nos termos das leis em vigor, nomeadamente» do «artigo 16.º do Decreto-Lei n.º 328/99, de 18 de Agosto». O Decreto-Lei n.º 328/99 foi revogado na totalidade pelo artigo 4.º, alínea a), do Decreto-Lei n.º 114-E/2023, publicado em 7 de dezembro de 2023 e em vigor no dia seguinte. Li o Decreto-Lei n.º 114-E/2023 inteiro e não tem cláusula sobre remissões para o diploma revogado. A citação está numa enumeração exemplificativa, mas aponta para uma norma revogada.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2002-364331",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716"
+ ]
+}

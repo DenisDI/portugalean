@@ -1,0 +1,15 @@
+{
+ "finding": "F-12a4424bf0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 12.º-G foi aditado ao Decreto-Lei n.º 31/2006 pelo artigo 6.º da Lei n.º 65/2026 e entra em vigor 60 dias após a publicação (artigo 12.º, n.º 2, dessa lei). Na lei publicada o artigo tem dois números: o n.º 1 sobre a informação que a AT disponibiliza à DGEG e à ENSE, e o n.º 2, que diz «A informação e a documentação previstas no número anterior são disponibilizadas nos termos da legislação em vigor». A expressão «número anterior» está no n.º 2 e remete para o n.º 1, que existe. O texto consolidado do DRE junta o n.º 2 ao parágrafo do n.º 1 e o programa leu a remissão como se estivesse no n.º 1; é um erro de consolidação a comunicar ao DRE.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/65-2026-1191346238"
+ ]
+}

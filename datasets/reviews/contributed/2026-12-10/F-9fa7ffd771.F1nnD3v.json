@@ -1,0 +1,17 @@
+{
+ "finding": "F-9fa7ffd771",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 9 do artigo 4.º-A do Decreto-Lei n.º 23/2010, aditado pelo artigo 27.º do Decreto-Lei n.º 68-A/2015, diz que o CUR é ressarcido através da tarifa de uso global do sistema «nos termos do disposto no artigo 55.º do Decreto-Lei n.º 172/2006». O Decreto-Lei n.º 172/2006 foi revogado na totalidade pelo artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022, cujo artigo 306.º mantém em vigor a regulamentação dos decretos-leis revogados e as respetivas disposições sancionatórias até à sua atualização, mas não as normas desses decretos-leis. Procurei no Decreto-Lei n.º 15/2022 uma cláusula sobre remissões para os diplomas revogados e não a encontrei; o seu artigo 2.º, n.º 2, alínea a), deixa fora do âmbito a cogeração regulada pelo Decreto-Lei n.º 23/2010. A remissão aponta para um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

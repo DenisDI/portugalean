@@ -1,0 +1,16 @@
+{
+ "finding": "F-863286ec60",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 54.º do Decreto Legislativo Regional n.º 28/2006/M mantém os técnicos que exerciam a gerência das tesourarias de finanças em substituição na chefia das secções de tesouraria, «aplicando-se o regime previsto no artigo 11.º do presente diploma» (nomeação em substituição). O artigo 46.º do Decreto Legislativo Regional n.º 4/2021/M revogou os artigos 5.º a 28.º, «mantendo-se em vigor todos os demais artigos que não contrariem o disposto no presente diploma». O novo regime identifica como chefias tributárias o chefe de finanças e o adjunto, de nível I e II (artigo 21.º), sujeita-as ao estatuto do pessoal dirigente (artigo 22.º) e não menciona as secções de tesouraria. Os atos não permitem dizer se o artigo 54.º ainda tem casos a que se aplique ou se contraria o novo regime, por isso a remissão revogada fica incerta.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2006-537579",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823"
+ ]
+}

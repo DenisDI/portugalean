@@ -1,0 +1,18 @@
+{
+ "finding": "F-50cd256981",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 12.º do Código do IRS, na redação dada pela Lei n.º 82-E/2014, exclui da incidência as pensões «atribuídas ao abrigo do artigo 127.º do Estatuto da Aposentação». O artigo 57.º, n.º 2, do Decreto-Lei n.º 503/99 revogou os artigos 127.º a 131.º do Estatuto, mas o artigo 56.º, n.º 2, do mesmo decreto-lei dispõe que «As disposições do Estatuto da Aposentação revogadas ou alteradas mantêm-se em vigor em relação às pensões extraordinárias de aposentação ou reforma, bem como às pensões de invalidez atribuídas ou referentes a factos ocorridos antes da entrada em vigor do presente diploma». A citação, reescrita em 2014, designa de propósito as pensões concedidas ao abrigo do regime antigo, que essa norma transitória mantém. O Decreto-Lei n.º 49/2025 e a Lei n.º 73-A/2025 alteraram o artigo 12.º mas deixaram o n.º 1 em «[...]».",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096"
+ ]
+}

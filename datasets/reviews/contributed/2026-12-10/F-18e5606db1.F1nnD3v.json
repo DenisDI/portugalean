@@ -1,0 +1,17 @@
+{
+ "finding": "F-18e5606db1",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 14 do artigo 91.º do Decreto Regulamentar n.º 84/2007 manda aplicar, «Até à determinação do contingente de oportunidades de emprego previsto no artigo 59.º da Lei n.º 23/2007», os procedimentos dos «artigos 20.º e 27.º a 29.º». O artigo 20.º foi revogado pelo artigo 5.º do Decreto Regulamentar n.º 9/2018, e o n.º 2 do artigo 27.º e o artigo 29.º pelo artigo 5.º do Decreto Regulamentar n.º 4/2022; as republicações anexas a esses dois decretos regulamentares reproduzem o n.º 14 com a mesma redação, e o resto do artigo 27.º e o artigo 28.º continuam em vigor. O n.º 14 é uma medida provisória que vale enquanto o contingente não for fixado, e as leis do Orçamento suspenderam essa fixação (por exemplo o artigo 154.º da Lei n.º 12/2022, para 2022). Os atos que li não permitem dizer se o n.º 14 ainda se aplica, por isso não sei se a remissão para normas revogadas ainda tem efeito. O texto consolidado do DRE mostra o artigo 20.º com a redação antiga, embora a republicação de 2022 o imprima como «(Revogado.)»; é um erro a comunicar ao DRE.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662"
+ ]
+}

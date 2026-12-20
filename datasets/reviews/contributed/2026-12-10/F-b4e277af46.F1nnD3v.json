@@ -1,0 +1,16 @@
+{
+ "finding": "F-b4e277af46",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 185.º do Código do Registo Civil aplica à transcrição consular o processo preliminar de casamento, «com excepção do disposto nas alíneas a) do n.º 1 e b) do n.º 4 do artigo 137.º». A alínea b) do n.º 4 do artigo 137.º (registo de óbito do pai ou da mãe de nubente menor) foi revogada pelo artigo 7.º, alínea b), da Lei n.º 39/2025, que proibiu o casamento de menores. O artigo 6.º da mesma lei determina que os casamentos de maiores de 16 e menores de 18 anos realizados até à sua entrada em vigor «continuam a reger-se pelas normas alteradas ou revogadas pela presente lei» até à maioridade de ambos os cônjuges. A norma transitória mantém a alínea revogada aplicável a esses casamentos, e a ressalva do artigo 185.º pode ainda ter efeito na sua transcrição.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399"
+ ]
+}

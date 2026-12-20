@@ -1,0 +1,18 @@
+{
+ "finding": "F-b7bd6347f6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 5.º-A do Decreto-Lei n.º 176/95, na redação do Decreto-Lei n.º 357-A/2007, acrescenta deveres de informação «Aos deveres pré-contratuais previstos no n.º 1 do artigo 179.º do Decreto-Lei n.º 94-B/98», o dever de informação antes da celebração de contratos do ramo «Vida». O artigo 6.º, n.º 2, alínea d), do Decreto-Lei n.º 72/2008 revogou os artigos 176.º a 193.º do Decreto-Lei n.º 94-B/98 a partir de 1 de janeiro de 2009 (artigo 7.º), e a alínea e) revogou os artigos 1.º a 5.º e 8.º a 25.º do Decreto-Lei n.º 176/95, deixando em vigor o artigo 5.º-A sem atualizar a remissão. A Declaração de Retificação n.º 17/2009 corrigiu a republicação do Decreto-Lei n.º 94-B/98 anexa ao Decreto-Lei n.º 2/2009 para imprimir o artigo 179.º como «(Revogado.)», e os deveres pré-contratuais do seguro de vida estão agora no artigo 185.º do regime jurídico do contrato de seguro, anexo ao Decreto-Lei n.º 72/2008. O artigo 33.º, n.º 1, da Lei n.º 147/2015 manda ler as remissões para o Decreto-Lei n.º 94-B/98 como feitas para as normas correspondentes do RJASR, mas chegou quando o artigo 179.º já estava revogado desde 2009 e a matéria está no regime do contrato de seguro, não no RJASR. A remissão aponta para uma norma revogada desde 2009, sem regra que a redirija.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670",
+  "https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675"
+ ]
+}

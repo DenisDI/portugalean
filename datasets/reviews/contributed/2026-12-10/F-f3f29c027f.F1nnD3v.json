@@ -1,0 +1,17 @@
+{
+ "finding": "F-f3f29c027f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 3.º do Decreto-Lei n.º 85/2025 revoga os artigos 5.º e 8.º do Decreto-Lei n.º 84/2022 (n.º 1) e determina que «As remissões feitas para os artigos revogados no número anterior têm-se por referentes, com as devidas adaptações, ao n.º 1 do artigo 22.º-A e aos n.os 1 e 2 do artigo 25.º da Diretiva (UE) 2018/2001» (n.º 2). A remissão do n.º 1 do artigo 7.º para as quotas do artigo 5.º fica assim redirigida pelo próprio ato revogatório. Além disso, o artigo 65.º, alínea c), do Decreto-Lei n.º 219-A/2026, publicado em 3 de dezembro de 2026 e em vigor no décimo dia seguinte (artigo 68.º), revoga todo o Decreto-Lei n.º 84/2022, e o artigo 7.º cai com ele.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+ ]
+}

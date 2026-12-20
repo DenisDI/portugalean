@@ -1,0 +1,16 @@
+{
+ "finding": "F-340ec98769",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 116.º do Código do IMI conta o prazo de caducidade, «No caso previsto no n.º 2 do artigo 9.º», a partir do ano em que ao prédio seja dada diferente utilização; esse n.º 2 mandava liquidar o imposto por todo o período desde a aquisição quando aos prédios das alíneas d) e e) do n.º 1 (terrenos para construção e prédios para venda no ativo de empresas) fosse dada outra utilização. O artigo 53.º, alínea b), da Lei n.º 56/2023 revogou as alíneas d) e e) do n.º 1 e os n.os 2 a 7 do artigo 9.º, com efeitos no dia seguinte ao da publicação, porque o artigo 54.º difere apenas as alíneas c) e e) do artigo 53.º. As normas transitórias dos artigos 50.º a 52.º não tratam do artigo 9.º do Código do IMI, e a regra equivalente está agora no n.º 3 do artigo 11.º-B, aditado pela mesma lei. A Lei n.º 56/2023 não incluiu o artigo 116.º entre os artigos que alterou e o DRE mostra-o com a redação de 2003.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}
