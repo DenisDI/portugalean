@@ -708,12 +708,27 @@ _INSOFAR = re.compile(r"\bna\s+parte\s+em\s+que\s+remetem?\s+para\b", re.IGNOREC
 # ("n.º 5 do artigo 3.º da Orgânica da AIMA, I. P.", Decreto Regulamentar n.º 84/2007, art. 51.º;
 # "regra n.º 10 do Regulamento Internacional para Evitar Abalroamentos no Mar", Decreto-Lei
 # n.º 198/2006, art. 4.º).
+_REF_ADJ = r"(?i:(?:referid|citad|mencionad|mesm|aludid|respetiv|respectiv)[oa]s?\s+)?"
 _OWNER = (
-    r"(?:(?i:(?:referid|citad|mencionad|mesm|aludid|respetiv|respectiv)[oa]s?\s+)?"
+    rf"(?:{_REF_ADJ}"
     r"(?i:regimes?|lei|decreto|diploma|código|estatutos?|regulamento|tratado|convenção|acordo|anexo|protocolo|diretiva|directiva|"
     r"portaria|despacho|carta|pacto|contrato|convenções)\b|[A-Z]{2,}\b)"
 )
-_TAIL = re.compile(rf"\s+(?:(?i:amb[oa]s|tod[oa]s)\s+)?(?i:d[oa]s?)\s+(?P<what>(?:{_OWNER}|[A-ZÀ-Ý][\wÀ-ÿ-]+)[^,;.:()«»\n<]{{0,70}})")
+# External divisions written in lower case before an owner ("subalíneas i), iv), v) e vi) da
+# alínea l) do ponto 2 da Resolução do Conselho de Ministros (RCM) n.º 101-A/2017", Portaria
+# n.º 254/2017, art. 1.º, n.º 1; "alíneas a) e b) do parágrafo 316 das mesmas Orientações",
+# Portaria n.º 402/2015, art. 4.º, n.º 1) and technical standards ("n.º 6 da norma EN611,
+# parte 2", Decreto-Lei n.º 133/2006, art. 3.º, n.º 2).
+# Exclude "anexo(s)" so a local annex citation ("n.º 1 do ponto 2 do Anexo I") stays
+# ambiguous via pipeline._TABLE instead of being forced into EXTERNAL_NAMED.
+_PONTO_OWNER = (
+    rf"(?i:pontos?|parágrafos?)\s+\d+(?:\.\d+)*\s+(?i:d[oa]s?)\s+"
+    rf"(?!{_REF_ADJ}(?i:anexos?)\b)(?:{_OWNER}|{_REF_ADJ}[A-ZÀ-Ý][\wÀ-ÿ-]+)"
+)
+_NORMA_OWNER = r"(?i:normas?)\s+(?-i:[A-Z]{2,})(?:\s*-\s*|\s+)?\d+"
+_TAIL = re.compile(
+    rf"\s+(?:(?i:amb[oa]s|tod[oa]s)\s+)?(?i:d[oa]s?)\s+(?P<what>(?:{_OWNER}|{_PONTO_OWNER}|{_NORMA_OWNER}|[A-ZÀ-Ý][\wÀ-ÿ-]+)[^,;.:()«»\n<]{{0,70}})"
+)
 # After a comma the owner of an article may still follow: "artigo 53.º, n.º 1, da Lei Postal"
 # (Portaria n.º 216/2024/1, art. 3.º), "artigo 82.º-A, da LPCJP", "e no artigo 386.º, ambos do CCP"
 # (Lei n.º 41/2015, art. 37.º). So may another clause: "o parecer referido no n.º 3 do artigo 12.º,
