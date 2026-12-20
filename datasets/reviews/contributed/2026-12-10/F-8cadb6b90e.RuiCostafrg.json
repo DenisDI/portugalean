@@ -1,0 +1,18 @@
+{
+  "finding": "F-8cadb6b90e",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 1.º, n.º 2, da Portaria n.º 284/2011 fixa a tarifa de referência para 2012. O artigo 11.º, n.º 10, do Decreto-Lei n.º 363/2007, republicado pelo Decreto-Lei n.º 118-A/2010 (a portaria indica 2011 por lapso), previa a divulgação da tarifa e a programação da quota do ano seguinte. O artigo 47.º do Decreto-Lei n.º 153/2014 revogou o diploma, mas a salvaguarda do artigo 46.º, n.º 1, alínea a), tal como a do artigo 278.º, n.º 1, do Decreto-Lei n.º 15/2022, respeita à remuneração já atribuída, não ao procedimento anual de divulgação e alocação de quota para 2012. A remissão procedimental é histórica, não um defeito atual.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/284-2011-146707",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

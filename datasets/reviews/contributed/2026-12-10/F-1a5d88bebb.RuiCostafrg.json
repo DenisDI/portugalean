@@ -1,0 +1,18 @@
+{
+  "finding": "F-1a5d88bebb",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 1.º, n.º 2, da Portaria n.º 284/2011 fixa a tarifa de referência para 2012. O n.º 2 do artigo 11.º do Decreto-Lei n.º 363/2007 consta da republicação pelo Decreto-Lei n.º 118-A/2010 (a portaria indica 2011 por lapso) e fixa o início do fornecimento à rede como o momento a partir do qual a tarifa é devida. O artigo 47.º do Decreto-Lei n.º 153/2014 revogou o Decreto-Lei n.º 363/2007, mas o artigo 46.º, n.º 1, alínea a), salvaguardou o regime bonificado até ao termo do prazo legal. O artigo 278.º, n.º 1, do Decreto-Lei n.º 15/2022 mantém as condições de remuneração já atribuídas até ao fim dos respetivos prazos. A referência pode, portanto, continuar a servir para apurar condições de remuneração já atribuídas.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/284-2011-146707",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}
