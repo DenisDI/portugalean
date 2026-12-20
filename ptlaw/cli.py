@@ -146,6 +146,13 @@ def cmd_import(args) -> None:
     import_snapshot(args.as_of, in_dir=in_dir)
 
 
+def _non_negative_int(value: str) -> int:
+    number = int(value)
+    if number < 0:
+        raise argparse.ArgumentTypeError("must be non-negative")
+    return number
+
+
 def cmd_next(args) -> None:
     from ptlaw import draw
 
@@ -204,7 +211,7 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--db", metavar="FILE", help="database to search for citations (default build/ptlaw.sqlite)")
     p.add_argument("--out", metavar="DIR", default=str(paths.DATASETS_DIR / "amendments"), help="where to write the JSON (default %(default)s)")
     p = add("next", cmd_next, "the next unread candidates by the project's draw, skipping those read in your checkout or in open pull requests", as_of=True)
-    p.add_argument("--n", type=int, default=50, help="how many (default %(default)s, the most one pull request may carry)")
+    p.add_argument("--n", type=_non_negative_int, default=50, help="how many (default %(default)s, the most one pull request may carry)")
     p.add_argument("--offline", action="store_true", help="do not ask GitHub for the readings in open pull requests")
     p = add("refs", cmd_refs, "list the references made by a provision, or (--incoming) pointing at it")
     p.add_argument("provision", help="provision id, e.g. pt/lei/7/2009#b1/art-3")

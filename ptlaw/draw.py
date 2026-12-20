@@ -47,13 +47,36 @@ def shares(counts: dict[str, int], n: int) -> dict[str, int]:
 
 
 def draw(candidates: list[dict], skip: set[str], n: int) -> list[dict]:
-    counts: dict[str, int] = {}
+    if n < 0:
+        raise ValueError("sample size must be non-negative")
+    weights: dict[str, int] = {}
+    unread: dict[str, list[dict]] = {}
     for candidate in candidates:
-        counts[candidate["rule"]] = counts.get(candidate["rule"], 0) + 1
+        rule = candidate["rule"]
+        weights[rule] = weights.get(rule, 0) + 1
+        group = unread.setdefault(rule, [])
+        if candidate["id"] not in skip:
+            group.append(candidate)
+
+    # Freeze only kinds that cannot fill their share. Recompute the other
+    # quotas together so that the same rounding remainder cannot win twice.
+    quotas = dict.fromkeys(weights, 0)
+    remaining = min(n, sum(map(len, unread.values())))
+    while remaining:
+        allocation = shares(weights, remaining)
+        capped = [rule for rule, share in allocation.items() if share > len(unread[rule])]
+        if not capped:
+            quotas.update(allocation)
+            break
+        for rule in capped:
+            quotas[rule] = len(unread[rule])
+            remaining -= quotas[rule]
+            del weights[rule]
+
     drawn = []
-    for rule, share in shares(counts, n).items():
-        unread = sorted((c for c in candidates if c["rule"] == rule and c["id"] not in skip), key=lambda c: rank(c["id"]))
-        drawn += unread[:share]
+    for rule, quota in quotas.items():
+        if quota:
+            drawn += sorted(unread[rule], key=lambda c: rank(c["id"]))[:quota]
     return drawn
 
 
