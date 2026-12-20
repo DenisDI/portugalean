@@ -1,0 +1,9 @@
+{
+ "finding": "F-8df366d298",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 45.º proíbe a publicidade de dispositivos médicos que não sejam objecto de avaliação da conformidade «nos termos dos artigos 8.º a 10.º». O Decreto-Lei n.º 29/2024 revogou o Decreto-Lei n.º 145/2009 «sem prejuízo do disposto no artigo anterior» (artigo 53.º); o artigo 52.º mantém em vigor o capítulo XIII, onde está o artigo 45.º, até haver nova lei sobre publicidade (n.º 5), e aplica transitoriamente ao fabricante e mandatário os artigos 9.º e 10.º (n.º 2, alínea a)). O artigo 8.º não foi ressalvado. Com parte do intervalo ainda aplicável e parte revogada, a remissão pode ainda cumprir a sua função.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"]
+}

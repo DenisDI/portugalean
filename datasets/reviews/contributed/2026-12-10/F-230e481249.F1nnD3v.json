@@ -1,0 +1,9 @@
+{
+ "finding": "F-230e481249",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 9.º do Decreto-Lei n.º 381/98 remete para as entidades das alíneas a) a h) do artigo 7.º da Lei n.º 57/98. A Lei n.º 37/2015 revogou a Lei n.º 57/98 (artigo 46.º, n.º 1) e manteve o Decreto-Lei n.º 381/98 só até à publicação da regulamentação (n.º 2), que veio com o Decreto-Lei n.º 171/2015. Este revogou o Decreto-Lei n.º 381/98 «com exceção do artigo 33.º e do artigo 38.º» (artigo 38.º, alínea a)), por isso o artigo 9.º, onde está a remissão, também foi revogado. A versão consolidada do DRE ainda mostra o Decreto-Lei n.º 381/98 todo em vigor, o que é um erro a comunicar ao DRE.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1998-217324", "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2015-70095697"]
+}

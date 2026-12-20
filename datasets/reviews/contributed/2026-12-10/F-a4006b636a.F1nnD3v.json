@@ -1,0 +1,9 @@
+{
+ "finding": "F-a4006b636a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 20.º remete para os serviços «referidos nas alíneas b) a e) do n.º 1 do artigo 15.º» (e o n.º 1 para a alínea a) do mesmo número), mas o n.º 1 do artigo 15.º não tem alíneas: os serviços de pesquisa, visualização, descarregamento, transformação e chamada estão nas alíneas a) a e) do n.º 2. O Decreto-Lei n.º 29/2017 alterou o decreto-lei e republicou-o no anexo II (artigo 6.º) com o mesmo texto no artigo 20.º, e o Decreto-Lei n.º 84/2015 só alterou o artigo 5.º. A remissão devia ser para o n.º 2 do artigo 15.º e nunca foi corrigida.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2009-494010", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2015-67250268"]
+}

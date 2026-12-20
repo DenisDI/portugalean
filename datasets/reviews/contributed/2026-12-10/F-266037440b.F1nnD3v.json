@@ -1,0 +1,9 @@
+{
+ "finding": "F-266037440b",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 69.º-A da Lei da Televisão, aditado pela Lei n.º 74/2020, ressalva «o disposto nos artigos 12.º a 16.º do Decreto-Lei n.º 7/2004», que regulavam os deveres e a responsabilidade dos prestadores intermediários de serviços. A Lei n.º 12-A/2026 revogou os artigos 12.º a 19.º desse decreto-lei (artigo 35.º, alínea a)), remeteu a responsabilidade para o Regulamento (UE) 2022/2065 no novo artigo 11.º (artigo 32.º) e aditou o artigo 13.º-A (artigo 33.º), que retoma parte dos deveres do antigo artigo 13.º perante as autoridades. Não alterou a Lei da Televisão, e o artigo 69.º-A mantém o texto de 2020. O intervalo citado tem os extremos revogados mas inclui um artigo em vigor com parte do conteúdo antigo, por isso a remissão admite mais de uma leitura.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775", "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2026-1086140524"]
+}

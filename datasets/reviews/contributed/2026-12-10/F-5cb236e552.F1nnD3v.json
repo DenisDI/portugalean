@@ -1,0 +1,9 @@
+{
+ "finding": "F-5cb236e552",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 13.º permite à ARH delegar competências de licenciamento «nos termos do n.º 7 do artigo 9.º da Lei n.º 58/2005». O Decreto-Lei n.º 130/2012 revogou o artigo 9.º da Lei da Água (artigo 3.º) e pôs o poder de delegação no novo n.º 4 do artigo 8.º, atribuído à APA, I. P. (artigo 2.º), sem dizer que as remissões para o artigo 9.º passam a valer para o artigo 8.º. O Decreto-Lei n.º 11/2023 republicou o Decreto-Lei n.º 226-A/2007 (anexo XI) com o n.º 1 do artigo 13.º igual, e o n.º 7 desse artigo ainda cita a alínea a) do n.º 7 do artigo 9.º. A remissão aponta para um artigo revogado desde 2012.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-4cd23cd881",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A alínea f) do n.º 1 do artigo 2.º define «Biorresíduos» como os biorresíduos «na aceção da alínea d), do artigo 3.º do Regime Geral da Gestão de Resíduos, constante do anexo i do Decreto-Lei n.º 102-D/2020». Nesse regime, que está em vigor, a alínea d) do artigo 3.º é a definição de «Biorresíduos», por isso a remissão tem alvo; o programa ligou-a ao antigo regime do Decreto-Lei n.º 178/2006. O Decreto-Lei n.º 23/2023 alterou o artigo 2.º sem mexer na alínea f), e o Decreto-Lei n.º 219-A/2026, publicado a 3 de dezembro de 2026, revogou todo o Decreto-Lei n.º 84/2022 (artigo 65.º, alínea c)) a partir do décimo dia seguinte ao da publicação (artigo 68.º).",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"]
+}

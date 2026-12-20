@@ -1,0 +1,9 @@
+{
+ "finding": "F-dcf3e172f6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 586/2004 não está dividida em artigos mas em números (1.º, 2.º, ...). O 1.º diz que os edifícios de alojamento de participantes de campos de férias «carecem de licença ou autorização de utilização», e o 2.º trata da «licença ou a autorização de utilização referida no número anterior», isto é, a do 1.º. O programa leu o 2.º como um artigo e procurou nele um número anterior que não existe. A remissão tem alvo, e os números 1.º e 2.º continuam em vigor.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/586-2004-261772"]
+}

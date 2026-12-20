@@ -1,0 +1,9 @@
+{
+ "finding": "F-b19dddae75",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 1.º da portaria diz que «as referências aos artigos constantes da presente portaria respeitam ao Decreto-Lei n.º 220/2006». O n.º 6 do artigo 9.º citado no n.º 1 do artigo 19.º é, portanto, o do Decreto-Lei n.º 220/2006, que existe e está em vigor com o texto de origem: não é desemprego involuntário quando o trabalhador não pede a renovação do contrato que dela dependa. O programa procurou o artigo 9.º na própria portaria.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/8-b-2007-236922", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-0243a18328",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea a) do n.º 2 do artigo 133.º do Regulamento dos Meios de Salvação manda incluir «o equipamento indicado nas alíneas a), b), c), d), e), f), h), i) e n) do n.º 2 do artigo 114.º», mas o n.º 2 do artigo 114.º só diz que a marcação deve ser «Pack A» e não tem alíneas. A lista de equipamento com essas alíneas é o n.º 1 do artigo 114.º, que o n.º 1 do artigo 133.º cita várias vezes. A Declaração de Rectificação n.º 11-R/98 não corrigiu estes artigos, e a republicação feita pelo Decreto-Lei n.º 9/2011 mantém o mesmo texto. É uma remissão errada que nunca foi corrigida.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1998-485046", "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-r-1998-182255", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2011-280895"]
+}

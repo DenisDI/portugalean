@@ -1,0 +1,9 @@
+{
+ "finding": "F-50304bfea1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 170-A/2020 regulamenta o incentivo extraordinário à normalização da atividade empresarial do artigo 4.º do Decreto-Lei n.º 27-B/2020, e o n.º 6 do artigo 9.º sanciona o incumprimento do dever de manter o nível de emprego da alínea c) do n.º 9 desse artigo, que existe no texto publicado. O decreto-lei só produzia efeitos até 31 de dezembro de 2020, com ressalvas (artigo 11.º), e o Decreto-Lei n.º 66-A/2022 declarou-o revogado (artigo 2.º, alínea ff)), mas o artigo 5.º deste diz que a declaração não altera o momento nem os efeitos da cessação de vigência e que a revogação não prejudica os efeitos futuros de factos ocorridos durante a vigência. Como a portaria só se aplica a incentivos concedidos nesse período, o dever de 180 dias continua a ser o alvo certo para esses casos.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/170-a-2020-137809012", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-b-2020-136260572", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"]
+}

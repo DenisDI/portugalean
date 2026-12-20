@@ -1,0 +1,9 @@
+{
+ "finding": "F-14f7433fc0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 29.º diz que as receitas dos hospitais são as do artigo 13.º do regime jurídico da gestão hospitalar, «sem prejuízo do disposto no artigo seguinte». O Decreto-Lei n.º 18/2017 revogou o Decreto-Lei n.º 188/2003 «com exceção dos artigos 20.º a 27.º, 29.º, 35.º e 36.º» (artigo 39.º, alínea b)), com efeitos a 1 de janeiro de 2017 (artigo 40.º). O artigo 29.º ficou em vigor e o artigo 30.º (tabela de preços), para onde remete, foi revogado, por isso a ressalva aponta para uma norma que já não existe.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234"]
+}

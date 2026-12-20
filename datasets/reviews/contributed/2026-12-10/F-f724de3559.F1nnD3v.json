@@ -1,0 +1,9 @@
+{
+ "finding": "F-f724de3559",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 73.º ressalva a «pretensão indemnizatória fundada no n.º 4 do artigo 40.º da Lei n.º 11/87», que permitia aos cidadãos lesados no direito a um ambiente sadio pedir a cessação das causas de violação e a indemnização. A Lei n.º 19/2014 revogou a Lei n.º 11/87 (artigo 24.º) sem regra sobre as remissões para ela; o direito equivalente está agora na alínea c) do n.º 2 do artigo 7.º da Lei n.º 19/2014. O artigo 73.º do Decreto-Lei n.º 236/98 está em vigor com o texto de origem, por isso a remissão aponta para uma norma revogada, ainda que a expressão «e demais legislação aplicável» atenue o efeito.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1998-430457", "https://diariodarepublica.pt/dr/detalhe/lei/11-1987-666148", "https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037"]
+}

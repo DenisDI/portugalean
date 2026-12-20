@@ -1,0 +1,9 @@
+{
+ "finding": "F-456dbe5494",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Lei n.º 61/93 autorizou o Governo a rever o Regime Jurídico das Infracções Fiscais não Aduaneiras; a alínea c) do artigo 5.º fixa o sentido da autorização quanto à aplicação dos artigos 488.º e 489.º do Código de Processo Penal em caso de falta de pagamento dentro do prazo legal. O artigo 12.º diz que «a presente autorização legislativa tem a duração de 90 dias», por isso a norma esgotou-se em 1993, muito antes de a Lei n.º 115/2009 revogar o artigo 488.º do CPP (artigo 8.º, n.º 2, alínea a)). Uma norma de autorização caducada não é um defeito a corrigir.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/61-1993-324486", "https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690"]
+}

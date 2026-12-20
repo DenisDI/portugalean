@@ -1,0 +1,9 @@
+{
+ "finding": "F-88284c74f8",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 92.º manda aplicar «os procedimentos previstos nos artigos 73.º a 76.º» à avaliação da capacidade de trabalho da pessoa com deficiência. O Decreto-Lei n.º 131/2013 revogou os artigos 73.º e 75.º (artigo 3.º), mas deu nova redação ao artigo 74.º, que passou a regular o procedimento de avaliação, e ao 76.º (artigo 2.º); as republicações desse decreto-lei e do Decreto-Lei n.º 108/2015 mantêm o artigo 92.º com «73.º a 76.º». O intervalo começa num artigo revogado e inclui outro, mas o procedimento que o artigo 92.º quer aplicar continua nos artigos 74.º e 76.º, por isso a remissão pode ainda cumprir a sua função.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-2009-491685", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2013-500020", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927"]
+}
