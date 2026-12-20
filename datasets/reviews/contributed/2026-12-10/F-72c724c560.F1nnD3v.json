@@ -1,0 +1,17 @@
+{
+ "finding": "F-72c724c560",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 12 do artigo 33.º do EBF aplica às concessionárias das zonas francas, aos seus sócios e às suas operações 'o regime fiscal previsto nos n.os 2, 4 e 5'. O n.º 2, na redação republicada pelo Decreto-Lei n.º 108/2008, isentava 'até 31 de Dezembro de 2011' quem participasse no capital das sociedades das zonas francas. O artigo 146.º da Lei n.º 64-B/2011 revogou os n.os 1, 2 e 3 do artigo 33.º (n.º 1) e prorrogou os n.os 4 a 20 (n.º 2), e a alteração do artigo 144.º imprime o n.º 12 como '12 - ...'; a Lei n.º 20/2012 revogou depois os n.os 6 e 19. A ressalva do n.º 4 do artigo 146.º serve a remissão do artigo 36.º para o n.º 1 e não abrange o n.º 2, pelo que a remissão do n.º 12 para o n.º 2 ficou sem objeto. O efeito prático é pequeno, porque o benefício do n.º 2 terminava na mesma data.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023"
+ ]
+}

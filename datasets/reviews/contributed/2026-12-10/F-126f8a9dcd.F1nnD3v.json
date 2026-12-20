@@ -1,0 +1,20 @@
+{
+ "finding": "F-126f8a9dcd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 5 do artigo 43.º da Lei n.º 7/2007, na redação da Lei n.º 32/2017, pune a violação das normas sobre ficheiros informatizados 'nos termos dos artigos 37.º e 38.º da Lei n.º 67/98'. O artigo 66.º, n.º 1, da Lei n.º 58/2019 revogou a Lei n.º 67/98 sem cláusula sobre as remissões para ela, e os artigos 37.º e 38.º da Lei n.º 58/2019 têm contraordenações com outra estrutura. A republicação anexa à Lei n.º 61/2021 imprime o n.º 5 com a mesma remissão, e a Lei n.º 19-A/2024 alterou o artigo 38.º da Lei n.º 7/2007 para citar a Lei n.º 58/2019, mas deixou o artigo 43.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2007-518073",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2017-107114304",
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-2021-169832468",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-a-2024-840716420"
+ ]
+}

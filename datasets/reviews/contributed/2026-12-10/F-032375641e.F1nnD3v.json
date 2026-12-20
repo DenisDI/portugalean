@@ -1,0 +1,16 @@
+{
+ "finding": "F-032375641e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Os 'números 31 a 40' da alínea b) do n.º 1 do artigo 7.º dos Estatutos da Academia Portuguesa da História, aprovados pelo Decreto-Lei n.º 357/84, são números de cadeiras de académicos, não números de um artigo. A alínea a) dá aos 30 académicos portugueses 'as cadeiras de 1 a 30' e a alínea b) diz que às cadeiras dos 10 brasileiros 'caberão os números 31 a 40'. O programa leu como remissão uma numeração de lugares. O artigo 1.º do Decreto-Lei n.º 170/95 dá nova redação a vários artigos dos Estatutos e o artigo 7.º não está na lista.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-1984-400470",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-1995-462028"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-ef5e111fff",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 1.º da Lei n.º 75/98, na redação da Lei n.º 66-B/2012, faz depender a garantia de alimentos de o devedor não pagar 'pelas formas previstas no artigo 189.º do Decreto-Lei n.º 314/78'. O artigo 6.º, alínea a), da Lei n.º 141/2015 revogou esse decreto-lei (Organização Tutelar de Menores), e o seu artigo 4.º manteve transitoriamente as alíneas c) dos artigos 146.º e 147.º e a secção I (adoção), não a secção III, onde está o artigo 189.º. A Lei n.º 141/2015 não redireciona as remissões; a regra equivalente é o artigo 48.º do Regime Geral do Processo Tutelar Cível. A Lei n.º 24/2017 alterou o artigo 1.º da Lei n.º 75/98 e imprimiu o n.º 1 como '1 - ...', mantendo a remissão.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-1998-230700",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-1978-327823",
+  "https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245",
+  "https://diariodarepublica.pt/dr/detalhe/lei/24-2017-107061862"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-cb80d803e7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 10.º do regime jurídico da gestão hospitalar, anexo à Lei n.º 27/2002, refere as comissões de serviço 'para além das situações previstas no artigo 43.º do Decreto-Lei n.º 73/90'. O artigo 36.º, alínea a), do Decreto-Lei n.º 177/2009 revogou o Decreto-Lei n.º 73/90 com exceção de números dos artigos 24.º e 31.º, e a salvaguarda do artigo 35.º, n.º 4, abrange o artigo 47.º e não o 43.º. O artigo 10.º do anexo continua em vigor porque o artigo 39.º, alínea a), do Decreto-Lei n.º 18/2017 o excetuou da revogação do anexo, e o Decreto-Lei n.º 52/2022, que revogou o Decreto-Lei n.º 18/2017, não menciona a Lei n.º 27/2002. Não encontrei cláusula que redirecione as remissões para o Decreto-Lei n.º 73/90.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/27-2002-425487",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881"
+ ]
+}

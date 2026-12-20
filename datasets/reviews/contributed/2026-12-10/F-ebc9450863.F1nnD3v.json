@@ -1,0 +1,19 @@
+{
+ "finding": "F-ebc9450863",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 7.º da Portaria n.º 170-A/2020 define os deveres do empregador no incentivo extraordinário à normalização da atividade empresarial 'nos termos estabelecidos no artigo 5.º do Decreto-Lei n.º 27-B/2020'. O artigo 2.º, n.º 1, alínea ff), do Decreto-Lei n.º 66-A/2022 declara revogado o Decreto-Lei n.º 27-B/2020 no quadro dos diplomas da pandemia (artigo 1.º, alínea a)), e o seu artigo 5.º, n.º 2, ressalva os efeitos futuros de factos ocorridos durante a vigência desses atos. A portaria regula esse incentivo de uma ocasião, cujos deveres nasceram enquanto o decreto-lei vigorava; a Portaria n.º 294-B/2020 manteve o n.º 1 do artigo 7.º e a Portaria n.º 205/2022 alterou o artigo 8.º-B. A remissão continua a identificar os deveres das candidaturas aprovadas e não é um defeito da lei.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/170-a-2020-137809012",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-b-2020-136260572",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/294-b-2020-151658533",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/205-2022-187351211"
+ ]
+}

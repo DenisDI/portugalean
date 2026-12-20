@@ -1,0 +1,19 @@
+{
+ "finding": "F-c485e0b4ca",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 43.º do Decreto-Lei n.º 83/2000 (regime dos passaportes) obriga quem conhece dados da BADEP a sigilo profissional 'nos termos do artigo 17.º da Lei n.º 67/98'. O artigo 66.º, n.º 1, da Lei n.º 58/2019 revogou a Lei n.º 67/98 sem cláusula sobre as remissões para ela. O Decreto-Lei n.º 41/2023 alterou os artigos 10.º, 11.º, 15.º, 20.º, 25.º, 26.º, 28.º, 31.º, 36.º, 37.º, 38.º-D, 38.º-E e 42.º e revogou o n.º 4 do artigo 16.º e o artigo 49.º, e a Lei n.º 52/2025 alterou os artigos 30.º e 31.º; o artigo 43.º manteve a remissão para a lei revogada.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2000-275430",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448",
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-2025-913947254"
+ ]
+}
