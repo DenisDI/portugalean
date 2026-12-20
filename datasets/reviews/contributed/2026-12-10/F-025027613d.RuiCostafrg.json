@@ -1,0 +1,17 @@
+{
+  "finding": "F-025027613d",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 1.º-B do Decreto Legislativo Regional n.º 37/2006/M, aditado pelo artigo 2.º do Decreto Legislativo Regional n.º 7/2011/M, identifica as remissões urbanísticas que passam a apontar para o regime regional. A alínea c) do n.º 2 está no artigo 4.º do RJUE (Decreto-Lei n.º 555/99, na redação publicada pelo Decreto-Lei n.º 26/2010), não no artigo 4.º do diploma regional de adaptação.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-18",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2011-278213",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/37-2006-538807",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626"
+  ]
+}

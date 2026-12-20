@@ -1,0 +1,15 @@
+{
+  "finding": "F-06afda04d3",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A Lei n.º 26/2026 publica a redação do artigo 1.º, n.º 7, do anexo I ao Decreto-Lei n.º 61/2013 e, no mesmo diploma, adita o artigo 6.º-D ao corpo do decreto-lei. A expressão «do presente decreto-lei» aponta para esse corpo, não para o anexo. A disposição sobre comunicação por prestadores de serviços de criptoativos existe.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-18",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702"
+  ]
+}

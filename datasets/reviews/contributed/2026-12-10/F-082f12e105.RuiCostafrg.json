@@ -1,0 +1,15 @@
+{
+  "finding": "F-082f12e105",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "A alínea j) do artigo 61.º, n.º 1, do Decreto Legislativo Regional n.º 23/2010/A remete expressamente para o n.º 2 do artigo 37.º. O artigo 37.º, entre a epígrafe sobre ruído de vizinhança e o artigo 38.º, contém apenas um parágrafo não numerado sobre ordens policiais e o respetivo prazo; não existe segundo número. A consolidação mantém ambas as redações.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-18",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2010-334973"
+  ]
+}
