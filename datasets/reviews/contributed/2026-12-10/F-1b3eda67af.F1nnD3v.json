@@ -2,8 +2,8 @@
  "finding": "F-1b3eda67af",
  "snapshot": "2026-12-10",
  "verdict": "rejected",
- "note": "O Decreto-Lei n.º 7/2013 criou um concurso externo extraordinário de docentes e, pelo artigo 10.º, só vigorou «até à data da publicação das listas definitivas dos concursos, para o ano escolar de 2013-2014», ressalvados os n.os 1 e 2 do artigo 9.º. O n.º 4 do artigo 7.º, que remete para os artigos 31.º, 36.º e 37.º do Decreto-Lei n.º 132/2012, deixou de vigorar com o resto do diploma em 2013. A revogação do Decreto-Lei n.º 132/2012 pelo Decreto-Lei n.º 32-A/2023 (artigo 57.º) chegou dez anos depois, quando a norma citante já não se aplicava.",
+ "note": "O Decreto-Lei n.º 7/2013 criou um concurso externo extraordinário de docentes e, pelo artigo 10.º, só vigorou «até à data da publicação das listas definitivas dos concursos, para o ano escolar de 2013-2014», ressalvados os n.os 1 e 2 do artigo 9.º. O n.º 4 do artigo 7.º, que remete para os artigos 31.º, 36.º e 37.º do Decreto-Lei n.º 132/2012, deixou de vigorar com o resto do diploma em 2013. A revogação do Decreto-Lei n.º 132/2012 pelo Decreto-Lei n.º 32-A/2023 (artigo 57.º) chegou dez anos depois, quando a norma citante já não se aplicava; o Decreto-Lei n.º 209/2026 revogou depois quase todo o Decreto-Lei n.º 32-A/2023 (artigo 28.º), o que não muda esta leitura.",
  "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
  "date": "2026-12-20",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2013-256466", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101"]
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2013-256466", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816"]
 }

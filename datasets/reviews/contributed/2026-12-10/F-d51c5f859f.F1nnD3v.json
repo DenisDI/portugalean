@@ -2,8 +2,8 @@
  "finding": "F-d51c5f859f",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "A alínea l) do n.º 1 do artigo 47.º pune «a realização, sem licença, das atividades previstas nos artigos 39.º e 40.º». O Decreto-Lei n.º 156/2004 revogou o n.º 3 do artigo 39.º e o artigo 40.º, sobre queimadas (artigo 34.º). O Decreto-Lei n.º 204/2012 alterou depois o artigo 47.º (artigo 3.º) e republicou o Decreto-Lei n.º 310/2002 com o artigo 40.º «(Revogado.)» e a alínea l) ainda a citar os artigos 39.º e 40.º. A remissão para o artigo 40.º aponta para uma norma revogada desde 2004.",
+ "note": "A alínea l) do n.º 1 do artigo 47.º pune «a realização, sem licença, das atividades previstas nos artigos 39.º e 40.º». O Decreto-Lei n.º 156/2004 revogou o n.º 3 do artigo 39.º e o artigo 40.º, sobre queimadas (artigo 34.º). O Decreto-Lei n.º 204/2012 alterou depois o artigo 47.º (artigo 3.º) e republicou o Decreto-Lei n.º 310/2002 com o artigo 40.º «(Revogado.)» e a alínea l) ainda a citar os artigos 39.º e 40.º. O Decreto-Lei n.º 82/2021 revogou também o n.º 1 do artigo 39.º (artigo 80.º, alínea b)), que fica só com o licenciamento das fogueiras tradicionais, e a remissão para o artigo 40.º continua a apontar para uma norma revogada desde 2004.",
  "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
  "date": "2026-12-20",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2004-517473", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799"]
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2004-517473", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163"]
 }
