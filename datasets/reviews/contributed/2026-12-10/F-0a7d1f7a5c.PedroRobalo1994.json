@@ -1,0 +1,16 @@
+{
+  "finding": "F-0a7d1f7a5c",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Lei n.º 142/85, de 18 de Novembro, artigo 10.º, n.º 4 provides that existing services pass to the installation commission immediately after entry into force of the creation law, with continued material and financial support from the origin municipalities \"até que sejam formalmente recebidos por aquela comissão, nos termos do n.º 2 deste artigo.\" Originally, n.º 2 required the commission's documents to be concluded within 60 days and approved by the municipal chambers and the installation commission. Lei n.º 48/99, de 16 de Junho (producing effects from 1998-09-15 under artigo 20.º and entering into force on 1999-06-17 under artigo 21.º), artigo 19.º, expressly repeals that provision: \"São revogados os n.os 1, 2 e 3 do artigo 10.º e os n.os 1 e 2 do artigo 13.º da Lei n.º 142/85, de 18 de Novembro, e as demais disposições legais que contrariem o disposto no presente diploma.\" Lei n.º 48/99 leaves artigo 10.º, n.º 4 unamended and contains no transitional rule or redirect clause keeping n.º 2 alive (artigo 11.º replaces the old 60-day approval mechanism with a new 3-month/30-day procedure; although artigo 11.º, n.º 3 refers to \"com respeito pelo disposto nos artigos 10.º e 12.º da Lei n.º 142/85, de 18 de Novembro\", that general reference neither revives n.º 2 nor redirects the internal citation in n.º 4).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/142-1985-172129",
+    "https://diariodarepublica.pt/dr/detalhe/lei/48-1999-306918"
+  ]
+}

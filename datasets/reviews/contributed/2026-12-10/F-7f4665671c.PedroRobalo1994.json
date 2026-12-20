@@ -1,0 +1,16 @@
+{
+  "finding": "F-7f4665671c",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Drafting typo in the official amending act. Portaria n.º 306/2021, de 17 de dezembro (entering into force on 2021-12-18 under artigo 7.º), artigo 3.º adds artigo 12.º-B, n.º 2 to Portaria n.º 181/2019, de 11 de junho, referring to \"a disciplina agregadora criada nos termos da subalínea ii) da alínea b) do n.º 4 do artigo 4.º\". In Portaria n.º 181/2019 as originally published, artigo 4.º, n.º 4, alínea b) reads in full \"A redistribuição dos tempos/horas fixados entre componentes da matriz curricular-base ao longo do ciclo ou nível de ensino ou ciclo de formação;\" and contains no subalíneas. Portaria n.º 306/2021, artigo 2.º leaves alínea b) unchanged (\"b) [...]\") and instead defines \"disciplinas agregadoras\" in subalínea ii) da alínea c) do n.º 4 do artigo 4.º (\"Junção das aprendizagens essenciais e dos tempos/horas fixados para as respetivas disciplinas na matriz curricular-base, combinando-os total ou parcialmente, constituindo-se estas novas disciplinas como disciplinas agregadoras\"). The parallel artigo 12.º-C, n.º 2 (as well as artigos 6.º, n.º 4, 9.º, n.º 4, alínea b), and 12.º-B, n.º 8) correctly cites alínea c) do n.º 4 do artigo 4.º.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/181-2019-122541299",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/306-2021-176075692"
+  ]
+}

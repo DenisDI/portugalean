@@ -1,0 +1,15 @@
+{
+  "finding": "F-6b44042745",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Defect confirmed in Portaria n.º 114/2023 (published 2023-05-02; entry into force 2023-05-03 under Artigo 6.º: \"A presente portaria entra em vigor no dia seguinte à sua publicação.\"). Artigo 2.º amends Artigo 11.º, n.º 9, of Portaria n.º 214/2019, de 5 de julho, to read: \"O destinatário deve ainda restituir a totalidade do apoio financeiro e das comparticipações recebidas no caso de incumprimento da obrigação estabelecida no n.º 5 ou n.º 6 do artigo 9.º\". In the same Artigo 2.º, Artigo 9.º ends at n.º 5 (\"Para além das obrigações definidas no presente artigo, nas situações em que a elegibilidade do destinatário seja determinada nos termos do n.º 5 ou do n.º 6 do artigo 4.º, este fica obrigado a manter o local de trabalho contratualmente definido ou a atividade profissional desenvolvida por conta própria em território do interior durante, pelo menos, 12 meses.\"), with no n.º 6. The annexed republication (ANEXO, pursuant to Artigo 5.º) prints the exact same text: Artigo 9.º contains only números 1 to 5, while Artigo 11.º, n.º 9, still cites \"n.º 5 ou n.º 6 do artigo 9.º\". Artigo 4.º (Norma revogatória) repeals only \"a alínea b) do n.º 3 do artigo 9.º\", not any n.º 6. The drafting error likely stems from confusing \"n.º 5 ou do n.º 6 do artigo 4.º\" (referenced inside Artigo 9.º, n.º 5) with \"n.º 5 ou n.º 6 do artigo 9.º\". Under Artigo 3.º (\"A presente portaria aplica-se às candidaturas apresentadas após a sua entrada em vigor.\"), this applies to applications submitted after its entry into force on 2023-05-03, and the preamble records the extension of Programa Regressar through 2026.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/114-2023-212447684"
+  ]
+}

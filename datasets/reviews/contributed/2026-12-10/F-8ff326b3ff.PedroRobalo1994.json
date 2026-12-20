@@ -1,0 +1,16 @@
+{
+  "finding": "F-8ff326b3ff",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Spent one-time restructuring provision, not a live defect. In Decreto-Lei n.º 11/2014, de 22 de janeiro (effective 2014-01-23, Artigo 38.º), Artigo 32.º, n.º 3 ordered: \"A entidade referida na alínea d) do número anterior é objeto de reestruturação, sucedendo-lhe a Autoridade da Mobilidade e dos Transportes nas suas atribuições em matéria de regulação, de promoção e defesa da concorrência no âmbito dos transportes terrestres, fluviais e marítimos, ao abrigo e nos termos do disposto no artigo 4.º da Lei n.º 67/2013, de 28 de agosto.\" Although \"o número anterior\" (n.º 2) had no alíneas and the intended target was alínea d) do n.º 1 (IMT, I.P.), Decreto-Lei n.º 78/2014, de 14 de maio (effective 2014-05-15, Artigo 10.º) carried out that restructuring and succession (Artigo 3.º, alongside Decreto-Lei n.º 77/2014) and expressly repealed alínea d) do n.º 1 do artigo 32.º in Artigo 9.º (note that the \"3 - Constitui também receita própria da AMT...\" provision in Decreto-Lei n.º 78/2014 belongs to Artigo 32.º, n.º 3 of the annexed Estatutos da AMT, not to Decreto-Lei n.º 11/2014). Because the restructuring mandate did its work once in 2014, the citation is spent rather than an operative defect.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2014-571030",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768"
+  ]
+}

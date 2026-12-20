@@ -1,0 +1,17 @@
+{
+  "finding": "F-62b3b8fa64",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "This is an error of DRE's consolidated text, not a defect in the law as published. In Decreto-Lei n.º 212/2012, de 25 de setembro (effective 2012-09-26, Artigo 7.º), Artigo 2.º gave Artigo 50.º, n.º 2 of the Estatutos da ERSE the wording \"A entidade concessionária da RNT e a entidade concessionária da RNTGN estão obrigadas a transferir para a ERSE, no início de cada trimestre, um quarto do respetivo montante previsto na alínea a) do número anterior.\", correctly referring to n.º 1, alínea a) (while Artigo 5.º repealed \"o n.º 3 do artigo 50.º\"). Decreto-Lei n.º 84/2013, de 25 de junho (effective 2013-06-26, Artigo 8.º) inserted a new n.º 1 (\"A ERSE dispõe de receitas próprias, segundo o princípio da autossuficiência.\"), renumbered the former n.º 1 to n.º 2 (\"[Anterior n.º 1].\"), left n.º 3 unchanged in Artigo 2.º (\"3 - [...].\") and marked it \"3 - [Revogado].\" in the annexed republication, renumbered the former n.º 2 to n.º 4, and expressly updated the cross-reference to \"alínea a) do n.º 2\" in both Artigo 2.º and the annexed republication. Decreto-Lei n.º 57-A/2018, de 13 de julho (effective 2018-07-14, Artigo 8.º) added a new alínea b) to n.º 2 (relettering former b)–e) to c)–f), leaving alínea a) unchanged), left n.º 4 unchanged in Artigo 2.º (\"4 - [...].\"), and printed n.º 4 in full in its annexed republication (Artigo 7.º): \"4 - A entidade concessionária da RNT e a entidade concessionária da RNTGN estão obrigadas a transferir para a ERSE, no início de cada trimestre, um quarto do respetivo montante previsto na alínea a) do n.º 2.\" DRE's consolidation erroneously retained the 2012 wording of n.º 2 inside n.º 2, alínea f).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2018-115698415"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-1e6859ba75",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Não existe defeito na lei vigente; trata-se de erro da consolidação do Diário da República. O artigo 26.º do Decreto-Lei n.º 88/2006, de 23 de maio, remetia efetivamente para o concurso especial previsto na «alínea b) do n.º 2 do artigo 3.º do Decreto-Lei n.º 393-B/99, de 2 de Outubro» (que, na sua redação original, abrangia os «[t]itulares de cursos superiores, pós-secundários e médios referidos no artigo 10.º do presente diploma», tendo o artigo 51.º, n.º 1, do Decreto-Lei n.º 88/2006 alterado o artigo 10.º para passar a constar na alínea c) «Os titulares de um diploma de especialização tecnológica.»; o Decreto-Lei n.º 196/2006, de 10 de outubro, artigo 2.º, revogou apenas a alínea c) do n.º 2 do artigo 3.º e os artigos 13.º a 15.º, não a alínea b)). Contudo, o artigo 27.º do Decreto-Lei n.º 113/2014, de 16 de julho (entrada em vigor no dia seguinte ao da publicação, 2014-07-17, nos termos do artigo 28.º, n.º 1, aplicando-se aos concursos especiais a partir do ano letivo de 2014-2015 nos termos do n.º 2, com exceção do artigo 8.º), revogou simultaneamente tanto o diploma citado como a própria norma citante: alínea a) «O Decreto-Lei n.º 393-B/99, de 2 de outubro, alterado pelos Decretos-Leis n.os 64/2006, de 21 de março, 88/2006, de 23 de maio, e 196/2006, de 10 de outubro;» e alínea c) «Os artigos 26.º a 28.º do Decreto-Lei n.º 88/2006, de 23 de maio;». O concurso especial para titulares de diploma de especialização tecnológica passou a ser regulado pelos artigos 3.º, n.º 2, alínea b), e 6.º a 8.º do próprio Decreto-Lei n.º 113/2014. A presença do artigo 26.º como vigente no texto consolidado do Decreto-Lei n.º 88/2006 é, portanto, um erro de consolidação do Diário da República a reportar.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2006-541251",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-b-1999-159115",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010"
+  ]
+}

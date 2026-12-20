@@ -1,0 +1,19 @@
+{
+  "finding": "F-146649dddd",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Not a defect of the law: Artigo 19.º of Decreto-Lei n.º 64/2006, de 21 de março (entry into force 2006-03-22 under Artigo 23.º; applicable from academic year 2006-2007 under Artigo 21.º) is a spent transitional saving clause under CAPÍTULO V (\"Disposições finais e transitórias\") that cites the law of its time. It states that students approved in the old \"exame extraordinário de avaliação de capacidade para o acesso ao ensino superior\" retain the right to apply to the special competition in \"alínea a) do n.º 2 do artigo 3.º do Decreto-Lei n.º 393-B/99, de 2 de Outubro, até ao fim do prazo de validade fixado pelo n.º 1 do artigo 22.º do Regulamento do Exame Extraordinário de Avaliação de Capacidade para Acesso ao Ensino Superior, aprovado pela Portaria n.º 106/2002, de 1 de Fevereiro, rectificada pela Declaração de Rectificação n.º 8-N/2002, de 28 de Fevereiro, e alterada pela Portaria n.º 1/2005, de 3 de Janeiro.\" Artigo 22.º of Decreto-Lei n.º 64/2006 revoked Decreto-Lei n.º 198/79 and Portaria n.º 106/2002 \"Sem prejuízo do disposto no artigo 19.º\". Under Portaria n.º 106/2002, Anexo, Artigo 22.º, n.º 1 (unchanged by Portaria n.º 1/2005, which only amended Artigo 15.º, added Artigo 15.º-A, and amended Artigo 17.º), \"A aprovação no exame é válida para a candidatura à matrícula e inscrição no ensino superior no ano da aprovação e nos quatro anos subsequentes.\" Because the final exams under Portaria n.º 106/2002 took place before the 2006-2007 regime took effect (2005, or at latest 2006), the transitional right expired in 2009 (or at latest 2010). Decreto-Lei n.º 196/2006, de 10 de outubro, Artigo 2.º, repealed only \"a alínea c) do n.º 2 do artigo 3.º e os artigos 13.º a 15.º do Decreto-Lei n.º 393-B/99\", leaving alínea a) in force throughout Artigo 19.º's entire operative period. Decreto-Lei n.º 113/2014, de 16 de julho (entry into force 2014-07-17 under Artigo 28.º, n.º 1; applicable from 2014-2015 under Artigo 28.º, n.º 2), Artigo 27.º, alínea a), repealed Decreto-Lei n.º 393-B/99 in full years after Artigo 19.º was already spent (and Artigo 27.º, alínea b), repealed Artigo 18.º of Decreto-Lei n.º 64/2006). No live reference is broken.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2006-541251",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/106-2002-276455",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1-2005-457193"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-0808b41691",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Genuine dangling reference introduced by Lei n.º 83-C/2013 (Orçamento do Estado para 2014, entry into force 2014-01-01 under Artigo 260.º). Lei n.º 3-B/2010 (entry into force 2010-04-29 under Artigo 176.º), Artigo 105.º, expressly repealed n.º 2 do artigo 39.º do Código do ISV (\"É revogado o n.º 2 do artigo 39.º do Código do ISV.\") and Artigo 104.º printed \"2 - (Revogado.)\" in the amended Artigo 39.º. Lei n.º 83-C/2013, Artigo 198.º, later rewrote Artigo 39.º of the CISV (approved by Lei n.º 22-A/2007, de 29 de junho), leaving n.º 2 as \"2 - ...\" (still repealed) while printing a new n.º 3 that states: \"Para efeitos de acesso ao regime previsto no número anterior, as pessoas com residência normal noutro Estado membro que utilizem o veículo no território nacional para uso profissional devem fazer-se acompanhar da seguinte documentação, para efeitos de exibição às entidades de fiscalização, sempre que a mesma for solicitada:\". The temporary-admission regime for professional use is actually set out in n.º 1 (as n.º 4 correctly cites: \"Em derrogação do disposto no n.º 1,\"), not in the repealed n.º 2. Note that the separate repeal clause in Artigo 216.º of Lei n.º 83-C/2013 mentioning \"o n.º 2 do artigo 39.º da LGT\" concerns the Lei Geral Tributária (Decreto-Lei n.º 398/98), not the CISV; Artigo 199.º of Lei n.º 83-C/2013 only revokes \"a alínea d) do n.º 1 do artigo 39.º\" of the CISV. No transitional or redirect clause keeps n.º 2 alive.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
+    "https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990"
+  ]
+}

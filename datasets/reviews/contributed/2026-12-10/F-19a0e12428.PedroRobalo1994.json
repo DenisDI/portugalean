@@ -1,0 +1,16 @@
+{
+  "finding": "F-19a0e12428",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "No defect of active law: the citing act is an implementing portaria that lapsed when its sole enabling decree-law was repealed in full. Portaria n.º 275-B/2011, de 30 de setembro, as amended by Portaria n.º 278-B/2014, de 29 de dezembro (in force on 2014-12-30 under artigo 6.º), exists exclusively to regulate the apoio social extraordinário ao consumidor de energia (ASECE) created by Decreto-Lei n.º 102/2011, de 30 de setembro; the preamble of Portaria n.º 278-B/2014 expressly invokes «Ao abrigo do disposto no n.º 3 do artigo 3.º e no n.º 3 do artigo 5.º do Decreto-Lei n.º 102/2011, de 30 de setembro, alterado pelo Decreto-Lei n.º 172/2014, de 14 de novembro», and its artigo 3.º amends artigo 2.º, n.º 6, of Portaria n.º 275-B/2011 so that suppliers «procedem à aplicação do desconto previsto no artigo 3.º do Decreto-Lei n.º 102/2011, de 30 de setembro, na sua atual redação». Lei n.º 7-A/2016, de 30 de março (in force on 2016-03-31 under artigo 218.º), expressly repealed the entire parent act in artigo 215.º, n.º 1, alínea l) («O Decreto-Lei n.º 102/2011, de 30 de setembro.»). Under artigo 201.º, n.º 1, the changes introduced by Lei n.º 7-A/2016 to Decreto-Lei n.º 138-A/2010, Decreto-Lei n.º 101/2011, Lei n.º 30/2003, and Decreto-Lei n.º 102/2011 «produzem efeitos a partir de 1 de julho de 2016» (rather than 31 March 2016), and artigo 201.º, n.º 2, provides that «são financiados, em 2016, os apoios atribuídos até à revogação do Decreto-Lei n.º 102/2011, de 30 de setembro». With the full repeal of Decreto-Lei n.º 102/2011 and the transition to revised automatic social tariffs under artigos 199.º and 200.º of Lei n.º 7-A/2016, Portaria n.º 275-B/2011 lost its enabling basis and object and is spent rather than an active rule pointing to a missing provision. (Note: the opening sentence of the preamble of Portaria n.º 278-B/2014 also contains a minor date typo, «28 de setembro», whereas the enabling clause and operative articles correctly cite «30 de setembro».)",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/278-b-2014-66006093",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532"
+  ]
+}

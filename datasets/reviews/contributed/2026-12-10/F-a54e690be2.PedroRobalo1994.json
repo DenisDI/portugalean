@@ -1,0 +1,16 @@
+{
+  "finding": "F-a54e690be2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "No artigo 16.º do Decreto-Lei n.º 260/2009, de 25 de setembro, na redação conferida pelo artigo 2.º da Lei n.º 5/2014, de 12 de fevereiro (e republicada em anexo), o n.º 3 remetia para a «alínea c) do número anterior», o que apontava corretamente para a alínea c) do n.º 2 («A constituição da caução destinada a garantir a responsabilidade da agência pelo repatriamento do candidato a emprego...»). Contudo, o artigo 9.º da Lei n.º 13/2023, de 3 de abril (em vigor no primeiro dia do mês seguinte ao da publicação, isto é, em 2023-05-01, nos termos do artigo 37.º, n.º 1), aditou a alínea d) ao n.º 2, inseriu um novo n.º 3 relativo ao «requisito de estrutura organizativa adequada» — que contém apenas as alíneas a) e b), inexistindo alínea c) — e renumerou o anterior n.º 3 como «4 - (Anterior n.º 3.)», sem atualizar a remissão relativa «alínea c) do número anterior» (apesar de ter atualizado as remissões para o n.º 4 nos n.os 6 e 7 do mesmo artigo 16.º e no artigo 28.º-B). Nem o artigo 32.º (Disposições transitórias) nem o artigo 35.º (Aplicação no tempo) da Lei n.º 13/2023 salvam ou redirecionam esta referência. Assim, no texto oficial em vigor, a remissão do artigo 16.º, n.º 4, para a «alínea c) do número anterior» aponta para uma alínea inexistente no n.º 3.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582",
+    "https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-8441f842e1",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "No anexo ao Decreto-Lei n.º 36/2023, de 26 de maio (Lei Orgânica das CCDR, em vigor desde 2023-06-01 nos termos do artigo 13.º — «no 1.º dia útil do mês seguinte ao da sua publicação»), o artigo 9.º, n.º 3, alínea e), dispõe literalmente: «Promover e garantir uma adequada articulação intersectorial entre os serviços desconcentrados do Estado de âmbito regional, nas áreas de política pública referidos na alínea a) do n.º 1 do artigo 3.º, em termos de concertação estratégica e de planeamento numa ótica de desenvolvimento regional;». Contudo, o artigo 3.º («Missão») do mesmo anexo não tem n.º 1 — nasceu como corpo único com as alíneas a) a d), e mesmo após a quinta alteração ao anexo pelo artigo 3.º do Decreto-Lei n.º 131/2025, de 24 de dezembro (que aditou a alínea h) ao artigo 3.º sem alterar o artigo 9.º), continua estruturado em corpo único com as alíneas a) a h), sem numeração. Além disso, a alínea a) trata de «Definir e executar as respetivas estratégias de desenvolvimento regional», sendo a alínea b) que enumera as áreas de política pública («Integrar e articular territorialmente políticas públicas indispensáveis à execução das políticas de desenvolvimento regional nos domínios do ambiente, cidades, economia, cultura, educação, saúde, ordenamento do território, conservação da natureza, e agricultura e pescas»). Embora o artigo 3.º do articulado do próprio Decreto-Lei n.º 36/2023 tenha um n.º 1, alínea a), este apenas identifica «As Direções Regionais de Agricultura e Pescas (DRAP), mantendo na CCDR, I. P., respetiva as unidades orgânicas regionais de Mirandela, Castelo Branco, Santarém, Évora e Faro», e não áreas de política pública para articulação intersectorial. Trata-se de uma remissão incorreta já presente no diploma publicado e não corrigida nas alterações posteriores.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2025-992627243"
+  ]
+}

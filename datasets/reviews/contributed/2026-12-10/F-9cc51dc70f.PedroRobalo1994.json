@@ -1,0 +1,15 @@
+{
+  "finding": "F-9cc51dc70f",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Not a defect of the law. In Lei n.º 22/2026 (published 2026-05-27; entry into force 2026-08-25, \"90 dias após a sua publicação\" under Artigo 8.º), Artigo 2.º amends Artigo 10.º, n.º 9, alínea c), of Decreto-Lei n.º 53/2009, de 2 de março, to read: \"Quando se verifique que as estações, de acordo com a informação prestada nos termos da subalínea ii) da alínea d) do n.º 2 do artigo 13.º, se encontram inoperativas durante dois anos consecutivos.\". In the exact same Artigo 2.º, Artigo 13.º, n.º 2, alínea d), explicitly contains subalínea ii): \"d) Remeter à ANACOM até 31 de maio de cada ano: i) Cópia da ata da assembleia geral de aprovação das contas do ano anterior; ii) Informação sobre o estado de funcionamento de cada uma das suas estações que operem ao abrigo de uma licença de estação de uso comum, nos termos da alínea a) do n.º 2 do artigo 9.º;\". The annexed republication (ANEXO, pursuant to Artigo 7.º) reproduces both provisions identically, and Artigo 6.º (Norma revogatória) repeals only \"as alíneas a) e b) do n.º 2 do artigo 13.º\", leaving alínea d) and its subalínea ii) in force. The cited provision exists verbatim in the published act and matches the reference substantively, so this is a false alarm.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/22-2026-1126675654"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-08f39e05f3",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "No defect: an express statutory redirect preserves the cited provision. Lei n.º 75-A/2014, de 30 de setembro, artigo 24.º (in force on 2014-10-01 under artigo 31.º, n.º 1), amends artigo 36.º, n.º 1, of the Estatuto dos Benefícios Fiscais (Decreto-Lei n.º 215/89, de 1 de julho) to extend the licensing window to entities licensed «a partir de 1 de janeiro de 2007 e até 31 de dezembro de 2014» «que observem os respetivos condicionalismos previstos no n.º 1 do artigo 33.º», taxed in IRC «até 31 de dezembro de 2020». Although Lei n.º 64-B/2011, de 30 de dezembro (in force on 2012-01-01 under artigo 215.º), repealed artigo 33.º, n.os 1, 2 e 3 (artigo 146.º, n.º 1) and printed «1 - (Revogado.)» in artigo 144.º, its artigo 146.º, n.º 4, expressly preserves this exact cross-reference without limitation: «A remissão para o n.º 1 do artigo 33.º do EBF constante do n.º 1 do artigo 36.º do mesmo Estatuto considera-se efectuada para a redacção daquela disposição em vigor em 31 de Dezembro de 2011.» (Likewise, artigo 146.º, n.º 2, prorogued n.os 4 to 20 of artigo 33.º «para efeitos da remissão do n.º 9 do artigo 36.º».) The republished pre-repeal text of artigo 33.º, n.º 1, appears in full in Anexo II to Decreto-Lei n.º 108/2008, de 26 de junho (whose artigo 4.º, within artigo 33.º, repealed only n.º 21), and Lei n.º 20/2012, de 14 de maio, artigo 15.º, n.º 2 (in force on 2012-05-15 under artigo 24.º, n.º 1), repealed only n.os 6 and 19 of artigo 33.º without touching artigo 146.º, n.º 4, of Lei n.º 64-B/2011. Neither Lei n.º 75-A/2014 nor any later inspected act repealed artigo 146.º, n.º 4, and the IRC regime window in artigo 36.º, n.º 1, itself closed on 31 December 2020.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221"
+  ]
+}

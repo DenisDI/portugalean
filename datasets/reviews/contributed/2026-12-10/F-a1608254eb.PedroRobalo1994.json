@@ -1,0 +1,17 @@
+{
+  "finding": "F-a1608254eb",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Real defect printed in Decreto-Lei n.º 85/2020, de 13 de outubro (in force on 2020-10-14 under artigo 28.º; producing effects from 2020-10-31 under artigo 27.º), and left uncorrected by Lei n.º 4/2026, de 7 de janeiro (in force 30 days after publication, i.e. 2026-02-06, under artigo 7.º) and by Declaração de Retificação n.º 7/2026/1, de 20 de fevereiro. Artigo 21.º, n.º 1, alínea i), penalises «O incumprimento de instruções vinculativas emitidas pelo IMT, I. P., previstas na alínea m) do n.º 2 do artigo 16.º;». In both the 2020 text and the 2026 amendment (artigo 3.º of Lei n.º 4/2026), artigo 16.º, n.º 2, consists of a single sentence on IMT, I. P.'s internal organisation and independence, with no alíneas at all. The competence to issue binding instructions is instead in alínea m) of n.º 3 of artigo 16.º (2020: «m) Emitir instruções vinculativas e recomendações em matéria de segurança ferroviária.»; 2026: «m) Emitir instruções vinculativas, alertas de segurança e recomendações em matéria de segurança ferroviária;»), which artigo 16.º, n.º 5, correctly cites as «alínea m) do n.º 3». Lei n.º 4/2026 upgraded artigo 21.º, n.º 1, to «contraordenações muito graves» (fine of 100 000 € to 500 000 € under n.º 2) while leaving alínea i) unchanged («i) [...]»); Declaração de Retificação n.º 7/2026/1 rectified only artigo 1.º, alínea a), and artigo 6.º (which as rectified repeals only n.º 23 of artigo 10.º and alínea d) of n.º 3 of artigo 16.º of Decreto-Lei n.º 85/2020), and no transitional or redirect rule fixes the cross-reference.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352",
+    "https://diariodarepublica.pt/dr/detalhe/lei/4-2026-998488160",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2026-1055043915"
+  ]
+}

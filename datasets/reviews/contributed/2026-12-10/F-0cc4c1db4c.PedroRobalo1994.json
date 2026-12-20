@@ -1,0 +1,16 @@
+{
+  "finding": "F-0cc4c1db4c",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "In Lei n.º 139/2015, Anexo I (Estatuto da Ordem dos Contabilistas Certificados; also republished in Anexo III), Artigo 89.º, n.º 4, alínea h), provides: \"Violem as limitações impostas pelo artigo 71.º relativamente à angariação de clientela;\", referring to Artigo 71.º (\"Publicidade\"). Lei n.º 68/2023 (entry into force 2024-03-01, \"no primeiro dia do terceiro mês posterior à sua publicação\" under Artigo 8.º) expressly repeals \"o artigo 71.º\" in Artigo 7.º (Norma revogatória), along with \"a alínea a) do n.º 4 do artigo 89.º\", yet in Artigo 2.º leaves alínea h) intact via \"h) [...]\". For disciplinary proceedings instituted on or after 2024-03-01, alínea h) is clearly a dangling reference left by oversight to a repealed article. However, Artigo 6.º, n.º 7 (Disposições transitórias) of Lei n.º 68/2023 states: \"As alterações introduzidas pela presente lei são aplicáveis aos estágios que se iniciem e aos processos disciplinares instaurados após a respetiva data de entrada em vigor.\". Because that transitional clause does not carve out Artigo 7.º, there is a textual basis for keeping the prior wording applicable to disciplinary proceedings already instituted before 2024-03-01 (even though general sanctioning-law lex mitior principles may weigh against enforcing a repealed restriction). That transitional ambiguity warrants uncertain rather than confirmed.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/139-2015-70196966",
+    "https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114"
+  ]
+}

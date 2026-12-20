@@ -1,0 +1,16 @@
+{
+  "finding": "F-0c010db201",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 498/72, de 9 de dezembro (Estatuto da Aposentação), Artigo 142.º, n.º 2 states verbatim: \"As taxas mencionadas no n.º 1 do artigo 93.º, no n.º 2 do artigo 95.º, no n.º 3 do artigo 104.º e no n.º 2 do artigo 107.º poderão ser revistas mediante portaria do Ministro das Finanças.\" Originally, Artigo 107.º, n.º 2 provided: \"As custas serão fixadas entre 200$00 e 2000$00 e nelas será levada em conta a importância do preparo.\" Decreto-Lei n.º 214/83, de 25 de maio (published without a special entry-into-force clause, effective 1983-05-30) replaced the recurso gracioso to the Ministro das Finanças with a recurso hierárquico necessário (Artigo 108.º-A) and direct recurso contencioso (Artigo 103.º), and its Artigo 3.º expressly repealed Artigo 107.º: \"São revogados, no referido Estatuto da Aposentação, os artigos 104.º, 105.º, 106.º e 107.º\". Decreto-Lei n.º 214/83 contains no transitional, saving, or redirect clause keeping Artigo 107.º alive, and it did not amend Artigo 142.º. (Incidentally, \"n.º 3 do artigo 104.º\", cited in the same sentence, was repealed by the same Artigo 3.º.)",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809"
+  ]
+}
