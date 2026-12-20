@@ -6,17 +6,17 @@
   "instruments": 9,
   "provisions": 28467,
   "articles": 6065,
-  "references": 12813,
-  "resolved": 9404,
+  "references": 12809,
+  "resolved": 9402,
   "resolved_to_a_repealed_or_suspended_provision": 26,
   "target_missing": 8,
-  "ambiguous": 809,
+  "ambiguous": 807,
   "unresolved": 2480,
   "historical": 86,
   "by_status": {
-   "resolved": 9404,
+   "resolved": 9402,
    "unsupported": 2138,
-   "ambiguous": 809,
+   "ambiguous": 807,
    "external_named": 234,
    "not_ingested": 88,
    "historical": 86,
@@ -27,7 +27,7 @@
   },
   "findings_by_classification": {
    "unsupported_pattern": 2138,
-   "ambiguous_reference": 809,
+   "ambiguous_reference": 807,
    "external_reference": 253,
    "missing_source_data": 89,
    "valid_historical_reference": 86,
@@ -117,12 +117,12 @@
     "provisions": 1749,
     "articles": 215,
     "articles_in_force": 191,
-    "references": 1973,
-    "resolved": 1113,
+    "references": 1972,
+    "resolved": 1112,
     "lean": {
      "namespace": "PtLaw.Data.Cirs",
      "provisions_encoded": 1716,
-     "references_checked": 1088,
+     "references_checked": 1087,
      "theorems": 19
     }
    },
@@ -139,7 +139,7 @@
     "provisions": 1471,
     "articles": 167,
     "articles_in_force": 165,
-    "references": 1698,
+    "references": 1697,
     "resolved": 894,
     "lean": {
      "namespace": "PtLaw.Data.Civa",
@@ -161,12 +161,12 @@
     "provisions": 2281,
     "articles": 445,
     "articles_in_force": 435,
-    "references": 1012,
-    "resolved": 880,
+    "references": 1011,
+    "resolved": 879,
     "lean": {
      "namespace": "PtLaw.Data.Cp",
      "provisions_encoded": 2178,
-     "references_checked": 905,
+     "references_checked": 904,
      "theorems": 8
     }
    },
@@ -183,7 +183,7 @@
     "provisions": 5145,
     "articles": 1155,
     "articles_in_force": 1150,
-    "references": 1615,
+    "references": 1614,
     "resolved": 1465,
     "lean": {
      "namespace": "PtLaw.Data.Cpc",
@@ -262,7 +262,7 @@
  },
  "lean": {
   "toolchain": "leanprover/lean4:v4.36.0",
-  "version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
   "build_and_audit_passed": true,
   "theorems_audited": 123,
   "axioms": [
@@ -274,7 +274,7 @@
   "provisions_not_encoded": 1262,
   "provisions_not_encodable": 0,
   "references_not_encodable": [],
-  "manifest_sha256": "22bd2dca21572be704def1783556c52f99217c3ba8819ef19387dbbce838f66b"
+  "manifest_sha256": "d8ebfed10801256b96af081a3bb35fb81b1d433fecc55e5b5e2a9b35e8fa1ace"
  },
  "review": {
   "file": "datasets/reviews/2026-12-10.json",

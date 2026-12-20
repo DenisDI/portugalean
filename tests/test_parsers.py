@@ -393,6 +393,26 @@ class Citations(unittest.TestCase):
         # Decreto-Lei n.º 265/72, artigo 244.º: "sob" before a citation.
         self.assertEqual(cite("As licenças indicadas sob os n.os 1) e 2) da alínea ss) do n.º 1 do artigo 10.º apenas são concedidas")[0]["artigo"], ["10"])
 
+    def test_do_left_out_before_an_article(self):
+        # Regime Geral das Instituições de Crédito e Sociedades Financeiras, artigo 145.º-X, n.º 16
+        text = "créditos elegíveis referidos no n.º 1 artigo 138.º-AQ, na alínea a) do n.º 1 do artigo 138.º-AR e no n.º 2 do artigo 138.º-AV"
+        citations = build_citations(text, tokenize(text))
+        self.assertEqual([shape(c) for c in citations], [
+            {"artigo": ["138-AQ"], "numero": ["1"]},
+            {"artigo": ["138-AR"], "numero": ["1"], "alinea": ["a"]},
+            {"artigo": ["138-AV"], "numero": ["2"]},
+        ])
+        self.assertEqual(text[citations[0].start : citations[0].end], "n.º 1 artigo 138.º-AQ")
+        # Portaria n.º 54/2016, annex, artigo 3.º; Decreto-Lei n.º 45/2017, artigo 30.º
+        self.assertEqual(cite("no âmbito das ações previstas na alínea h) do n.º 1 artigo anterior;"), [{"artigo": "rel:anterior", "numero": ["1"], "alinea": ["h"]}])
+        self.assertEqual(cite("A falta das informações referidas nas alíneas g) e h) artigo 6.º ou nas alíneas g) e h) do n.º 2 do artigo 8.º"), [
+            {"artigo": ["6"], "alinea": ["g", "h"]}, {"artigo": ["8"], "numero": ["2"], "alinea": ["g", "h"]},
+        ])
+        # The number may belong to the article before it, and a heading may start on the next line.
+        self.assertEqual(cite("nos termos do artigo 5.º, n.º 1 artigo 6.º"), [{"artigo": ["5"], "numero": ["1"]}, {"artigo": ["6"]}])
+        self.assertEqual(cite("nos termos do artigo 5.º n.º 1 artigo 6.º"), [{"artigo": ["5"]}, {"numero": ["1"]}, {"artigo": ["6"]}])
+        self.assertEqual(cite("nos termos do n.º 1\nArtigo 6.º"), [{"numero": ["1"]}, {"artigo": ["6"]}])
+
     def test_street_numbers_are_not_citations(self):
         # Decreto-Lei n.º 43-B/2024, artigo 16.º; Lei n.º 37/97, artigo 4.º, n.º 6.
         self.assertEqual(cite("O edifício sito na Avenida João XXI, n.º 63, em Lisboa, tem a denominação de «Campus XXI»."), [])

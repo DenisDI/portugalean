@@ -12,11 +12,11 @@ Source: Diário da República Eletrónico (diariodarepublica.pt), Legislação C
 | Instruments ingested | 9 of 6120 consolidated diplomas listed by DRE |
 | Provisions (articles, números, alíneas, subalíneas, containers) | 28,467 |
 | Articles | 6,065 |
-| References extracted | 12,813 |
-| Resolved to a provision in force | 9,404 |
+| References extracted | 12,809 |
+| Resolved to a provision in force | 9,402 |
 | Resolved to a repealed provision | 26 |
 | Target does not exist | 8 |
-| Ambiguous | 809 |
+| Ambiguous | 807 |
 | Unresolved (other instruments, EU law, unsupported patterns) | 2,480 |
 | Historical (the citing article is itself repealed, the clause amends or repeals what it cites, or it cites a wording in time) | 86 |
 | Defect candidates | 34 |
@@ -30,7 +30,7 @@ Findings by classification:
 | Classification | Count |
 |---|---:|
 | unsupported pattern | 2,138 |
-| ambiguous reference | 809 |
+| ambiguous reference | 807 |
 | external reference | 253 |
 | missing source data | 89 |
 | valid historical reference | 86 |
@@ -43,10 +43,10 @@ Findings by classification:
 |---|---:|---:|---:|---:|---:|
 | [Código Civil - CC](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075) | 2,405 | 6,945 | 1,181 | 987 | 6,455 |
 | [Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634) | 186 | 1,855 | 1,931 | 1,084 | 1,809 |
-| [Código do IRS - Imposto sobre o Rendimento das Pessoas Singulares - CIRS](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-70048167) | 215 | 1,749 | 1,973 | 1,113 | 1,716 |
-| [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675) | 167 | 1,471 | 1,698 | 894 | 1,423 |
-| [Código Penal - CP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675) | 445 | 2,281 | 1,012 | 880 | 2,178 |
-| [Código de Processo Civil - CPC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2013-34580575) | 1,155 | 5,145 | 1,615 | 1,465 | 4,924 |
+| [Código do IRS - Imposto sobre o Rendimento das Pessoas Singulares - CIRS](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-70048167) | 215 | 1,749 | 1,972 | 1,112 | 1,716 |
+| [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675) | 167 | 1,471 | 1,697 | 894 | 1,423 |
+| [Código Penal - CP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675) | 445 | 2,281 | 1,011 | 879 | 2,178 |
+| [Código de Processo Civil - CPC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2013-34580575) | 1,155 | 5,145 | 1,614 | 1,465 | 4,924 |
 | [Código de Processo Penal - CPP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34570075) | 581 | 3,299 | 1,270 | 1,120 | 3,181 |
 | [Constituição da República Portuguesa - CRP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775) | 296 | 1,565 | 217 | 191 | 1,514 |
 | [Código do Trabalho - CT](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475) | 615 | 4,157 | 1,916 | 1,670 | 4,005 |

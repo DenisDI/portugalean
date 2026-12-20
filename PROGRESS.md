@@ -9,7 +9,7 @@ Last updated 2026-12-17. The repository was made public on 2026-12-10.
 | 1 | Research of sources, with tested endpoints | done: docs/research.md |
 | 2 | Data model with stable identifiers and temporal fields | done: `ptlaw/db.py`, `schemas/`, docs/architecture.md |
 | 3 | Ingestion pipeline for the initial corpus | done for the nine codes; every consolidated diploma DRE lists is now in the raw cache (6,069 of 6,120; the other 51 have no consolidated text at DRE). The committed snapshot carries the complete catalog (6,065 headers) |
-| 4 | Reference parser and resolver, dependency graph | done: 12,813 references, incoming and outgoing queries |
+| 4 | Reference parser and resolver, dependency graph | done: 12,809 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
 | 6 | Lean 4 verification | done: 27,205 provisions, 123 theorems, axiom audit clean |
 | 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 902 for review. |
@@ -24,10 +24,10 @@ From `reports/2026-12-10/report.json`.
 | | |
 |---|---:|
 | Instruments / provisions / articles | 9 / 28,467 / 6,065 |
-| References | 12,813 |
-| resolved | 9,404 |
+| References | 12,809 |
+| resolved | 9,402 |
 | unsupported | 2,138 |
-| ambiguous | 809 |
+| ambiguous | 807 |
 | external_named / not_ingested / eu | 234 / 88 / 19 |
 | historical | 86 |
 | resolved_revoked | 26 |

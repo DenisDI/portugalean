@@ -695,6 +695,12 @@ _OF = re.compile(
     re.IGNORECASE,
 )
 _COMMA = re.compile(r"\s*,\s*")
+# "referidos no n.º 1 artigo 138.º-AQ" (Regime Geral das Instituições de Crédito, art. 145.º-X,
+# n.º 16): the "do" before the article was left out. Not across a line break, where a heading may
+# start, and only after a word like "no" or "da": in "artigo 5.º n.º 1 artigo 6.º" the number may
+# belong to the article before it.
+_DO_LEFT_OUT = re.compile(r"[^\S\r\n]+")
+_INTRODUCED = re.compile(r"\b(?:d|n|a|pel)?[oa]s?\s+$", re.IGNORECASE)
 # Strictly "da": "n.º 1, na alínea a) do n.º 2" is a número followed by a new chain.
 _ITEM_OF = re.compile(r"\s+d[ao]\s+(?:(?:presente|mesm[oa]|referid[oa]|citad[oa])\s+)?|\s+(?:desta|dessa|daquela)\s+", re.IGNORECASE)
 _ALINEA_OF = re.compile(r"\s+d[ao]s?\s+", re.IGNORECASE)
@@ -817,7 +823,11 @@ def build_citations(text: str, tokens: list[Token]) -> list[Citation]:
             if nxt.kind == "inst" or used[last + 1]:
                 break
             level, current = _token_level(nxt), _token_level(tokens[last])
-            if LEVELS[level] > LEVELS[current] and getattr(citation, level) is None and _glue_is_of(glue(tokens[last], nxt), nxt):
+            between = glue(tokens[last], nxt)
+            if LEVELS[level] > LEVELS[current] and getattr(citation, level) is None and (
+                _glue_is_of(between, nxt)
+                or (level == "artigo" and _DO_LEFT_OUT.fullmatch(between) and _INTRODUCED.search(text, max(0, tokens[last].start - 8), tokens[last].start))
+            ):
                 setattr(citation, level, nxt)
                 citation.tokens.append(nxt)
                 used[last + 1] = True

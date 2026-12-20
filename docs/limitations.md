@@ -68,7 +68,7 @@ What the results do not show, and what a reader should check before relying on t
   and annexes remain unresolved.
 - **2,138 references are `unsupported`**: 1,566 sit inside quoted amending text and 572 are
   open sets or plural relative forms. They are not analysed.
-- **809 are `ambiguous`.** The policy prefers this to a wrong answer; some of them hide real
+- **807 are `ambiguous`.** The policy prefers this to a wrong answer; some of them hide real
   defects.
 - **Long article labels can be ambiguous.** The snapshot indexes article suffixes of up
   to three letters. A failed lookup for a longer label cannot establish a missing article.

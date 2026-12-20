@@ -30,6 +30,8 @@ The grammar reads:
 - An alínea does not contain alíneas. In `alínea i) da alínea a) do artigo 54.º` and
   `alíneas i) das alíneas a) e b)`, the first label, when it is a roman numeral, is read as
   a subalínea of the second (Portaria n.º 196/98, art. 55.º).
+- A `do` left out. In `referidos no n.º 1 artigo 138.º-AQ` (RGICSF, art. 145.º-X, n.º 16) the
+  número belongs to the article that follows.
 
 It records the exact words and their offsets in the article, and what the text leaves
 unsaid. It never looks at the corpus.
