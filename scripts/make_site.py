@@ -23,6 +23,7 @@ import re
 import shutil
 from collections import Counter
 from pathlib import Path
+from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/microchipgnu/portugalean"
@@ -64,21 +65,31 @@ def theorem_lines() -> dict[str, tuple[str, int]]:
     return found
 
 
-def verdicts(nine: dict, as_of: str) -> dict[str, list[list[str]]]:
-    """Finding id -> [[tier, verdict, by, note], ...]. Tiers: ai, lawyer, person."""
-    found: dict[str, list[list[str]]] = {}
+class Reading(NamedTuple):
+    tier: str
+    verdict: str
+    by: str
+    note: str
+    checked_against: list[str]
+
+
+def verdicts(nine: dict, as_of: str) -> dict[str, list[Reading]]:
+    """Keep the reasons and sources with the reviewer who supplied them."""
+    found: dict[str, list[Reading]] = {}
     for defect in nine["defects"]:
         review = defect["review"]
         if review:
             ai = review["reviewer"].startswith("AI agent")
             by = "Claude, for the project" if ai else review["reviewer"]
-            found.setdefault(defect["id"], []).append(["ai" if ai else "person", review["verdict"], by, review["note"]])
+            reading = Reading("ai" if ai else "person", review["verdict"], by, review["note"], review["checked_against"])
+            found.setdefault(defect["id"], []).append(reading)
     for path in sorted((ROOT / "datasets/reviews/contributed" / as_of).glob("F-*.json")):
         review = json.loads(path.read_text(encoding="utf-8"))
         reviewer = review["reviewer"]
         tier = {"ai_agent": "ai", "lawyer": "lawyer", "person": "person"}[reviewer["kind"]]
         by = f"{reviewer['model']}, run by @{reviewer['github']}" if tier == "ai" else reviewer.get("name") or f"@{reviewer['github']}"
-        found.setdefault(review["finding"], []).append([tier, review["verdict"], by, review["note"]])
+        reading = Reading(tier, review["verdict"], by, review["note"], review["checked_against"])
+        found.setdefault(review["finding"], []).append(reading)
     return found
 
 
@@ -122,16 +133,21 @@ def board_data(full: dict, read: dict, proofs: dict[str, tuple[str, bool]]) -> d
     candidates = []
     for defect in full["defects"]:
         source, target = defect["source"]["provision"].split("#")[0], defect["expected_target"]["instrument"]
+        readings = read.get(defect["id"], [])
         candidates.append({
             "i": defect["id"], "k": RULES.index(defect["rule"]), "w": where(defect["source"]["path"]),
             "s": instrument(source), "t": instrument(target) if target != source else -1,
             "q": defect["quote"], "c": defect["context"], "f": defect["resolution"]["confidence"],
             "l": 1 if (defect["formal"] or {}).get("kernel_checked") else 0,
             "v": 1 if defect["classification"] == "verified_structural_defect" else 0,
-            "r": [review[:3] for review in read.get(defect["id"], [])],
+            "r": [list(r[:3]) for r in readings],
             # The act as published in which the cross-check found the citing words, if it found them.
             "p": (((defect["as_published"] or {}).get("citing_words_found_in")) or {}).get("url") or "",
         })  # fmt: skip
+        # Keep the existing review triples. Only send the longer notes when there
+        # are different verdicts to compare, in the same order as the triples.
+        if len({r.verdict for r in readings}) > 1:
+            candidates[-1]["comparison"] = [[r.note, r.checked_against] for r in readings]
         if note := defect.get("repeal_note"):
             # The note is available offline. The wording comes only from the published act.
             entries = (defect.get("as_published") or {}).get("target", [])
@@ -195,7 +211,7 @@ def page(title: str, body: str, script: str, here: str) -> str:
 def index(nine: dict, full: dict | None, read: dict) -> str:
     counts = nine["counts"]
     board_size = len((full or nine)["defects"])
-    by_lawyers = sum(1 for reviews in read.values() if any(review[0] == "lawyer" for review in reviews))
+    by_lawyers = sum(1 for reviews in read.values() if any(review.tier == "lawyer" for review in reviews))
     figures = [
         (counts["references"], "remissões nos nove códigos", "cross-references in the nine codes"),
         (counts["defect_candidates"], "candidatos nos nove códigos", "candidates in the nine codes"),
@@ -214,10 +230,7 @@ def index(nine: dict, full: dict | None, read: dict) -> str:
         ("Provar e comparar", "Prove and compare", "O kernel do Lean confirma cada facto sobre os dados; depois cada caso é lido nos diplomas tal como foram publicados.",
          "The Lean kernel confirms each fact about the data; then each case is read in the acts as they were published."),
     ]
-    people = Counter()
-    for reviews in read.values():
-        for tier, _verdict, by, _note in reviews:
-            people[(tier, by)] += 1
+    people = Counter((r.tier, r.by) for reviews in read.values() for r in reviews)
     tier_names = {"ai": ("IA", "AI"), "lawyer": ("Jurista", "Lawyer"), "person": ("Pessoa", "Person")}
     reviewers = "".join(
         f"<tr><td>{e(by)}</td><td>{both(*tier_names[tier])}</td><td>{number(total)}</td></tr>"
@@ -310,27 +323,29 @@ def write_progress(readme: Path, line: str) -> None:
 def board(full: dict, data: dict) -> str:
     candidates = data["candidates"]
     unread, by_ai, by_people = reading_counts(candidates)
+    disagreements = sum("comparison" in c for c in candidates)
     body = f"""
 <section class="hero small">
   <p class="kicker">{both(f'Instantâneo de {e(full["snapshot"])}', f'Snapshot of {e(full["snapshot"])}')}</p>
   <h1>{both('Quadro de candidatos', 'Candidate board')}</h1>
-  <p class="lede">{both('Remissões que, segundo o programa, apontam para uma norma que não existe ou que está revogada, em todos os diplomas consolidados do Diário da República. São resultado de máquina e a maior parte não foi lida: parte deles são falsos alarmes, por exemplo erros do texto consolidado ou normas que citam de propósito o que foi revogado.',
-                         'References that, according to the program, point at a provision that does not exist or is repealed, across every consolidated act of the Diário da República. They are machine output and most have not been read: some are false alarms, for example errors of the consolidated text or provisions that cite on purpose what was repealed.')}</p>
+  <p class="lede">{both('O programa encontrou estas remissões para normas em falta ou revogadas nos diplomas consolidados do Diário da República. Pode haver falsos alarmes, por exemplo quando falta uma retificação no texto consolidado.',
+                         'The program flagged these references to missing or repealed provisions in the consolidated acts of the Diário da República. Some flags are false alarms, for example when the consolidated text omits a correction.')}</p>
   <div class="progress">
     <div><b>{number(len(candidates))}</b> {both('candidatos', 'candidates')}</div>
     <div><b>{number(unread)}</b> {both('por ler', 'unread')}</div>
     <div><b>{number(by_ai)}</b> {both('lidos por IA', 'read by AI')}</div>
     <div class="{'' if by_people else 'missing'}"><b>{number(by_people)}</b> {both('lidos por pessoas', 'read by people')}</div>
+    <button type="button" id="compare"{'' if disagreements else ' hidden'}><b>{number(disagreements)}</b> {both('com leituras divergentes', 'with different verdicts')}</button>
   </div>
-  <p>{both(f'Para rever um: abra o texto consolidado, encontre a frase, veja se a norma citada existe e está em vigor, e diga o que encontrou. <a href="{GUIDE}">O guia</a> explica o que conta como confirmado, incerto ou rejeitado.',
-            f'To review one: open the consolidated text, find the sentence, see whether the cited provision exists and is in force, and say what you found. <a href="{GUIDE}">The guide</a> explains what counts as confirmed, uncertain or rejected.')}</p>
+  <p>{both(f'Compare a frase no texto consolidado com os diplomas publicados. Verifique se a norma citada existe e está em vigor. <a href="{GUIDE}">O guia</a> explica como registar a sua leitura.',
+            f'Compare the sentence in the consolidated text with the acts as published. Check whether the cited provision exists and is in force. <a href="{GUIDE}">The guide</a> explains how to record your reading.')}</p>
 </section>
 <section>
   <div class="controls">
     <input id="search" type="search" placeholder="Decreto-Lei n.º 165/2006, F-…">
     <select id="kind"><option value="">Tipo / Kind</option><option value="0">Norma que não existe / Missing</option><option value="1">Norma revogada / Repealed</option><option value="3">Diploma revogado / Repealed act</option></select>
     <select id="scope"><option value="">Onde / Where</option><option value="same">No mesmo diploma / Same act</option><option value="other">Noutro diploma / Another act</option></select>
-    <select id="state"><option value="open">Por ler / Unread</option><option value="">Todos / All</option><option value="ai">Lidos por IA / Read by AI</option><option value="people">Lidos por pessoas / Read by people</option></select>
+    <select id="state" aria-label="Leituras / Readings"><option value="open">Por ler / Unread</option><option value="">Todos / All</option><option value="different">Divergências / Different verdicts</option><option value="ai">Lidos por IA / Read by AI</option><option value="people">Lidos por pessoas / Read by people</option></select>
     <div id="act-filter">
       <details id="cited">
         <summary><span><span id="act-title">{both('Diploma citado', 'Cited act')}</span><span id="chosen" lang="pt-PT"></span></span></summary>
@@ -347,7 +362,7 @@ def board(full: dict, data: dict) -> str:
     </div>
     <label><input id="dead" type="checkbox"> {both('Esconder remissões para diplomas sem nenhum artigo em vigor', 'Hide references into acts with no article in force')}</label>
   </div>
-  <p id="count" class="count"></p>
+  <p id="count" class="count" role="status"></p>
   <div id="list" class="findings"></div>
   <p class="actions"><button class="button ghost" id="more">{both('Mostrar mais', 'Show more')}</button></p>
 </section>"""
@@ -378,6 +393,8 @@ h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:.5rem 0 1rem;max-widt
 .tile,.card,.finding{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem}
 .tile b{display:block;font-size:2.1rem;font-variant-numeric:tabular-nums;line-height:1.15}.tile>span{color:var(--soft);font-size:.9rem}
 .progress{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin:0 0 1rem;padding:.8rem 1rem;border-left:4px solid var(--green);background:var(--panel)}.progress b{font-size:1.3rem}
+#compare{border:0;padding:0;background:none;color:var(--green);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;font:inherit}
+#more[hidden]{display:none}
 .missing{color:var(--red)}
 .doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:.9rem;margin:1.8rem 0 0}
 .door{display:block;padding:1.1rem 1.2rem;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:8px;color:var(--ink);text-decoration:none}
@@ -428,7 +445,7 @@ h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:.5rem 0 1rem;max-widt
 /* Allow for the sticky menu above the scrollable list, including its wrapped mobile layout. */
 html:has(#cited[open]){scroll-padding-top:8rem;scroll-behavior:auto}
 .findings{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,30rem),1fr));gap:.9rem;margin:0 0 1.5rem}
-.finding{display:flex;flex-direction:column;gap:.55rem}.finding[hidden]{display:none}
+.finding{display:flex;flex-direction:column;gap:.55rem;overflow-wrap:anywhere}.finding[hidden]{display:none}
 .finding header{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem}.finding h3{margin:0;font-size:1.05rem;flex:1}
 .finding .code{color:var(--soft)}.what,.act{margin:0}.act{font-size:.9rem;color:var(--soft)}
 .tag{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:.12rem .5rem;border-radius:4px;background:var(--line);color:var(--soft)}
@@ -437,6 +454,9 @@ blockquote{margin:0;padding:.6rem .8rem;border-left:3px solid var(--line);backgr
 mark{background:var(--mark);color:inherit;padding:0 .15em;border-radius:2px}
 dl{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:0;font-size:.85rem}dt{color:var(--soft);font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}dd{margin:0}
 details{font-size:.88rem;color:var(--soft)}summary{cursor:pointer}details p{margin:.4rem 0 0}
+.comparison summary{color:var(--green);font-weight:600}
+.comparison .reading{border-left:3px solid var(--line);margin-top:.75rem;padding-left:.75rem;color:var(--ink)}
+.reading .sources{display:flex;flex-wrap:wrap;gap:.2rem .8rem}
 .finding footer{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;margin-top:auto;padding-top:.5rem;border-top:1px solid var(--line);font-size:.85rem}
 .finding footer .links{flex:1 1 14rem}.finding footer code{color:var(--soft)}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.93rem;background:var(--panel)}table.narrow{max-width:36rem}
@@ -478,6 +498,12 @@ const WHAT = [
 const TIER = {ai: ['IA', 'AI'], lawyer: ['Jurista', 'Lawyer'], person: ['Pessoa', 'Person']};
 const VERDICT = {confirmed: ['confirmado', 'confirmed'], uncertain: ['incerto', 'uncertain'], rejected: ['rejeitado', 'rejected']};
 const state = c => c.r.some(r => r[0] !== 'ai') ? 'people' : c.r.length ? 'ai' : 'open';
+function matchesReading(c, wanted) {
+  if (wanted === 'different') return Boolean(c.comparison);
+  // The badge gives people priority. A candidate read by both counts in both filters.
+  if (wanted === 'ai') return c.r.some(r => r[0] === 'ai');
+  return wanted === '' || state(c) === wanted;
+}
 const STATE = {open: both('Por ler', 'Unread'), ai: both('Lido por IA', 'Read by AI'), people: both('Lido por pessoas', 'Read by people')};
 const citedAct = c => c.t >= 0 ? c.t : c.s;
 ALL.forEach(c => {
@@ -495,6 +521,23 @@ function repealEvidence(note) {
     <blockquote lang="pt">${esc(r.text)}</blockquote>
   </details>`).join('');
   return `<p class="act">${cited}${both('Revogação segundo o DRE', 'DRE repeal note')} · <a href="${esc(note.url)}">${act || both('Diploma', 'Act')}</a>${date}</p>${clauses}`;
+}
+function comparison(c) {
+  if (!c.comparison) return '';
+  const entries = c.comparison.map(([note, urls], index) => {
+    const [tier, verdict, by] = c.r[index];
+    const sources = urls.map(url => {
+      if (!/^https:\\/\\/(?:files\\.)?diariodarepublica\\.pt\\//.test(url)) return '';
+      const label = url.includes('/dr/detalhe/') ? url.split('/dr/detalhe/')[1] : url.split('/').pop();
+      return `<a href="${esc(url)}">${esc(label || url)}</a>`;
+    }).join('');
+    return `<div class="reading">
+      <b>${both(...TIER[tier])} · ${both(...VERDICT[verdict])}</b> · ${esc(by)}
+      <p>${esc(note)}</p>
+      ${sources ? `<p class="sources">${both('Diplomas consultados', 'Acts checked')} ${sources}</p>` : ''}
+    </div>`;
+  }).join('');
+  return `<details class="comparison"><summary>${both('Comparar leituras divergentes', 'Compare differing verdicts')}</summary>${entries}</details>`;
 }
 function card(c) {
   const source = ACTS[c.s], target = c.t >= 0 ? ACTS[c.t] : null, s = state(c);
@@ -518,6 +561,7 @@ function card(c) {
     <div><dt>Lean</dt><dd>${c.l ? both('provado sobre os dados', 'proved on the data') : both('sem teorema', 'no theorem')}</dd></div>
     ${readings}
   </dl>
+  ${comparison(c)}
   <footer><span class="links"><a href="${esc(source[2])}">${both('Texto consolidado', 'Consolidated text')}</a>${c.p ? ` · <a href="${esc(c.p)}">${both('Diploma publicado', 'Act as published')}</a>` : ''}${c.h ? ` · <a href="${esc(c.h)}">${both('Teorema em Lean', 'Lean theorem')}</a>` : ''}</span>
     <a class="button small" href="${link}">${both('Rever', 'Review')}</a><code>${esc(c.i)}</code></footer>
 </article>`;
@@ -577,7 +621,7 @@ function updateFilters() {
   baseMatches = ALL.filter(c =>
     (kind === '' || String(c.k) === kind) &&
     (scope === '' || (scope === 'other') === (c.t >= 0)) &&
-    (wanted === '' || state(c) === wanted) &&
+    matchesReading(c, wanted) &&
     !(hideDead && c.t >= 0 && ACTS[c.t][3]) &&
     words.every(word => c.text.includes(word)));
   if (get('cited').open) showActs();
@@ -632,7 +676,13 @@ function render(reset) {
 }
 ['search', 'kind', 'scope', 'state', 'dead'].forEach(id => get(id).addEventListener('input', updateFilters));
 get('more').onclick = () => render(false);
-// A link to one candidate shows it whatever its state; the list otherwise opens on the unread ones.
+get('compare').onclick = () => {
+  get('state').value = 'different';
+  updateFilters();
+  get('state').focus();
+};
+// Prefer unread work until the last candidate is read. Direct links always show their candidate.
+if (!ALL.some(c => !c.r.length)) get('state').value = '';
 if (location.hash.startsWith('#F-')) { get('search').value = location.hash.slice(1); get('state').value = ''; }
 updateFilters();
 """
