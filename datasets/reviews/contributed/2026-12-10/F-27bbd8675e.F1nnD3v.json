@@ -1,0 +1,16 @@
+{
+ "finding": "F-27bbd8675e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 6.º da Lei n.º 8/2009 não tem números, mas refere «representantes das entidades referidas no número anterior que não disponham do estatuto de observador permanente». Esse estatuto é atribuído no artigo 5.º (observadores), pelo que «número anterior» é lapso por «artigo anterior». A Lei n.º 6/2012 alterou os artigos 4.º, 7.º, 8.º, 9.º, 10.º, 15.º, 18.º, 21.º e 22.º e republicou a lei com o artigo 6.º no mesmo texto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/8-2009-602018",
+  "https://diariodarepublica.pt/dr/detalhe/lei/6-2012-543065"
+ ]
+}

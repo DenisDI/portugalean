@@ -1,0 +1,17 @@
+{
+ "finding": "F-6674412f00",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 50.º, n.º 6, da Lei das Comunicações Eletrónicas, anexa à Lei n.º 16/2022, aplica à oferta de acesso por redes locais via rádio o artigo 14.º do Decreto-Lei n.º 7/2004 (simples transporte). O artigo 35.º, alínea a), da Lei n.º 12-A/2026 revogou os artigos 12.º a 19.º do Decreto-Lei n.º 7/2004, e o seu artigo 32.º deu ao artigo 11.º uma redação que remete para o Regulamento (UE) 2022/2065. A Lei n.º 12-A/2026 não diz para onde passam as remissões para os artigos revogados, por isso o artigo 50.º, n.º 6, aponta para uma norma que já não existe.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2026-1086140524"
+ ]
+}

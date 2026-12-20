@@ -1,0 +1,18 @@
+{
+ "finding": "F-0c241f360b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 28.º, n.º 2, do Estatuto da Madeira, no texto publicado em anexo à Lei n.º 130/99, remete para o n.º 4 do artigo 230.º da Constituição, que na redação da Lei Constitucional n.º 1/97 previa a substituição do Ministro da República pelo presidente da assembleia legislativa regional. O artigo 33.º, n.º 2, da Lei Constitucional n.º 1/2004 reescreveu o artigo 230.º em três números, e a substituição do Representante da República passou para o n.º 3. O artigo 45.º dessa lei constitucional manteve o regime antigo até à posse do Presidente da República seguinte e ao termo da IX Legislatura, e a lei não tem regra sobre as remissões para o artigo 230.º. A Lei n.º 12/2000 alterou o artigo 15.º do Estatuto, na numeração da Lei n.º 130/99, e deixou o artigo 28.º como estava.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/130-1999-434224",
+  "https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562",
+  "https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2000-303585"
+ ]
+}

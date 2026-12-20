@@ -1,0 +1,17 @@
+{
+ "finding": "F-fdce44ab21",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 241.º, n.º 1, do Código Contributivo, anexo à Lei n.º 110/2009, atenua a coima quando a obrigação do «n.º 1 do artigo 153.º» é cumprida nos 30 dias seguintes ao fim do prazo. O artigo 71.º, n.º 2, da Lei n.º 55-A/2010 revogou o artigo 153.º do Código. O texto consolidado do DRE mostra o artigo 153.º em vigor numa versão de 9 de janeiro de 2018, mas o Decreto-Lei n.º 2/2018, dessa data, adita o artigo 151.º-A e não menciona o artigo 153.º, pelo que esse estado é um erro da consolidação a reportar ao DRE. No texto publicado, a remissão aponta para um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/110-2009-490249",
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2018-114484243"
+ ]
+}

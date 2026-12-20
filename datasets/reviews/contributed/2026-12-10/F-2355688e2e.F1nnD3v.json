@@ -1,0 +1,18 @@
+{
+ "finding": "F-2355688e2e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 36.º, n.º 1, alínea b), do Decreto-Lei n.º 61/2012, na redação do Decreto-Lei n.º 27/2015 e na republicação anexa a este, manda comunicar os navios que saíram para o mar sem cumprir «os artigos 7.º ou 8.º do Decreto-Lei n.º 165/2003», sobre a entrega de resíduos gerados em navios e de resíduos da carga. O artigo 26.º do Decreto-Lei n.º 102/2020 revogou o Decreto-Lei n.º 165/2003, com entrada em vigor a 1 de julho de 2021 (artigo 27.º), e não diz para onde passam as remissões. A obrigação de entrega está agora no artigo 12.º desse decreto-lei, que pela definição do artigo 3.º, n.º 1, alínea u), abrange os resíduos da carga.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2012-553454",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2003-673632",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2020-150509334"
+ ]
+}

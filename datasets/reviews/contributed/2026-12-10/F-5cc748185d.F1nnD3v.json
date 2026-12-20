@@ -1,0 +1,19 @@
+{
+ "finding": "F-5cc748185d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, n.º 4, do Decreto-Lei n.º 152/2005, na redação do Decreto-Lei n.º 35/2008, manda aplicar os artigos 7.º e 9.º do Decreto-Lei n.º 119/2002 à fiscalização e ao processamento das contraordenações. O artigo 22.º, alínea a), do Decreto-Lei n.º 85/2014 revogou o Decreto-Lei n.º 119/2002, com exceção dos artigos 5.º, 5.º-A e 7.º-A, e a alínea b) revogou partes do Decreto-Lei n.º 152/2005 sem incluir o n.º 4 do artigo 11.º. O Decreto-Lei n.º 85/2014 não diz para onde passam as remissões, e o Decreto-Lei n.º 145/2017 alterou os artigos 5.º, 6.º e 7.º e o anexo I do Decreto-Lei n.º 152/2005, sem tocar no artigo 11.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2005-248263",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2008-247445",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2002-288443",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2014-25345968",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2017-114288884"
+ ]
+}

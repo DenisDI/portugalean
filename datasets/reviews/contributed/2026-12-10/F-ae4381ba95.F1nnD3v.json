@@ -1,0 +1,18 @@
+{
+ "finding": "F-ae4381ba95",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º, n.º 1, do Decreto-Lei n.º 57/2002 prorrogou por mais dois anos, a contar da sua entrada em vigor, o prazo do n.º 2 do artigo 49.º do Decreto-Lei n.º 168/97, na redação do Decreto-Lei n.º 139/99, para os estabelecimentos de restauração ou de bebidas existentes cumprirem os requisitos. O decreto-lei, publicado a 11 de março de 2002, entrou em vigor no dia seguinte (artigo 6.º), e a prorrogação terminou em março de 2004. O artigo 26.º, alínea a), do Decreto-Lei n.º 234/2007, publicado a 19 de junho de 2007 e em vigor 30 dias depois, revogou o Decreto-Lei n.º 168/97 mais de três anos após o fim desse prazo. A norma produziu o seu efeito antes da revogação do diploma citado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1997-156002",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-1999-531827",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279"
+ ]
+}

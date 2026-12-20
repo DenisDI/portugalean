@@ -1,0 +1,15 @@
+{
+ "finding": "F-456cc9a489",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 22.º do Código de Justiça Militar não tem números: é um corpo seguido de alíneas. Na alínea e), «não se compreendendo neste número os agentes do crime» refere-se à contagem de «10 ou mais militares» que presenciaram o crime. Não há remissão para um número do artigo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/100-2003-446475"
+ ]
+}
