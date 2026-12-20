@@ -1,0 +1,16 @@
+{
+ "finding": "F-74fad4ac89",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Na redação dada pelo artigo 3.º da Portaria n.º 83-A/2026/1, o artigo 16.º, n.º 1, alínea p), do regulamento anexo à Portaria n.º 176-B/2024/1 remete o cálculo da contribuição climática dos projetos para o n.º 6 do artigo 10.º. O artigo 10.º enumera as despesas não elegíveis em alíneas de a) a n), sem divisão em números.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2026-1054966771",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/176-b-2024-874082622"
+ ]
+}

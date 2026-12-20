@@ -1,0 +1,17 @@
+{
+ "finding": "F-08d99cc6b7",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 3.º, n.º 1, da Portaria n.º 178-B/2016 invoca o artigo 6.º, n.º 1, do Decreto-Lei n.º 138-A/2010 na redação dada pelo artigo 199.º da Lei n.º 7-A/2016. O artigo 305.º, alínea h), do Decreto-Lei n.º 15/2022 revogou o Decreto-Lei n.º 138-A/2010. Contudo, o artigo 306.º mantém a regulamentação compatível até à sua atualização e o artigo 201.º, n.º 1, volta a confiar à DGEG a determinação do número de beneficiários. A regra de envio dos dados pode assim continuar a aplicar-se apesar da referência antiga.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-7f220d0451",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 2.º, n.º 3, da Portaria n.º 352/2012 remete para a «alínea b) do número anterior» tanto no original como na republicação pela Portaria n.º 375/2025/1. O n.º 2 não tem alíneas, embora invoque as alíneas b) e c) do n.º 1. É a alínea b) do n.º 1 que fixa a distância entre farmácias, agora em 500 m.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/352-2012-191539",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/375-2025-944098802"
+ ]
+}

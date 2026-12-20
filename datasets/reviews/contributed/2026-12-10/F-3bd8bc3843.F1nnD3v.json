@@ -1,0 +1,19 @@
+{
+ "finding": "F-3bd8bc3843",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 14.º, n.º 1, da Portaria n.º 102-A/2021 remete para os deveres do empregador previstos no artigo 14.º-A, n.º 4, do Decreto-Lei n.º 46-A/2020. O artigo 2.º, n.º 1, alínea ll), do Decreto-Lei n.º 66-A/2022 revogou esse diploma, mas o artigo 5.º, n.º 2, preserva os efeitos futuros de factos ocorridos durante a sua vigência. Como o artigo 20.º, n.º 2, da portaria rege os pedidos até ao fim da execução dos processos, a remissão pode continuar a servir para verificar apoios já concedidos.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-c-2021-154202310",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2021-163158834",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

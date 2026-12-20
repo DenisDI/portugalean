@@ -1,0 +1,17 @@
+{
+ "finding": "F-729c2058cb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 18.º, n.º 1, do Decreto-Lei n.º 90/92 fez cessar as comissões de serviço dos dirigentes com a entrada em vigor do próprio diploma. O artigo 16.º da Lei n.º 108/91 identificava então os três conselhos em causa. A revogação deste artigo pelo artigo 5.º da Lei n.º 81/2017 ocorreu depois de a norma de cessação ter produzido o seu efeito.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1992-522994",
+  "https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430",
+  "https://diariodarepublica.pt/dr/detalhe/lei/81-2017-108021176"
+ ]
+}

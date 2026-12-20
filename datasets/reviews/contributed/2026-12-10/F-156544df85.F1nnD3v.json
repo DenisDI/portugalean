@@ -1,0 +1,17 @@
+{
+ "finding": "F-156544df85",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Na republicação do Estatuto da Carreira Docente anexa ao Decreto-Lei n.º 270/2009, o artigo 31.º, n.º 13, ainda remete para o n.º 7 do artigo 48.º, que o artigo 2.º do mesmo diploma renumerou como n.º 5. O artigo 2.º do Decreto-Lei n.º 75/2010 corrigiu a remissão para o n.º 5. O artigo 2.º do Decreto-Lei n.º 41/2012 substituiu essa passagem pela exigência de um plano de formação com observação de aulas.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2009-491219",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2010-335228",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2012-542994"
+ ]
+}

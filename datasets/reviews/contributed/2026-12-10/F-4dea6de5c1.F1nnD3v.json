@@ -1,0 +1,16 @@
+{
+ "finding": "F-4dea6de5c1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 134.º, n.º 1, do Estatuto dos Funcionários de Justiça atribui ao Orçamento do Estado os encargos com as remunerações e remete para os grupos de pessoal das alíneas b) a f) do artigo 2.º, a começar pelo pessoal de informática. O artigo 29.º, alínea a), do Decreto-Lei n.º 27/2025 revogou o artigo 2.º. As correspondências do artigo 28.º dizem respeito às carreiras e categorias de oficiais de justiça, grupo da alínea a), e deixam sem destino a remissão para a alínea b).",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2025-911648873"
+ ]
+}

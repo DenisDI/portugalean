@@ -1,0 +1,19 @@
+{
+ "finding": "F-d40542c3da",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 13.º do Estatuto do Centro de Estudos de História do Atlântico remetia para o artigo 69.º do Decreto-Lei n.º 124/99 quanto ao conselho científico. O Decreto Regulamentar Regional n.º 4/2015/M extinguiu o Centro por fusão e manteve a sua orgânica até à entrada em vigor da orgânica da Direção Regional da Cultura, nos termos dos artigos 21.º, n.º 2, alínea d), e 22.º, n.º 5. Esta entrou em vigor em 1 de dezembro de 2015, por força do artigo 12.º do Decreto Regulamentar Regional n.º 21/2015/M. A remissão já perdera efeito quando o artigo 4.º da Lei n.º 55/2025 revogou o antigo Estatuto da Carreira de Investigação Científica.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2001-348307",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996",
+  "https://files.diariodarepublica.pt/1s/2015/06/11700/0413304138.pdf",
+  "https://files.diariodarepublica.pt/1s/2015/11/23400/0963309635.pdf",
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977"
+ ]
+}

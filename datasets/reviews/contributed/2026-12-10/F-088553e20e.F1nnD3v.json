@@ -1,0 +1,20 @@
+{
+ "finding": "F-088553e20e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 3.º, alínea z), do Decreto-Lei n.º 10/2010 cita a definição de «resíduo perigoso» que constava da alínea cc) do artigo 3.º do Decreto-Lei n.º 178/2006 e passou à alínea ll) em 2011. O artigo 17.º, alínea a), do Decreto-Lei n.º 102-D/2020 revogou o diploma de 2006 com exceções que não abrangem o artigo 3.º. O artigo 16.º redireciona as remissões para o novo diploma e a legislação complementar. A definição encontra-se no artigo 3.º, n.º 1, alínea dd), do Regime Geral da Gestão de Resíduos, no anexo I.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2010-617112",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2016-75662181",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684"
+ ]
+}

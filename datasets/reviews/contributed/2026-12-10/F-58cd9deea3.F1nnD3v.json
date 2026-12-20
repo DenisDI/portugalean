@@ -1,0 +1,17 @@
+{
+ "finding": "F-58cd9deea3",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 124.º do Estatuto da Aposentação liga a redução da pensão à sanção disciplinar do artigo 118.º, n.º 1, alínea d). O artigo 54.º do Decreto-Lei n.º 503/99 reescreveu o artigo 118.º e o artigo 7.º, n.º 2, da Lei n.º 11/2014 revogou-o. Porém, o artigo 56.º, n.º 2, do Decreto-Lei n.º 503/99 preserva disposições anteriores do Estatuto para pensões extraordinárias. Na redação inicial do Estatuto, os artigos 55.º e 56.º, n.º 2, admitiam a redução de uma pensão equiparada à extraordinária mesmo havendo outro fundamento para a aposentação. A remissão pode, por isso, ainda ter aplicação a situações antigas.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2014-572144"
+ ]
+}

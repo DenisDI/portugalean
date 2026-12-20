@@ -1,0 +1,16 @@
+{
+ "finding": "F-a537d6b965",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 244.º, n.º 1, do Regulamento Geral das Capitanias invoca a alínea m) do artigo 11.º, que atribuía aos delegados marítimos a competência para conceder certas licenças. O artigo 23.º, n.º 1, do Decreto-Lei n.º 44/2002 revogou os artigos 10.º e 11.º, mas o n.º 2 mantém as disposições correspondentes compatíveis até à entrada em vigor da regulamentação prevista. Por força do artigo 20.º, n.º 3, os delegados passaram a exercer funções de adjunto do capitão do porto. Fica por esclarecer em que medida a ressalva transitória cobre estas licenças.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979"
+ ]
+}

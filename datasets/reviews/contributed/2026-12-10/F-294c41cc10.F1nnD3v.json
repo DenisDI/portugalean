@@ -1,0 +1,18 @@
+{
+ "finding": "F-294c41cc10",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 33.º, n.º 4, do regulamento anexo à Portaria n.º 261/95 invocava o artigo 32.º, n.º 2, do Decreto-Lei n.º 73/90 para o exercício de clínica privada no Hospital de Sobral Cid. Os artigos 2.º e 5.º da Portaria n.º 1580/2007 previram um regulamento interno para o novo centro hospitalar e extinguiram o hospital como pessoa coletiva. A extinção precedeu a revogação do artigo 32.º pelo artigo 36.º, alínea a), do Decreto-Lei n.º 177/2009. O artigo 42.º do próprio regulamento de 1995 também encaminha as remissões para os diplomas que venham a regular a matéria.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/261-1995-174131",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425",
+  "https://files.diariodarepublica.pt/1s/2007/12/23900/0888708888.pdf",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010"
+ ]
+}

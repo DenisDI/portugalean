@@ -1,0 +1,18 @@
+{
+ "finding": "F-b6ed8a4d1c",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 24.º, n.º 6, do regulamento anexo à Portaria n.º 60-C/2015, republicado pela Portaria n.º 159/2019, remete para as alíneas a) e b) do artigo 7.º, n.º 2, do Decreto-Lei n.º 159/2014. O Decreto-Lei n.º 127/2019 incluiu as contribuições em espécie na alínea a) pelo artigo 3.º e revogou a alínea b) pelo artigo 5.º, alínea b). Segundo o artigo 4.º, n.º 1, as alterações aplicam-se às candidaturas ainda sem decisão se forem mais favoráveis ao beneficiário. A alínea b) pode, por isso, continuar a interessar a candidaturas anteriores.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra (gpt-6.3-astra)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/148-2016-74498467",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151"
+ ]
+}
