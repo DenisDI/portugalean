@@ -1,0 +1,16 @@
+{
+ "finding": "F-ae34d6cdd7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 21.º, n.º 1, da Portaria n.º 272/2024/1 remete para os «objetivos do n.º 3 do artigo 2.º», mas o artigo 2.º é um parágrafo sem números. A Portaria n.º 426/2026/1, artigo 2.º, alterou os artigos 3.º, 9.º, 16.º, 21.º, 22.º, 24.º e 25.º; no artigo 21.º imprimiu o n.º 1 como «[...]» e mudou a alínea c), e deixou o artigo 2.º como estava. A versão consolidada do artigo 2.º continua a de 21/10/2024.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/272-2024-891867282",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131"
+ ]
+}

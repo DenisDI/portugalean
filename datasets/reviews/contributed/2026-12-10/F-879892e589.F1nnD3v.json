@@ -1,0 +1,19 @@
+{
+ "finding": "F-879892e589",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 38.º, n.º 1, da Lei do Orçamento do Estado para 2014 (Lei n.º 83-C/2013) aplica às licenças extraordinárias vigentes as percentagens dos n.os 5 e 12 do artigo 32.º da Lei n.º 53/2006. Esse artigo 32.º tinha sido revogado pela Lei n.º 64-B/2011 (artigo 38.º, n.º 3), cujo n.º 6 manteve o seu regime para as licenças já concedidas, e a Lei n.º 80/2013 (artigos 45.º, alínea a), e 47.º, n.º 6) fez o mesmo ao revogar a Lei n.º 53/2006. A remissão é intencional, para um regime mantido por norma transitória, numa lei orçamental para 2014. A Lei n.º 35/2014 (artigo 13.º, n.º 2) retomou a regra, e a Lei n.º 25/2017 deu 60 dias para a opção de saída destes trabalhadores (artigo 10.º) e revogou aquele artigo 13.º no fim desse prazo (artigos 12.º, alínea c), e 13.º, n.º 1).",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
+  "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720"
+ ]
+}

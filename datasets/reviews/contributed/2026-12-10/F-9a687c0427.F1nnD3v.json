@@ -1,0 +1,18 @@
+{
+ "finding": "F-9a687c0427",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º, n.º 3, do DLR 59/2006/A refere o «seguro referido na alínea g) do número anterior», mas o n.º 2 não tem alíneas; o seguro está na alínea g) do n.º 1. A Declaração de Rectificação n.º 15/2007 corrige os anexos IV e V. O DLR 22/2020/A (artigo 84.º-B) alterou os artigos 4.º, 12.º, 14.º, 22.º e 24.º e substituiu os anexos II e III, e o DLR 2/2024/A alterou os artigos 4.º, 14.º e 35.º e o anexo III, pelo que o artigo 18.º mantém a redação de 2006.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/59-2006-552336",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2007-517983",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2020-140210524",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2024-869798290"
+ ]
+}

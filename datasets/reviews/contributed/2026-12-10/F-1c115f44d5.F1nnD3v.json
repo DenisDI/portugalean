@@ -1,0 +1,17 @@
+{
+ "finding": "F-1c115f44d5",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 314-A/2018, na redação da Portaria n.º 326-A/2018, define os países de referência «a considerar em 2019» (artigo 1.º, n.º 1) para efeitos dos n.os 1 e 5 do artigo 10.º do DL 97/2015. É uma portaria anual, cujos efeitos se esgotaram em 2019. Além disso, o DL 118/2026 revogou o DL 97/2015, salvo o artigo 38.º (artigo 61.º), e o seu artigo 62.º faz valer as referências ao diploma revogado para as disposições correspondentes do novo decreto-lei.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/314-a-2018-117327595",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/326-a-2018-117418432",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780"
+ ]
+}

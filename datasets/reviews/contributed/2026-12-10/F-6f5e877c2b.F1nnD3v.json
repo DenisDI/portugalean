@@ -1,0 +1,17 @@
+{
+ "finding": "F-6f5e877c2b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 35.º do regulamento anexo à Portaria n.º 57/2015, aditado pela Portaria n.º 24-B/2016, afasta «no ano de 2016» os n.os 5, 6 e 7 do artigo 15.º. É uma regra para o ano de 2016, que se esgotou nesse ano. A Portaria n.º 321/2016, artigo 5.º, revogou depois esses números com efeitos a 1/1/2017 (artigo 6.º), e a republicação feita pela Portaria n.º 35/2018 mostra-os revogados e já não traz o artigo 35.º. A remissão perdeu o objeto depois de cumprir a sua função, por isso não é defeito.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/24-b-2016-73576686",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/321-2016-105371773",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/35-2018-114561768"
+ ]
+}

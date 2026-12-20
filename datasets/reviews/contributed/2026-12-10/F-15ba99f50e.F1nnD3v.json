@@ -1,0 +1,19 @@
+{
+ "finding": "F-15ba99f50e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 31.º, n.º 1, alínea d), do DL 9/2017 manda conservar os dados «com respeito pelo estipulado nos artigos 14.º e 15.º da Lei da Proteção de Dados Pessoais», aprovada pela Lei n.º 67/98. A Lei n.º 58/2019, artigo 66.º, n.º 1, revogou a Lei n.º 67/98 sem norma que encaminhe as referências; o artigo 67.º, n.º 3, da Lei n.º 59/2019 encaminha-as para essa lei quando digam respeito a tratamentos das autoridades competentes em matéria penal, o que não é o caso dos operadores económicos de explosivos. O DL 41/2018 (artigo 20.º) alterou os artigos 3.º, 18.º e 25.º do DL 9/2017 e a Declaração de Retificação n.º 7/2017 corrigiu o artigo 59.º, pelo que o artigo 31.º mantém a redação original.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2017-105711868",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2017-106579660"
+ ]
+}

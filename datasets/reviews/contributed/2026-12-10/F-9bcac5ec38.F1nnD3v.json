@@ -1,0 +1,19 @@
+{
+ "finding": "F-9bcac5ec38",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 9.º, n.º 7, alínea d), do DL 73/90 remete para o «artigo 32.º deste diploma», e o DL 412/99, que deu ao artigo 9.º a redação depois repristinada, imprimiu o n.º 7 como «...». O DL 177/2009, artigo 36.º, alínea a), revogou o DL 73/90, incluindo os artigos 9.º e 32.º, salvo partes dos artigos 24.º e 31.º; o DL 93/2011, artigo 1.º, repôs o artigo 9.º e os n.os 3 e 4 do artigo 11.º para os médicos de medicina geral e familiar com contrato de trabalho em funções públicas nos centros de saúde (artigo 2.º), mas não o artigo 32.º. O DL 266-D/2012, artigo 7.º, n.º 1, alínea d), revogou o DL 93/2011 com efeitos a 1/1/2013 (artigo 8.º), e o seu artigo 5.º, n.º 2, alínea d), deixa o regime de incompatibilidades dos médicos já providos na carreira fora das regras novas. Não é claro se o artigo 9.º ainda se aplica, nem a quem, e por isso se a remissão para o artigo 32.º revogado tem efeito.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2011-669540",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430"
+ ]
+}

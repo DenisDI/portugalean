@@ -1,0 +1,19 @@
+{
+ "finding": "F-156986ba82",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 137.º, n.º 3, da Lei das Comunicações Eletrónicas (anexo à Lei n.º 16/2022) refere a «alínea d) no número anterior», mas o n.º 2 não tem alíneas; a alínea d) está no n.º 1. A Declaração de Retificação n.º 25/2022 corrige o n.º 3 do artigo 10.º da lei e o n.º 5 do artigo 138.º e deixa o artigo 137.º intacto. As alterações seguintes (DL 114/2024, DL 125/2025 e DL 5/2026) mudaram os artigos 13.º, 27.º, 167.º, 167.º-A e 171.º, revogaram os artigos 59.º a 65.º e parte do 178.º e não mencionam o artigo 137.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2022-202127496",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2024-900840740",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2026-1006464119"
+ ]
+}

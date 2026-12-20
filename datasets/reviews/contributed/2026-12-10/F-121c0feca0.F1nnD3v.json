@@ -1,0 +1,16 @@
+{
+ "finding": "F-121c0feca0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No anexo IV da Lei n.º 27-A/2020, o artigo 4.º, n.º 1, começa por «O benefício fiscal previsto no número anterior», mas é o primeiro número do artigo; o benefício está no artigo 3.º. O regime cobre aquisições até 31/12/2020, mas as condições duram três anos e o reporte de prejuízos dura mais, por isso a norma ainda produz efeitos. A Lei n.º 73-A/2025 revogou o regime do adicional de solidariedade sobre o setor bancário, aprovado pelo artigo 18.º da Lei n.º 27-A/2020, e não tocou no anexo IV.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096"
+ ]
+}

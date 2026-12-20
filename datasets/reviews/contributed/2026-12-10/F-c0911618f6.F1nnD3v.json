@@ -1,0 +1,16 @@
+{
+ "finding": "F-c0911618f6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 420.º, n.º 6, do Código das Sociedades Comerciais, na redação do DL 185/2009, remete para a alínea c) do n.º 1 do artigo 245.º do Código dos Valores Mobiliários. A Lei n.º 99-A/2021, artigo 21.º, alínea g), revogou as secções III e III-A do capítulo II do título IV do CVM, onde estava o artigo 245.º, com entrada em vigor no trigésimo dia após a publicação de 31/12/2021 (artigo 22.º, n.º 1), e o seu artigo 16.º aditou o artigo 29.º-G com conteúdo equivalente, sem norma que encaminhe as remissões. O regime transitório do artigo 19.º, n.º 1, vigorou até 31/12/2022, e o artigo 420.º do CSC mantém a redação de 2009.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

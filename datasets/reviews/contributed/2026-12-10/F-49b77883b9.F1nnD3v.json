@@ -1,0 +1,16 @@
+{
+ "finding": "F-49b77883b9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, alínea a), subalínea iii), da Portaria n.º 340/2012, na redação e republicação da Portaria n.º 126/2017, remete para o n.º 3 do artigo 6.º e o n.º 3 do artigo 7.º da Portaria n.º 224/2015. A Portaria n.º 286-B/2026/1, artigo 3.º, revoga todo o artigo 7.º da Portaria n.º 224/2015, além da alínea c) do n.º 3 do artigo 6.º, do n.º 2 do artigo 15.º e do n.º 4 do artigo 17.º, sem regra transitória nem remissão, com entrada em vigor a 4/7/2026. O n.º 3 do artigo 6.º subsiste, mas a remissão para o n.º 3 do artigo 7.º ficou sem alvo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/126-2017-106667546",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/286-b-2026-1144096118"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "finding": "F-f46ab2abb5",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 13.º, n.º 1, do regulamento do PROF de Entre Douro e Minho (anexo A da Portaria n.º 58/2019) remete para o artigo 6.º do DL 124/2006, que na redação da Lei n.º 76/2017 tratava das zonas críticas a planear nos PROF. O DL 82/2021, artigo 80.º, alínea c), revogou o DL 124/2006, sem prejuízo dos n.os 3 e 4 do artigo 79.º, que não abrangem o artigo 6.º. O n.º 8 do artigo 79.º diz que as referências a «zonas críticas», constantes do DL 124/2006, se consideram feitas para as APPS; pode ler-se como valendo também para referências noutros atos, como esta, ou apenas para o texto do próprio DL 124/2006, e as APPS são delimitadas por outro critério (perigosidade alta e muito alta). O n.º 8 manteve-se nas alterações ao artigo 79.º até ao DL 86/2026, e as alterações à portaria (Declaração de Retificação n.º 14/2019 e Portaria n.º 18/2022) não tocam no artigo 13.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/58-2019-119386291",
+  "https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/18-2022-177160279",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/14-2019-122086332",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2026-1085738182"
+ ]
+}

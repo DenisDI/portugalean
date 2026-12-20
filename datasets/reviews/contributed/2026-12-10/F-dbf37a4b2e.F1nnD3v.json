@@ -1,0 +1,19 @@
+{
+ "finding": "F-dbf37a4b2e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 17.º, n.º 5, do DL 129/2012 remete para as «alíneas g) e h) do número anterior», mas o n.º 4 não tem alíneas; as alíneas g) e h) estão no n.º 3. A mesma redação foi republicada no anexo II do DL 66/2015. A Lei n.º 114/2017 (artigo 314.º, sobre o artigo 13.º), o DL 51/2023 (artigos 2.º, 3.º, 7.º e 8.º e aditamento do 8.º-A) e o DL 127/2023 (artigos 1.º e 8.º-A) alteraram outros artigos e deixaram o artigo 17.º como estava.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2012-178510",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2023-215085998",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2023-835674292",
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586"
+ ]
+}
