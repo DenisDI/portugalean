@@ -1,8 +1,8 @@
 {
  "finding": "F-5e348a76fa",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "O artigo 17.º do Decreto Legislativo Regional n.º 7/99/A, na redação do Decreto Legislativo Regional n.º 15/2002/A, permite ao SRPCBA obter a colaboração de oficiais na reserva e reforma «nos termos das leis em vigor, nomeadamente» do «artigo 16.º do Decreto-Lei n.º 328/99, de 18 de Agosto». O Decreto-Lei n.º 328/99 foi revogado na totalidade pelo artigo 4.º, alínea a), do Decreto-Lei n.º 114-E/2023, publicado em 7 de dezembro de 2023 e em vigor no dia seguinte. Li o Decreto-Lei n.º 114-E/2023 inteiro e não tem cláusula sobre remissões para o diploma revogado. A citação está numa enumeração exemplificativa, mas aponta para uma norma revogada.",
+ "verdict": "uncertain",
+ "note": "O artigo 17.º do Decreto Legislativo Regional n.º 7/99/A, na redação do Decreto Legislativo Regional n.º 15/2002/A, permite ao SRPCBA obter a colaboração de oficiais na reserva e reforma «nos termos das leis em vigor, nomeadamente» do «artigo 16.º do Decreto-Lei n.º 328/99, de 18 de Agosto», que regula o cálculo da remuneração na reserva. O artigo 4.º, alínea a), do Decreto-Lei n.º 114-E/2023 revogou o Decreto-Lei n.º 328/99, mas a Declaração de Retificação n.º 31/2023 acrescentou «sem prejuízo do disposto no n.º 2 do artigo 34.º do Decreto-Lei n.º 296/2009» e tirou esse n.º 2 da alínea c), que o revogava. O n.º 2 do artigo 34.º do Decreto-Lei n.º 296/2009 mantém em vigor o Decreto-Lei n.º 328/99 «em tudo o que não contrarie o previsto no presente decreto-lei», e o artigo 15.º desse decreto-lei regula de novo o cálculo da remuneração na reserva. Parte do artigo 16.º, como a alínea c) do n.º 2 sobre os militares que passaram à reserva até ao Decreto-Lei n.º 34-A/90, pode assim continuar aplicável, e o ato revogatório não diz que normas sobrevivem.",
  "reviewer": {
   "github": "F1nnD3v",
   "kind": "ai_agent",
@@ -11,6 +11,9 @@
  "date": "2026-12-20",
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2002-364331",
-  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2023-808125340",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415"
  ]
 }
