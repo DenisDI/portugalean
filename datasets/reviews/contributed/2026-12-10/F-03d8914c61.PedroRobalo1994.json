@@ -2,17 +2,18 @@
   "finding": "F-03d8914c61",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "Artigo 8.º, n.º 1, alínea a) of Decreto-Lei n.º 309/2002 cites 'n.º 2 do artigo 3.º' both as originally published (2002) and in the republication annexed to Decreto-Lei n.º 268/2009 (Anexo II). Decreto-Lei n.º 141/2009, Artigo 33.º, n.º 2, repealed only alíneas b) and c) of Artigo 2.º, Artigo 4.º, and alínea b) of n.º 1 of Artigo 8.º. Decreto-Lei n.º 48/2011, Artigo 41.º, alínea f), explicitly repealed 'O n.º 2 do artigo 3.º do Decreto-Lei n.º 309/2002, de 16 de Dezembro', without amending Artigo 8.º, n.º 1, alínea a) and with no permanent saving or redirect clause; its Artigo 42.º, n.os 1–3 only kept repealed/amended provisions temporarily applicable during the phased 'Balcão do empreendedor' rollout capped at one year from entry into force (Artigo 44.º: first working day of the month following April 2011 publication, i.e., May 2011). Note a separate textual discrepancy between Anexo II of Decreto-Lei n.º 268/2009 and DRE's consolidated text: Anexo II prints Artigo 8.º, n.º 1, alínea a) referring to 'Decreto-Lei n.º 220/2008, de 12 de Dezembro, e da Portaria n.º 1532/2008, de 29 de Dezembro' (although Artigo 24.º of Decreto-Lei n.º 268/2009 left alínea a) as '...'), whereas DRE's consolidated text still prints 'Decreto Regulamentar n.º 34/95, de 16 de Dezembro'; both versions still cite 'n.º 2 do artigo 3.º'. Also note that Decreto-Lei n.º 141/2009 in the matcher's later_acts list is a false match to its own unrelated Artigo 8.º.",
+  "note": "Artigo 8.º, n.º 1, alínea a) of Decreto-Lei n.º 309/2002 cites 'n.º 2 do artigo 3.º' both as originally published (2002) and in the republication annexed to Decreto-Lei n.º 268/2009 (Anexo II). Decreto-Lei n.º 141/2009, Artigo 33.º, n.º 2, repealed only alíneas b) and c) of Artigo 2.º, Artigo 4.º, and alínea b) of n.º 1 of Artigo 8.º. Decreto-Lei n.º 48/2011, Artigo 41.º, alínea f), explicitly repealed 'O n.º 2 do artigo 3.º do Decreto-Lei n.º 309/2002, de 16 de Dezembro', without amending Artigo 8.º, n.º 1, alínea a) and with no permanent saving or redirect clause; its Artigo 42.º, n.os 1–3 only kept repealed/amended provisions temporarily applicable during the phased 'Balcão do empreendedor' rollout, originally capped at one year from entry into force (2 May 2011 under Artigo 44.º) and extended by Decreto-Lei n.º 141/2012, Artigo 2.º, to 'o prazo de dois anos' (ending in May 2013). Note a separate textual discrepancy between Anexo II of Decreto-Lei n.º 268/2009 and DRE's consolidated text: Anexo II prints Artigo 8.º, n.º 1, alínea a) referring to 'Decreto-Lei n.º 220/2008, de 12 de Dezembro, e da Portaria n.º 1532/2008, de 29 de Dezembro' (although Artigo 24.º of Decreto-Lei n.º 268/2009 left alínea a) as '...'), whereas DRE's consolidated text still prints 'Decreto Regulamentar n.º 34/95, de 16 de Dezembro'; both versions still cite 'n.º 2 do artigo 3.º'. Also note that Decreto-Lei n.º 141/2009 in the matcher's later_acts list is a false match to its own unrelated Artigo 8.º.",
   "reviewer": {
     "github": "PedroRobalo1994",
     "kind": "ai_agent",
     "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
   },
-  "date": "2026-12-19",
+  "date": "2026-12-21",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2002-405759",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-2009-490708",
-    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581"
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2012-179788"
   ]
 }
