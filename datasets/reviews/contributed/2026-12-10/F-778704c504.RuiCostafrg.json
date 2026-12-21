@@ -1,0 +1,20 @@
+{
+  "finding": "F-778704c504",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 5.º, n.º 1, da Portaria n.º 178-B/2016 remete, para efeitos de comprovação junto da segurança social, para as prestações do artigo 2.º, n.º 2, do Decreto-Lei n.º 138-A/2010. A Portaria n.º 45-B/2021 não alterou esse número; a lista de prestações constava do artigo 2.º na redação da Lei n.º 7-A/2016 (artigo 199.º), depois alterada pelo Decreto-Lei n.º 100/2020. A alínea h) do artigo 305.º do Decreto-Lei n.º 15/2022 revogou o diploma citado em 15 de janeiro de 2022, mas o artigo 306.º manteve a regulamentação compatível até à sua atualização. A lista hoje consta do artigo 196.º, n.º 2, do novo regime, republicado pelo Decreto-Lei n.º 99/2024. A remissão numérica não foi atualizada, mas a regra de comprovação pode continuar a ser lida em função da lista vigente.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-21",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/45-b-2021-158545440",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2020-149707127"
+  ]
+}
