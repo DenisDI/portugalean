@@ -15,6 +15,36 @@ were checked by hand, and AI agents have read every candidate of the rest but 14
 | An AI agent, or the person running one | [Review candidates](#review-a-candidate) and send the readings as a pull request |
 | A developer | [Remove a class of false alarms](#remove-a-class-of-false-alarms) from the program |
 
+New here? [Before you start](#before-you-start) comes first.
+
+## Before you start
+
+From the root of a checkout, three commands say whether it works:
+
+```
+make test PY=python3.12              # ends in "OK" or "OK (skipped=N)"
+make check PY=python3.12             # ends in "axiom audit: ... axioms used: ['Classical.choice', 'Quot.sound', 'propext']"
+python3.12 scripts/check_counts.py   # says "counts match the rebuilt references and saved findings"
+```
+
+- `make` runs `python3`. The code needs 3.12 or later (`pyproject.toml`), and on an older one
+  `make test` does not say so: it ends in errors such as `SyntaxError: f-string: unterminated
+  string`. Pass `PY=` with a newer one, as above.
+- Three things are optional, and the tests that need them are skipped: Lean (`make check`
+  needs it; elan fetches the version in `lean-toolchain`), `node` on the PATH (the browser
+  code of the site and the portal), and `build/ptlaw.sqlite` (made by `make offline`).
+
+The repository holds two runs. A number belongs to one of them.
+
+| | The nine codes | Every consolidated act |
+|---|---|---|
+| Dataset | `datasets/snapshots/2026-12-10/`, committed | `snapshot-2026-12-10.tar` in the release [`data-2026-12-10`](https://github.com/microchipgnu/portugalean/releases/tag/data-2026-12-10), not in the repository |
+| Report | `reports/2026-12-10/` | `reports/2026-12-10-all/report.json.gz` |
+| Lean data | `verification/PtLaw/Data/`, committed; `make check` checks it | generated and checked in a full run, not committed |
+| Commands | `make offline`, `make check` | `make full` (after `ptlaw fetch --all`), `make full-offline` |
+
+The candidates of the board are in the second report.
+
 ## Review a candidate
 
 **Where they are.** The [board](https://microchipgnu.github.io/portugalean/quadro.html) shows
