@@ -1,0 +1,20 @@
+{
+  "finding": "F-57bb9666cc",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 22.º, n.º 1, da Lei n.º 108/2017 remete para as regras das redes de faixas de gestão de combustível dos artigos 13.º e seguintes do Decreto-Lei n.º 124/2006, tal como republicado pela Lei n.º 76/2017. O artigo 80.º, alínea c), do Decreto-Lei n.º 82/2021 revogou esse diploma a partir de 1 de janeiro de 2022 (artigo 81.º, n.º 1), mas o artigo 79.º, n.º 4, conserva a aplicação das disposições sobre deveres da rede secundária e respetivas contraordenações enquanto os planos municipais de defesa da floresta contra incêndios se mantiverem em vigor; os n.os 1 e 2, na redação do Decreto-Lei n.º 86/2026, prolongam os prazos até 31 de dezembro de 2026. A ressalva não conserva toda a remissão, mas impede lê-la como integralmente sem efeito à data do snapshot.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-21",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/108-2017-114233329",
+    "https://diariodarepublica.pt/dr/detalhe/lei/13-2018-114834165",
+    "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583",
+    "https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2026-1085738182"
+  ]
+}
