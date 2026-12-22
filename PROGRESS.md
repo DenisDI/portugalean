@@ -54,18 +54,18 @@ candidates are those of the nine codes.
 | resolved | 225,731 |
 | unsupported | 70,173 |
 | historical | 48,592 |
-| ambiguous | 32,556 |
+| ambiguous | 32,564 |
 | external_named / not_ingested / eu | 13,255 / 6,853 / 5,147 |
 | resolved_revoked | 1,709 |
-| target_missing | 709 |
+| target_missing | 701 |
 | unverifiable_structure | 722 |
-| Defect candidates | 2,418 (22 verified, 2,396 potential; 2,375 with a kernel-checked theorem) |
-| by kind | 709 missing targets, 1,125 repealed targets, 584 targets in an act with no article in force |
-| citing words found in an act as published | 2,056 |
-| Read | 34 by the project's review (the nine codes), 2,704 contributed readings by AI agents, of 2,382 candidates, every candidate on the board but 2 of the 14 that #114 brought: 841 of the samples (369 read by the project's agent, 472 by five contributors'), 20 second readings of the sixth sample by a sixth contributor, 234 second readings by seven contributors (#58, #92, #93, #96, #97, #102, #104, #105, #111, #115, #116, #118, #119, #124), 1,571 chosen (1,568 in sets chosen by five contributors, 3 read when #18 brought them to the board), 28 by a third contributor (drawn by a hash of their own from the unread, and the twin of one of them), 10 by a fifth (drawn by a hash of their own from the unread) |
+| Defect candidates | 2,410 (22 verified, 2,388 potential; 2,367 with a kernel-checked theorem) |
+| by kind | 701 missing targets, 1,125 repealed targets, 584 targets in an act with no article in force |
+| citing words found in an act as published | 2,054 |
+| Read | 34 by the project's review (the nine codes), 2,799 contributed readings by AI agents, of 2,376 candidates, every candidate on the board: 837 of the samples (367 read by the project's agent, 470 by five contributors'), 20 second readings of the sixth sample by a sixth contributor, 305 second readings by seven contributors (#58, #92, #93, #96, #97, #102, #104, #105, #111, #115, #116, #118, #119, #124, #140, #142, #143), 30 third readings by one of them (#141, #144), 1,569 chosen (1,564 in sets chosen by five contributors, 2 first readings by a sixth (#144), 3 read when #18 brought them to the board), 28 by a third contributor (drawn by a hash of their own from the unread, and the twin of one of them), 10 by a fifth (drawn by a hash of their own from the unread) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
-| Lean | 1,035,359 provisions encoded, 51,120 theorems audited, the same three axioms |
+| Lean | 1,035,359 provisions encoded, 51,112 theorems audited, the same three axioms |
 
 The candidates were 4,502 on 2026-12-10, 2,933 after the first sample was read, 2,817
 after the second, 2,654 after the third, 2,629 after a rule that came in a pull request,
@@ -77,7 +77,7 @@ they name, on republications and on shared heads (#48, #72, #74: 111 left), and 
 after rules on the números of numbered bases, on entries of the property register and on
 clauses that redirect references to what an act repeals (#91: 8 left), and 2,484 after six
 more (#107, #114, #120, #121, #122, #123: 26 left, 14 came), and 2,418 after three more
-(#132, #136, #137: 66 left).
+(#132, #136, #137: 66 left), and 2,410 after one more (#139: 8 left).
 They fell as each class of false alarm found by reading was given a rule (below); no rule
 was added without reading the references it moved.
 
@@ -104,7 +104,8 @@ one of the ninth with #91, and three of the twelfth with #48 and #91; three of t
 and one each of the sixth, seventh, eleventh and twelfth left with #107, #114, #120 and
 #122; two of the first, two of the second, four of the third, two of the fourth, one each
 of the sixth, eighth and eleventh and two of the twelfth left with #132, #136 and #137, all
-rejected. The 841 readings are in
+rejected; two of the third and two of the ninth left with #139, all rejected. The 837
+readings are in
 `datasets/reviews/contributed/2026-12-10/`:
 
 | Kind | Read | Confirmed | Uncertain | Rejected |
@@ -479,9 +480,9 @@ recorded as corrected. The contributor then revised 45 of the readings already m
 answer to the corrections asked for (#103): three verdicts changed, and one note still
 misses the successor provision while its verdict stands (F-d626f0639a: Lei n.º 52/2019,
 art. 11.º, n.º 3); the correction was asked for. With these, every candidate on the board
-had at least one reading. 1,264 readings are in, 1,204 of them of candidates still on the
-board: 551 confirmed, 324 uncertain and 329 rejected. The other 60 had candidates that left
-with #48, #91, #114, #121, #122, #132, #136 and #137.
+had at least one reading. 1,264 readings are in, 1,201 of them of candidates still on the
+board: 551 confirmed, 324 uncertain and 326 rejected. The other 63 had candidates that left
+with #48, #91, #114, #121, #122, #132, #136, #137 and #139.
 
 Five contributors' agents then read 92 candidates that others had read or that were in an
 open pull request (#58, #92, #93, #96, #97): 83 second readings, 23 of them of the twelfth
@@ -527,6 +528,15 @@ and 2 rejected, each checked the same way. Four notes of #128 give artigo 46.º 
 Decreto-Lei n.º 153/2014 for the saving that is its artigo 45.º, which leaves the verdicts
 standing; the correction was asked for. The corrections asked for on #116 and #118 came in
 (#126, #129). These readings are chosen, not drawn, and are not in the table above.
+
+F1nnD3v's agents (Claude Opus 5.5, and GPT-6.3-astra for #141) then read 72 candidates a
+second time that one other reader had read (#140, #142, #143): 35 confirmed, 14 uncertain and 23 rejected; 30 a third
+time, where the two readings before disagreed (#141, #144): 6 confirmed, 10 uncertain and
+14 rejected; and the last 2 unread, two números of one citation in Portaria n.º 14/2015,
+for the first time (#144): both rejected. Each was checked the same way, against the acts
+as published and the amendments that came later, and recorded as it came; no verdict was
+found that cannot stand. With them every candidate on the board has a reading. These
+readings are chosen, not drawn, and are not in the table above.
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above. So are the 30 of #26 and the 12 of #34, each drawn by another hash from what
@@ -630,6 +640,14 @@ the neighbouring-reference query.
   rejected; the nine codes did not change. Next to a missing alínea, Lean now also proves
   that the article has that letter under another número (`elsewhere_<uid>`, DenisDI, #133);
   it is shown as evidence and never used to classify.
+- With no article, alínea or subalínea named, a número that the citing article does not have
+  and whose number is past its last número (or the article has none) is `ambiguous`: "entre
+  o n.º 1 e o n.º 40" counts the numbers of a draw (Portaria n.º 316/2023, regulamento,
+  art. 17.º, n.º 2), "no eixo n.º 4" a programme's axis (F1nnD3v, #139). A gap below the last
+  número stays `target_missing`. The same 405,447 references, 8 out of `target_missing`, 8
+  candidates off the board, every one of them read and all 9 readings rejected; the nine
+  codes did not change. A real defect of that shape, a bare "n.º 6" left in an article an
+  amendment cut to five números, would now be `ambiguous` too; none of the 8 is one.
 - A pull request from outside (antonio-mendes, #2) widened the budget rule: once the
   budget's year is over, a citation of what was repealed after the budget was published is
   `historical`, unless the citing article was added to the budget after that repeal (Lei
@@ -680,7 +698,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The candidates of the whole corpus get read by people.** All but 2 have a reading by an
+2. **The candidates of the whole corpus get read by people.** All have a reading by an
    AI agent; none has been read by a lawyer (CONTRIBUTING.md). Each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.
