@@ -30,7 +30,7 @@ from ptlaw.analysis import model as M
 from ptlaw.corpus import BY_SLUG, CORPUS, NUMBERING_SINCE
 from ptlaw.db import connect
 from ptlaw.parsers.references import (
-    _ACT, _ACT_SUFFIX, _MONTHS, _UNREAD_SUFFIX, ACT_TYPES, LEVELS, Citation, Token, _act_info, build_citations,
+    _ACT, _ACT_SUFFIX, _MONTHS, _ORDINAL_NUMBER, _UNREAD_SUFFIX, ACT_TYPES, LEVELS, Citation, Token, _act_info, build_citations,
     complete_article_numbers, fold, known_names_pattern, name_at, tokenize,
 )
 
@@ -988,6 +988,18 @@ def resolve_citation(ctx: ArticleContext, index: int) -> list[tuple[Target, bool
                 and citation.numero and citation.artigo is None and citation.inst is None
                 and _OF_BASE.match(ctx.text, citation.end)):
             target = Target(M.AMBIGUOUS, "explicit", note="the número belongs to a numbered base, whose provisions are not indexed")
+        # With no article named, a número is looked for in the citing article. Two printed
+        # forms say it may not be one of its números. A list closed by parentheses names items:
+        # "substâncias identificadas com os n.os 2), 5), 15), 20), 22), 23) e 28)" (Decreto-Lei
+        # n.º 103/2010, art. 4.º, n.º 2) are rows of a table in an annex, and a hit in the
+        # citing article is a coincidence, as with a base. An ordinal, "referidos no n.º 4.º"
+        # (Portaria n.º 334/84, n.º 9.º), is a point of an act divided into números; but older
+        # acts print their own números so ("As atribuïções dos n.os 1.º, 3.º e 4.º", Código
+        # Administrativo, art. 25.º), so only a miss is in doubt. Historical readings stay.
+        if (target.status in (M.RESOLVED, M.TARGET_MISSING, M.RESOLVED_REVOKED, M.RESOLVED_SUSPENDED)
+                and target.method == "same_article" and citation.numero and citation.numero.kind == "numero"
+                and (form := _not_a_numero_of_the_article(ctx, citation.numero, target))):
+            target = Target(M.AMBIGUOUS, "explicit", ref_type="relative", note=form)
         if target.status == M.RESOLVED_REVOKED:
             cited = ctx.corpus.prov[target.target_id]
             clause = ctx.corpus.redirected.get(cited["article_id"] or cited["id"])
@@ -1051,6 +1063,25 @@ def _check_annex_reference(ctx: ArticleContext, citation: Citation, combo: dict,
     target.status, target.body, target.target_id, target.alinea = M.RESOLVED, 0, address, alinea
     target.confidence = "medium"
     target.note = f"'{target.instrument_text}' in the annex refers to the decree-law, which has the cited provision"
+
+
+def _not_a_numero_of_the_article(ctx: ArticleContext, numero: Token, target: Target) -> str:
+    """Why a número with no article named may not be one of the citing article, by how it is printed."""
+    if not numero.items:
+        return ""
+    # The número itself is absent, not an alínea of a número that is there. The tokenizer
+    # keeps a list all ordinal or all cardinal.
+    absent = target.status == M.TARGET_MISSING and target.numero is not None and f"{ctx.article['id']}/n-{target.numero}" not in ctx.corpus.prov
+    if absent and _ORDINAL_NUMBER.match(ctx.text, numero.items[0].start):
+        return "número printed as an ordinal, no article named and no such número in the citing article: a point of an act divided into números, or an article"
+    # Two or more, each closed by its own parenthesis, so that "(cf. n.º 3)" is not taken for
+    # one; and not in an article whose números are printed "1) 2) 3)" (Código do IVA, artigo
+    # 9.º), where "n.os 27) e 28)" are its own.
+    if len(numero.items) > 1 and all(item.paren for item in numero.items):
+        first = ctx.corpus.prov.get(f"{ctx.article['id']}/n-1")
+        if first is None or not re.match(r"\s*1\)", first["text"] or ""):
+            return "números printed as items of a list, each closed by a parenthesis, and no article named"
+    return ""
 
 
 def _amending_clause(ctx: ArticleContext, citation: Citation, unit: Unit | None) -> bool:

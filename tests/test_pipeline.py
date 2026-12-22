@@ -122,6 +122,65 @@ class Pipeline(unittest.TestCase):
         for text in ("No n.º 2.", "No n.º 2 do presente Código."):
             self.assertEqual(targets(text)[0].target_id, f"{CT}#b1/art-285/n-2", text)
 
+    def test_numero_printed_as_an_ordinal_or_as_list_items_with_no_article(self):
+        # With no article named, the número is looked for in the citing article. CT art. 285.º
+        # has n.os 1 to 14 and art. 463.º has n.os 1 to 3.
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+
+        def targets(text, article="285", **fields):
+            ctx = ArticleContext(corpus, dict(corpus.prov[f"{CT}#b1/art-{article}"], text=text, **fields))
+            return [(r.status, r.target_id) for i in range(len(ctx.citations)) for r, _ in resolve_citation(ctx, i)]
+
+        doubt = (M.AMBIGUOUS, None)
+        # An ordinal that the citing article does not have: a point of an act divided into
+        # números, or an article. It was reported as missing.
+        for text in (
+            # Portaria n.º 334/84, n.º 9.º: the act is divided into números "1.º" to "15.º".
+            "Os cursos geral e complementar referidos no n.º 4.º, bem como outros cursos e instruções",
+            # Portaria n.º 742/93, annex, artigo 8.º, alínea e): the annex's artigo 8.º has no números.
+            "e) Total de tempos de voo nos períodos previstos no n.º 4.º",
+        ):
+            self.assertEqual(set(targets(text, "463")), {doubt}, text)
+        # An ordinal that the citing article has is its own número: older acts print them so,
+        # and a newer one slips.
+        for text, numbers in (
+            # Código Administrativo (Decreto-Lei n.º 31095), artigo 25.º, § único.
+            ("§ único. As atribuïções dos n.os 1.º, 3.º e 4.º poderão, mediante acôrdo, ser transferidas", (1, 3, 4)),
+            # Decreto-Lei n.º 31/2017, artigo 24.º, n.º 3.
+            ("3 - As tarefas referidas no n.º 1.º só podem ser executadas por um subcontratado", (1,)),
+        ):
+            self.assertEqual(targets(text), [(M.RESOLVED, f"{CT}#b1/art-285/n-{n}") for n in numbers], text)
+        # The número is there and its alínea is not: a candidate, as before. Art. 285.º, n.º 1, has no alíneas.
+        self.assertEqual(targets("com excepção da referida na alínea d) do n.º 1.º, e às condições"), [(M.TARGET_MISSING, f"{CT}#b1/art-285")])
+        # In a repealed article a miss is historical, as before (Decreto-Lei n.º 10-G/2020, art. 6.º, n.º 9).
+        self.assertEqual(targets("nos termos do n.º 4.º, mantêm o direito", "463", status="revoked"), [(M.HISTORICAL, f"{CT}#b1/art-463")])
+
+        # Números closed by parentheses are items of a list, whether or not the citing article
+        # has a número of that number: art. 285.º has n.os 5, 8, 11 and 12 and not 18, 19 or 24.
+        for text in (
+            # Decreto-Lei n.º 265/72, artigo 244.º, n.º 2: items of alínea ss) of artigo 10.º, n.º 1, which n.º 1 names.
+            "as repartições marítimas devem ser ouvidas quanto à concessão das licenças indicadas sob os n.os 5), 8), 11), 12), 18), 19) e 24).",
+            # Decreto-Lei n.º 103/2010, artigo 4.º, n.º 2: rows of the table in anexo II.
+            "2 - No que respeita às substâncias identificadas com n.os 2), 5), 15), 20), 22), 23) e 28), as NQA previstas na parte A do anexo II ao presente decreto-lei, aplicam-se",
+        ):
+            self.assertEqual({status for status, _ in targets(text)}, {M.AMBIGUOUS}, text)
+        # In a repealed article the list stays historical: art. 463.º has none of n.os 18, 19, 24.
+        self.assertEqual({status for status, _ in targets("das licenças indicadas sob os n.os 18), 19) e 24).", "463", status="revoked")}, {M.HISTORICAL})
+        # A parenthesis that closes the sentence's own aside is not one.
+        self.assertEqual(targets("(referidos no n.º 4)"), [(M.RESOLVED, f"{CT}#b1/art-285/n-4")])
+        self.assertEqual(targets("(referidos nos n.os 4 e 5)"), [(M.RESOLVED, f"{CT}#b1/art-285/n-4"), (M.RESOLVED, f"{CT}#b1/art-285/n-5")])
+        # With an article named, the form does not matter.
+        self.assertEqual(targets("nos termos do n.º 2.º do artigo 463.º"), [(M.RESOLVED, f"{CT}#b1/art-463/n-2")])
+        self.assertEqual(targets("nos termos do n.º 40.º do artigo 463.º"), [(M.TARGET_MISSING, f"{CT}#b1/art-463")])
+        self.assertEqual(targets("nos n.os 2) e 3) do artigo 463.º"), [(M.RESOLVED, f"{CT}#b1/art-463/n-2"), (M.RESOLVED, f"{CT}#b1/art-463/n-3")])
+        # Código do IVA, artigo 9.º, prints its números "1) 2) 3)", and there "n.os 20) e 21)"
+        # are its own. Print n.º 1 of art. 285.º that way to stand for it.
+        first = f"{CT}#b1/art-285/n-1"
+        corpus.prov[first] = {**dict(corpus.prov[first]), "text": "1) " + corpus.prov[first]["text"][4:]}
+        self.assertEqual(targets("nas condições dos n.os 2) e 3)."), [(M.RESOLVED, f"{CT}#b1/art-285/n-2"), (M.RESOLVED, f"{CT}#b1/art-285/n-3")])
+
     def test_alinea_that_does_not_exist(self):
         # N.º 3 says the same words as n.º 2, but its "número anterior" has no alíneas.
         ref = self.ws.reference("b1/art-463/n-3", "alínea e) do número anterior")
