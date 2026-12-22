@@ -1,0 +1,20 @@
+{
+  "finding": "F-d9203547f8",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 22.º, n.º 2, alínea b), da Lei n.º 108/2017 aponta para o artigo 15.º do Decreto-Lei n.º 124/2006, que disciplina a rede secundária na republicação anexa à Lei n.º 76/2017. Apesar da revogação geral pelo artigo 80.º, alínea c), do Decreto-Lei n.º 82/2021, o artigo 79.º, n.º 4, mantém aplicáveis os deveres de gestão de combustível da rede secundária e as contraordenações respetivas enquanto subsistirem os planos municipais de defesa da floresta contra incêndios; o Decreto-Lei n.º 86/2026 prolonga os prazos dos n.os 1 e 2 até 31 de dezembro de 2026, sem afastar a substituição pelos novos programas. A remissão pode, portanto, conservar utilidade na medida dessa ressalva.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-21",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/108-2017-114233329",
+    "https://diariodarepublica.pt/dr/detalhe/lei/13-2018-114834165",
+    "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583",
+    "https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2026-1085738182"
+  ]
+}

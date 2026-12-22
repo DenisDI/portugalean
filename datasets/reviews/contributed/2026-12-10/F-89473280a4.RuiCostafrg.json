@@ -1,0 +1,20 @@
+{
+  "finding": "F-89473280a4",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 22.º, n.º 3, da Lei n.º 108/2017 ressalva a competência do artigo 37.º, n.º 2, do Decreto-Lei n.º 124/2006, que, na republicação anexa à Lei n.º 76/2017, atribuía aos membros do Governo a definição de orientações sobre fiscalização. O artigo 80.º, alínea c), do Decreto-Lei n.º 82/2021 revogou esse diploma a partir de 1 de janeiro de 2022 (artigo 81.º, n.º 1); a ressalva do artigo 79.º, n.os 3 e 4, respeita a planos e a deveres e contraordenações da rede secundária, sem manter aquela norma de competência. O artigo 71.º do novo regime distribui competências de fiscalização próprias, mas não redireciona esta remissão.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-21",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/108-2017-114233329",
+    "https://diariodarepublica.pt/dr/detalhe/lei/13-2018-114834165",
+    "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583",
+    "https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2026-1085738182"
+  ]
+}
