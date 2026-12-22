@@ -1,0 +1,18 @@
+{
+  "finding": "F-c140e5d052",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A remissão do artigo 2.º, n.º 7, da Portaria n.º 278-C/2014 era correta quando foi publicada: o anexo ao Decreto-Lei n.º 172/2014 republica o Decreto-Lei n.º 138-A/2010 e enumera as prestações sociais no artigo 2.º, n.º 2. Os artigos 12.º e 13.º da Portaria n.º 178-B/2016 revogaram a portaria que contém a remissão em 1 de julho de 2016; o artigo 11.º, n.º 2, manteve temporariamente o benefício para os clientes já abrangidos, não o procedimento revogado. O decreto-lei citado só foi revogado posteriormente, pelo artigo 305.º, alínea h), do Decreto-Lei n.º 15/2022. Não é uma remissão quebrada em norma vigente.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/278-c-2014-66006094",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2014-58895505",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}
