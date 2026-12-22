@@ -1,0 +1,20 @@
+{
+  "finding": "F-62a3d3705d",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 13.º da Lei n.º 64/2012 introduziu a remissão no então n.º 6 do artigo 15.º-N do Decreto-Lei n.º 287/2003. O artigo 9.º da Lei n.º 119/2019 passou-o a n.º 2, e o artigo 302.º da Lei n.º 12/2022 não alterou esse número. O artigo 36.º, n.º 7, da Lei n.º 6/2006 existia na redação da Lei n.º 31/2012 e foi revogado pelos artigos 53.º, alínea c), e 54.º, n.º 1, alínea b), da Lei n.º 56/2023. A remissão serve para identificar rendas atualizadas ao abrigo da regra anterior; o artigo 2.º do Decreto-Lei n.º 132/2023 toma como ponto de partida rendas já fixadas e remete as novas atualizações para o artigo 24.º do NRAU. Isso não repõe o n.º 7, mas deixa em aberto se a remissão fiscal ainda serve para identificar atualizações anteriores à revogação.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305",
+    "https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662",
+    "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2023-835712411"
+  ]
+}
