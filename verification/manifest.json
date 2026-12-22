@@ -225,6 +225,18 @@
    "theorem": "PtLaw.Data.Circ.absent_4dac235a80"
   },
   "51a6997ab0": {
+   "elsewhere": {
+    "key": [
+     1,
+     1097,
+     0,
+     3,
+     5,
+     0,
+     0
+    ],
+    "theorem": "PtLaw.Data.Cpc.elsewhere_51a6997ab0"
+   },
    "file": "verification/PtLaw/Data/Cpc.lean",
    "key": [
     1,
@@ -253,6 +265,18 @@
    "theorem": "PtLaw.Data.Cirs.repealed_5694c3d251"
   },
   "77c758b3d2": {
+   "elsewhere": {
+    "key": [
+     1,
+     3,
+     0,
+     3,
+     13,
+     0,
+     0
+    ],
+    "theorem": "PtLaw.Data.Ct.elsewhere_77c758b3d2"
+   },
    "file": "verification/PtLaw/Data/Ct.lean",
    "key": [
     1,
@@ -295,6 +319,18 @@
    "theorem": "PtLaw.Data.Civa.repealed_8904c51fbd"
   },
   "8bd43ffcb1": {
+   "elsewhere": {
+    "key": [
+     1,
+     71,
+     0,
+     1,
+     2,
+     0,
+     0
+    ],
+    "theorem": "PtLaw.Data.Cirs.elsewhere_8bd43ffcb1"
+   },
    "file": "verification/PtLaw/Data/Cirs.lean",
    "key": [
     1,
@@ -323,6 +359,18 @@
    "theorem": "PtLaw.Data.Circ.repealed_9ce9dc86b4"
   },
   "9ed284142f": {
+   "elsewhere": {
+    "key": [
+     1,
+     463,
+     0,
+     1,
+     5,
+     0,
+     0
+    ],
+    "theorem": "PtLaw.Data.Ct.elsewhere_9ed284142f"
+   },
    "file": "verification/PtLaw/Data/Ct.lean",
    "key": [
     1,
@@ -591,6 +639,7 @@
     "repealed_1da97549cd",
     "repealed_5694c3d251",
     "absent_8bd43ffcb1",
+    "elsewhere_8bd43ffcb1",
     "repealed_0062c1fd4d",
     "repealed_494664459c",
     "repealed_bf3e00b0f3",
@@ -660,7 +709,8 @@
     "refs_resolve",
     "repealed_234249c1d0",
     "repealed_43b8a3639f",
-    "absent_51a6997ab0"
+    "absent_51a6997ab0",
+    "elsewhere_51a6997ab0"
    ]
   },
   "cpp": {
@@ -725,7 +775,9 @@
     "suspended_e38f4094f6",
     "suspended_4127492d2f",
     "absent_77c758b3d2",
-    "absent_9ed284142f"
+    "elsewhere_77c758b3d2",
+    "absent_9ed284142f",
+    "elsewhere_9ed284142f"
    ]
   }
  },

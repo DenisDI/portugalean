@@ -11,7 +11,7 @@ Last updated 2026-12-17. The repository was made public on 2026-12-10.
 | 3 | Ingestion pipeline for the initial corpus | done for the nine codes; every consolidated diploma DRE lists is now in the raw cache (6,069 of 6,120; the other 51 have no consolidated text at DRE). The committed snapshot carries the complete catalog (6,065 headers) |
 | 4 | Reference parser and resolver, dependency graph | done: 12,809 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
-| 6 | Lean 4 verification | done: 27,205 provisions, 123 theorems, axiom audit clean |
+| 6 | Lean 4 verification | done: 27,205 provisions, 128 theorems, axiom audit clean |
 | 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 902 for review. |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first steps exist: a second snapshot (2026-12-11) and `ptlaw diff`, and a check of the citations an amending act left behind (`ptlaw left-behind`), run on two acts |
 | 9 | Tests, CI, documented commands | 321 tests; CI runs them, on Windows too, and the Lean check and the schema checks on every push |
@@ -40,7 +40,7 @@ From `reports/2026-12-10/report.json`.
 | Review verdicts | 22 confirmed, 12 uncertain, 0 rejected |
 | Resolved-reference sample | 40 read, 40 correct |
 | Data anomalies | 320 |
-| Lean | 123 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
+| Lean | 128 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
 
 ## The whole corpus (snapshot 2026-12-10, not reviewed)
 

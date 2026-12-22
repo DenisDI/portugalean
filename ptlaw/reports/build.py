@@ -392,6 +392,8 @@ def markdown(report: dict) -> str:
                     parts.append(f'possible redirect ({location}), check for an equivalent provision: "{clause["text"]}"')
                 out.append(f"  - Target in {_link(_short(entry['act'] or 'Repealing act'), entry['url'])}: " + "; ".join(parts))
         out.append(f"- **Formal evidence**: " + (f"`{formal['theorem']}` ({'kernel-checked' if formal.get('kernel_checked') else 'build not verified'})" if formal.get("theorem") else "none (not encodable)"))
+        if formal.get("elsewhere"):
+            out.append(f"  - The article has an alínea with this letter under another número; this says nothing about what the text meant: `{formal['elsewhere']}` ({'kernel-checked' if formal.get('kernel_checked') else 'build not verified'})")
         if rev:
             out.append(f"- **Review** ({rev['verdict']}, {rev['date']}): {rev['note']}")
         out.append("")

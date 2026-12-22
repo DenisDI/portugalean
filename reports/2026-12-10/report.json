@@ -123,7 +123,7 @@
      "namespace": "PtLaw.Data.Cirs",
      "provisions_encoded": 1716,
      "references_checked": 1087,
-     "theorems": 19
+     "theorems": 20
     }
    },
    {
@@ -189,7 +189,7 @@
      "namespace": "PtLaw.Data.Cpc",
      "provisions_encoded": 4924,
      "references_checked": 1434,
-     "theorems": 11
+     "theorems": 12
     }
    },
    {
@@ -255,7 +255,7 @@
      "namespace": "PtLaw.Data.Ct",
      "provisions_encoded": 4005,
      "references_checked": 1671,
-     "theorems": 14
+     "theorems": 16
     }
    }
   ]
@@ -264,7 +264,7 @@
   "toolchain": "leanprover/lean4:v4.36.0",
   "version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
   "build_and_audit_passed": true,
-  "theorems_audited": 123,
+  "theorems_audited": 128,
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -274,7 +274,7 @@
   "provisions_not_encoded": 1262,
   "provisions_not_encodable": 0,
   "references_not_encodable": [],
-  "manifest_sha256": "d8ebfed10801256b96af081a3bb35fb81b1d433fecc55e5b5e2a9b35e8fa1ace"
+  "manifest_sha256": "ee72a99341d7972468c32fee3b9c2f9211b7ed870bc595b396814ba3e5c024f2"
  },
  "review": {
   "file": "datasets/reviews/2026-12-10.json",
@@ -592,6 +592,7 @@
    },
    "explanation": "Artigo 1102.º, alínea c) cites \"alínea e) do n.º 2\", but alínea e) of n.º 2 not found in artigo 1097; nor in artigo 1102, the only other reading.",
    "formal": {
+    "elsewhere": "PtLaw.Data.Cpc.elsewhere_51a6997ab0",
     "kernel_checked": true,
     "theorem": "PtLaw.Data.Cpc.absent_51a6997ab0"
    },
@@ -658,6 +659,7 @@
    },
    "explanation": "Artigo 285.º, n.º 14 cites \"alínea m) do n.º 1 do artigo 3.º\", but alínea m) of n.º 1 not found in artigo 3.",
    "formal": {
+    "elsewhere": "PtLaw.Data.Ct.elsewhere_77c758b3d2",
     "kernel_checked": true,
     "theorem": "PtLaw.Data.Ct.absent_77c758b3d2"
    },
@@ -736,6 +738,7 @@
    },
    "explanation": "Artigo 72.º, alínea a) cites \"alínea b) do n.º 12 do artigo anterior\", but alínea b) of n.º 12 not found in artigo 71.",
    "formal": {
+    "elsewhere": "PtLaw.Data.Cirs.elsewhere_8bd43ffcb1",
     "kernel_checked": true,
     "theorem": "PtLaw.Data.Cirs.absent_8bd43ffcb1"
    },
@@ -872,6 +875,7 @@
    },
    "explanation": "Artigo 463.º, n.º 3 cites \"alínea e) do número anterior\", but alínea e) of n.º 2 not found in artigo 463.",
    "formal": {
+    "elsewhere": "PtLaw.Data.Ct.elsewhere_9ed284142f",
     "kernel_checked": true,
     "theorem": "PtLaw.Data.Ct.absent_9ed284142f"
    },

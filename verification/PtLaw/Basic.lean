@@ -291,6 +291,22 @@ def NoAlineas (t : T) (src : Key) : Prop :=
   (∃ n ∈ t.toList, n.key = src) ∧
   ∀ p ∈ t.toList, p.key.SameArticle src → p.key.al = 0
 
+/-- `k` is an alínea, and its article has an alínea with the same letter under another
+número (número 0: directly under the article). A fact about the data only: it says nothing
+about what the citing text meant. -/
+def AlineaElsewhere (t : T) (k : Key) : Prop :=
+  0 < k.al ∧ k.sub = 0 ∧ ∃ n ∈ t.toList, n.key.SameArticle k ∧ n.key.num ≠ k.num ∧ n.key.al = k.al ∧
+    n.key.sub = 0 ∧ n.key.dup = 0
+
+/-- One stored alínea `w` is a witness. The kernel looks up that one key instead of
+scanning every provision. -/
+theorem alinea_elsewhere_of_statusOf? {t : T} {lo hi : Nat} (hwf : t.wf lo hi = true)
+    {k w : Key} {s : Status} (h : t.statusOf? w = some s)
+    (hw : 0 < k.al ∧ k.sub = 0 ∧ w.SameArticle k ∧ w.num ≠ k.num ∧ w.al = k.al ∧ w.sub = 0 ∧ w.dup = 0) :
+    t.AlineaElsewhere k := by
+  obtain ⟨n, hn, rfl, -⟩ := exists_of_statusOf? hwf h
+  exact ⟨hw.1, hw.2.1, n, hn, hw.2.2⟩
+
 /-- Hierarchy check: every provision below article level has its parent. -/
 def closed (t : T) : Bool :=
   t.toList.all fun n => n.key.isArticle || (t.statusOf? n.key.parent).isSome

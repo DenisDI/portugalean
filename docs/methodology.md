@@ -407,6 +407,7 @@ designations that cannot be encoded in `provisions_not_encodable`.
 | `no_previous_article_<uid>` | the citing article has no suffix and no lower article number occurs in its numbering body |
 | `no_numeros_<uid>`, `no_alineas_<uid>` | the entire citing article lacks the indicated level |
 | `absent_<uid>` | no provision of the instrument has the key the citation names |
+| `elsewhere_<uid>` | next to `absent_<uid>` for a missing alínea: the same article has an alínea with that letter under another número (or under the article itself). This says nothing about what the text meant |
 | `repealed_<uid>`, `suspended_<uid>` | the cited provision exists and has that status |
 
 For a standalone “número anterior” in n.º 1 (CIRC art. 51.º n.º 1 b)), there is no
@@ -462,7 +463,7 @@ Not checked by Lean, and therefore trusted:
 1. a source guard: no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `opaque`,
    `implemented_by`, `extern`, `partial` or `csimp` anywhere under `verification/`;
 2. `lake build` with the pinned toolchain (`leanprover/lean4:v4.36.0`, no dependencies);
-3. `#print axioms` for all 123 theorems: only `propext`, `Classical.choice` and `Quot.sound`
+3. `#print axioms` for all 128 theorems: only `propext`, `Classical.choice` and `Quot.sound`
    may appear, which are the axioms `decide` and `omega` rely on.
 
 Data theorems are closed by `decide +kernel`, which evaluates in the kernel itself and

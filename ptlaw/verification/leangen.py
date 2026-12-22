@@ -323,6 +323,13 @@ def generate(*, log=print) -> dict:
         relative = at_source[inst["id"]]
         expected = [(r["id"], {None: "none", ".revoked": "some .revoked", ".suspended": "some .suspended"}[r["found"]]) for r in inst_refs if r["found"] != ".live"]
         source_keys = sorted(sources[inst["id"]])
+        # Alíneas by (body, article, suffix, letter), in key order: the sibling of a missing
+        # alínea is the first one with that letter under another número. Picked from the tree
+        # alone, never from a reading.
+        alineas: dict[tuple, list[tuple]] = defaultdict(list)
+        for key, *_ in tree_nodes:
+            if key[4] and not key[5] and not key[6]:
+                alineas[key[:3] + (key[4],)].append(key)
         checked_count = len(inst_refs) + len(relative)
         exception_count = len(expected) + len(relative)
 
@@ -397,6 +404,8 @@ def generate(*, log=print) -> dict:
                     f"theorem {name} : ∀ n ∈ tree.toList, n.key ≠ {_key_lit(r['key'])} :=",
                     f"  T.absent_of_statusOf? tree_wf (k := {_key_lit(r['key'])}) (by decide) (by decide +kernel)",
                 ]
+                cited = r["key"]
+                witness = next((w for w in alineas[cited[:3] + (cited[4],)] if w[3] != cited[3]), None) if cited[4] and not cited[5] else None
             else:
                 kind = "repealed" if r["found"] == ".revoked" else "suspended"
                 name = f"{kind}_{r['uid']}"
@@ -406,8 +415,20 @@ def generate(*, log=print) -> dict:
                     f"theorem {name} : ∃ n ∈ tree.toList, n.key = {_key_lit(r['key'])} ∧ n.status = {r['found']} :=",
                     f"  T.exists_of_statusOf? tree_wf (k := {_key_lit(r['key'])}) (by decide +kernel)",
                 ]
+                witness = None
             theorems.append(name)
             manifest["findings"][r["uid"]] = {"theorem": f"PtLaw.Data.{ns}.{name}", "file": f"verification/PtLaw/Data/{ns}.lean", "reference_id": r["reference_id"], "key": list(r["key"])}
+            if witness:
+                # A fact about the tree, shown next to the absence. It says nothing about what the text meant.
+                other = f"elsewhere_{r['uid']}"
+                out += [
+                    "",
+                    f"/-- The same article has an alínea with that letter under another número: `{decode(witness)}` is one. -/",
+                    f"theorem {other} : tree.AlineaElsewhere {_key_lit(r['key'])} :=",
+                    f"  T.alinea_elsewhere_of_statusOf? tree_wf (w := {_key_lit(witness)}) (s := {nodes[inst['id']][witness][0]}) (by decide +kernel) (by decide)",
+                ]
+                theorems.append(other)
+                manifest["findings"][r["uid"]]["elsewhere"] = {"theorem": f"PtLaw.Data.{ns}.{other}", "key": list(witness)}
         for ref, source, claim in relative:
             name = f"{claim}_{ref['uid']}"
             predicate = "".join(word.capitalize() for word in claim.split("_"))
@@ -453,6 +474,7 @@ def generate(*, log=print) -> dict:
         "T.statusOf?_eq_some_iff",
         "T.absent_of_statusOf?",
         "T.no_previous_numero_of_first",
+        "T.alinea_elsewhere_of_statusOf?",
         "T.parent_exists",
         "mem_exceptions_iff",
         "target_of_mem_exceptions",

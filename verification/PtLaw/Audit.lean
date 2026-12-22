@@ -9,6 +9,7 @@ import PtLaw
 #print axioms PtLaw.T.statusOf?_eq_some_iff
 #print axioms PtLaw.T.absent_of_statusOf?
 #print axioms PtLaw.T.no_previous_numero_of_first
+#print axioms PtLaw.T.alinea_elsewhere_of_statusOf?
 #print axioms PtLaw.T.parent_exists
 #print axioms PtLaw.mem_exceptions_iff
 #print axioms PtLaw.target_of_mem_exceptions
@@ -54,6 +55,7 @@ import PtLaw
 #print axioms PtLaw.Data.Cirs.repealed_1da97549cd
 #print axioms PtLaw.Data.Cirs.repealed_5694c3d251
 #print axioms PtLaw.Data.Cirs.absent_8bd43ffcb1
+#print axioms PtLaw.Data.Cirs.elsewhere_8bd43ffcb1
 #print axioms PtLaw.Data.Cirs.repealed_0062c1fd4d
 #print axioms PtLaw.Data.Cirs.repealed_494664459c
 #print axioms PtLaw.Data.Cirs.repealed_bf3e00b0f3
@@ -91,6 +93,7 @@ import PtLaw
 #print axioms PtLaw.Data.Cpc.repealed_234249c1d0
 #print axioms PtLaw.Data.Cpc.repealed_43b8a3639f
 #print axioms PtLaw.Data.Cpc.absent_51a6997ab0
+#print axioms PtLaw.Data.Cpc.elsewhere_51a6997ab0
 #print axioms PtLaw.Data.Cpp.tree_wf
 #print axioms PtLaw.Data.Cpp.keys_unique
 #print axioms PtLaw.Data.Cpp.tree_closed
@@ -122,4 +125,6 @@ import PtLaw
 #print axioms PtLaw.Data.Ct.suspended_e38f4094f6
 #print axioms PtLaw.Data.Ct.suspended_4127492d2f
 #print axioms PtLaw.Data.Ct.absent_77c758b3d2
+#print axioms PtLaw.Data.Ct.elsewhere_77c758b3d2
 #print axioms PtLaw.Data.Ct.absent_9ed284142f
+#print axioms PtLaw.Data.Ct.elsewhere_9ed284142f

@@ -16719,8 +16719,16 @@ theorem suspended_4127492d2f : ∃ n ∈ tree.toList, n.key = ⟨1, 264, 0, 0, 0
 theorem absent_77c758b3d2 : ∀ n ∈ tree.toList, n.key ≠ ⟨1, 3, 0, 1, 13, 0, 0⟩ :=
   T.absent_of_statusOf? tree_wf (k := ⟨1, 3, 0, 1, 13, 0, 0⟩) (by decide) (by decide +kernel)
 
+/-- The same article has an alínea with that letter under another número: `b1/art-3/n-3/al-m` is one. -/
+theorem elsewhere_77c758b3d2 : tree.AlineaElsewhere ⟨1, 3, 0, 1, 13, 0, 0⟩ :=
+  T.alinea_elsewhere_of_statusOf? tree_wf (w := ⟨1, 3, 0, 3, 13, 0, 0⟩) (s := .live) (by decide +kernel) (by decide)
+
 /-- `pt/lei/7/2009#b1/art-463/n-3` cites "alínea e) do número anterior". No provision `b1/art-463/n-2/al-e` exists in this instrument. -/
 theorem absent_9ed284142f : ∀ n ∈ tree.toList, n.key ≠ ⟨1, 463, 0, 2, 5, 0, 0⟩ :=
   T.absent_of_statusOf? tree_wf (k := ⟨1, 463, 0, 2, 5, 0, 0⟩) (by decide) (by decide +kernel)
+
+/-- The same article has an alínea with that letter under another número: `b1/art-463/n-1/al-e` is one. -/
+theorem elsewhere_9ed284142f : tree.AlineaElsewhere ⟨1, 463, 0, 2, 5, 0, 0⟩ :=
+  T.alinea_elsewhere_of_statusOf? tree_wf (w := ⟨1, 463, 0, 1, 5, 0, 0⟩) (s := .live) (by decide +kernel) (by decide)
 
 end PtLaw.Data.Ct

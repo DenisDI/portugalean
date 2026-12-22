@@ -153,6 +153,10 @@ def analyze(*, log=print) -> dict:
                 rule = M.REPEALED_ACT
             evidence["temporal"] = _temporal(ref)
             evidence["formal"] = {"theorem": theorem, "kernel_checked": bool(theorem) and lean_built}
+            if elsewhere := theorems.get(ref["uid"], {}).get("elsewhere"):
+                # A missing alínea whose letter the article has under another número. Shown, never
+                # used to classify: it does not say which provision the text meant.
+                evidence["formal"]["elsewhere"] = elsewhere["theorem"]
             confirmed = bool(review) and review.get("verdict") == "confirmed"
             if review and review.get("verdict") == "rejected":
                 classification = M.REJECTED
