@@ -1,0 +1,17 @@
+{
+  "finding": "F-af41349a7b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "No texto publicado do Decreto-Lei n.º 180/2009, artigo 18.º, n.º 1, a gratuitidade dos serviços é remetida para as alíneas a) e b) do artigo 15.º, n.º 1. Para a referência à alínea a), o destino não existe: o n.º 1 constitui a rede, enquanto o n.º 2, alínea a), define a pesquisa. O próprio n.º 3 do artigo 15.º remete corretamente para a alínea a) do número anterior. O artigo 2.º do Decreto-Lei n.º 84/2015 só altera o artigo 5.º; o anexo II do Decreto-Lei n.º 29/2017, republicado por força do artigo 6.º, mantém a numeração e a remissão. Confirma-se o lapso estrutural no snapshot, sem afirmar que a obrigação de gratuitidade deixou de produzir efeitos.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-22",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2009-494010",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2015-67250268",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-3620b9b0d1",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 18.º, n.º 2, do Decreto-Lei n.º 180/2009 permite cobrar taxas destinadas à manutenção dos dados ou dos serviços em certas condições, remetendo para a alínea b) do artigo 15.º, n.º 1. Este número limita-se a constituir a rede; é a alínea b) do n.º 2 que enumera os serviços de visualização. A exceção pressupõe a regra de gratuitidade do n.º 1 do artigo 18.º, pelo que a remissão tem caráter operativo, não histórico. O Decreto-Lei n.º 84/2015 altera apenas o artigo 5.º e a republicação do Decreto-Lei n.º 29/2017, artigo 6.º e anexo II, mantém ambas as passagens. Confirma-se o erro de numeração.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-22",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2009-494010",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2015-67250268",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122"
+  ]
+}
