@@ -1,0 +1,9 @@
+{
+ "finding": "F-da7ea618f7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A alínea j) com «sem prejuízo do disposto nos n.os 3 e 4» é a redação dada pela Portaria n.º 42-A/2019, que acrescentou os n.os 3 e 4 ao artigo 3.º. A Portaria n.º 225/2019 deu nova redação à definição, que passou para a alínea k) com «sem prejuízo do disposto no artigo seguinte», revogou os n.os 3 e 4 (artigo 2.º) e passou o seu conteúdo para o artigo 3.º-A, que aditou (artigo 3.º). Na republicação anexa à Portaria n.º 225/2019, a alínea j) define «Florestação de terras não agrícolas» e nenhuma alínea do artigo 3.º remete para os n.os 3 e 4; nenhum ato posterior alterou o artigo 3.º. A consolidação do DRE mistura as duas redações (alíneas e)/f) e j)/k) repetidas) e não mostra o artigo 3.º-A, pelo que a remissão para números revogados é um erro da consolidação.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/42-a-2019-118894326", "https://diariodarepublica.pt/dr/detalhe/portaria/225-2019-123328900", "https://diariodarepublica.pt/dr/detalhe/portaria/76-a-2020-130366458", "https://diariodarepublica.pt/dr/detalhe/portaria/281-a-2020-150661865", "https://diariodarepublica.pt/dr/detalhe/portaria/156-2023-214100365", "https://diariodarepublica.pt/dr/detalhe/portaria/277-2023-221327587", "https://diariodarepublica.pt/dr/detalhe/portaria/234-2025-919314479", "https://diariodarepublica.pt/dr/detalhe/portaria/261-2025-921693793", "https://diariodarepublica.pt/dr/detalhe/portaria/103-2026-1063831100"]
+}

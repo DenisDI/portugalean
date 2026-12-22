@@ -1,0 +1,9 @@
+{
+ "finding": "F-86dcb8a5d4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 40.º, tal como publicado em 2017, começa por «Para efeitos do disposto no número anterior», mas é o primeiro número do artigo e não há número anterior; o sentido aponta para o artigo 39.º, que atribui a fiscalização à ANACOM e à ASAE. O Decreto-Lei n.º 9/2021 alterou apenas os artigos 43.º, 47.º e 48.º, o Decreto-Lei n.º 87/2022, que dizia corrigir remissões formais, alterou os artigos 2.º, 4.º, 12.º, 14.º, 20.º, 34.º, 35.º, 44.º a 46.º, e o Decreto-Lei n.º 30/2024 alterou outros artigos e aditou o 4.º-A, sem tocar nos artigos 39.º e 40.º. A remissão escrita continua sem destino, embora a intenção se perceba pelo contexto.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2017-107495704", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2022-205378557", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2024-859517102"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-62f58e8b92",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º do Estatuto das Pensões de Sobrevivência (Decreto-Lei n.º 142/73), na redação que lhe deu o artigo 1.º do Decreto-Lei n.º 191-B/79 e que não voltou a ser alterada, remete para a «alínea b) do n.º 2 do artigo 1.º do Estatuto da Aposentação», que excluía da inscrição na Caixa Geral de Aposentações os que «devam ser aposentados por entidades diferentes da Caixa» (redação do Decreto-Lei n.º 191-A/79). O artigo 9.º da Lei n.º 60/2005 revogou todo o artigo 1.º do Estatuto da Aposentação a partir de 1 de janeiro de 2006, e o seu artigo 2.º acabou com novas inscrições na Caixa. Nenhuma norma dessa lei mantém o artigo 1.º aplicável nem redireciona as remissões para ele, e o artigo 10.º continua em vigor com a remissão para a alínea revogada.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-b-1979-432672", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671", "https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066"]
+}

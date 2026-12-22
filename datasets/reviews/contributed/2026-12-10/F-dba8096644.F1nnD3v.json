@@ -1,0 +1,9 @@
+{
+ "finding": "F-dba8096644",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 221.º da Lei Tutelar Educativa pune a violação das normas do ficheiro de registo de medidas tutelares nos termos dos artigos 43.º a 47.º da Lei n.º 67/98, redação que a republicação feita pela Lei n.º 4/2015 manteve. A Lei n.º 58/2019 revogou toda a Lei n.º 67/98 (artigo 66.º, n.º 1) sem converter remissões, e a Lei n.º 59/2019 (artigo 67.º, n.º 3) só converte as referências que digam respeito a tratamentos pelas autoridades competentes para efeitos de prevenção, deteção, investigação ou repressão de infrações penais. O registo trata de factos qualificados pela lei como crime praticados por menores entre os 12 e os 16 anos (artigo 1.º da LTE), mas as medidas visam a educação do menor para o direito (artigo 2.º) e não são sanções penais em sentido próprio, pelo que fica em aberto se a conversão se aplica e se os crimes dos artigos 53.º e seguintes da Lei n.º 59/2019 tomam o lugar dos artigos 43.º a 47.º. Sem essa conversão, a remissão aponta para normas revogadas.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567", "https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397", "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857", "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982", "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"]
+}

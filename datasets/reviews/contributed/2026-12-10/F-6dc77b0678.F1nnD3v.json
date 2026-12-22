@@ -1,0 +1,9 @@
+{
+ "finding": "F-6dc77b0678",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. O artigo 8.º do Decreto-Lei n.º 197-A/2003 renumerou e republicou o EMFAR, e na republicação o artigo 206.º, n.º 1, alínea b), remete para «o n.º 1 do artigo 148.º» («Efeitos da inactividade temporária», o antigo artigo 149.º), que existe; o Decreto-Lei n.º 166/2005 deixou essa alínea como estava («b) ...»). O texto consolidado conserva a remissão da versão de 1999 («n.º 1 do artigo 149.º»). Além disso, o artigo 23.º, alínea a), do Decreto-Lei n.º 90/2015 revogou o Decreto-Lei n.º 236/99, com exceções que não abrangem o artigo 206.º do EMFAR, e o seu artigo 9.º, n.º 1, manteve apenas o n.º 4 desse artigo, até 31 de dezembro de 2016.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000"]
+}

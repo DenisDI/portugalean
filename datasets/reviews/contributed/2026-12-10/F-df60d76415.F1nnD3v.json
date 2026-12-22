@@ -1,0 +1,9 @@
+{
+ "finding": "F-df60d76415",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A alínea g) do n.º 1 do artigo 179.º do Decreto-Lei n.º 176/2006 remete para «os artigos 31.º a 39.º», a subsecção sobre alterações dos termos da autorização. O artigo 11.º do Decreto-Lei n.º 128/2013 revogou o n.º 2 do artigo 31.º e os artigos 32.º a 36.º, 38.º e 39.º, mas o mesmo decreto-lei republicou o diploma (anexo II) com a alínea g) intacta e com os artigos 31.º («Âmbito e regime») e 37.º («Transferência») em vigor dentro desse intervalo. O Decreto-Lei n.º 112/2019 voltou a alterar o artigo 179.º e manteve a alínea g) («g) [...]»). A remissão por intervalo continua a abranger normas em vigor e foi mantida pelo próprio ato que revogou as restantes, pelo que não é um defeito.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2019-123962150"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-0a2bffd800",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 187.º da Lei n.º 2/2020 (Orçamento do Estado para 2020) autoriza o Governo a rever o regime das autorizações de residência para investimento, e a alínea a) do n.º 2 descreve o sentido da autorização remetendo para as subalíneas iii) e iv) da alínea d) do n.º 1 do artigo 3.º da Lei n.º 23/2007, então em vigor. O n.º 4 diz que a autorização «tem a duração do ano económico a que respeita a presente lei», pelo que caducou no fim de 2020. Só depois o artigo 53.º, alínea d), da Lei n.º 56/2023 revogou essas subalíneas. É uma norma de um ano, numa lei do orçamento, que cita o direito do seu tempo, e não um defeito.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436", "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"]
+}

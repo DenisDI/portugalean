@@ -1,0 +1,9 @@
+{
+ "finding": "F-84bf52becb",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 9.º da Portaria n.º 299/2016 (concursos do Corpo da Guarda Prisional) remete para as entidades do n.º 2 do artigo 10.º da Portaria n.º 83-A/2009 a aplicação da avaliação psicológica. A Portaria n.º 125-A/2019 revogou toda a Portaria n.º 83-A/2009 (artigo 49.º) e foi depois revogada pela Portaria n.º 233/2022 (artigo 44.º), sem que nenhuma das duas converta as remissões; ambas excluem as carreiras especiais com regulamentação própria, como esta (artigo 1.º, n.º 2), e a regra atual sobre quem aplica a avaliação psicológica, no artigo 17.º, n.os 2 e 3, da Portaria n.º 233/2022, não se aplica por isso diretamente. A Portaria n.º 17/2026/1 alterou os artigos 4.º, 7.º, 12.º, 19.º a 22.º, 26.º, 28.º e 31.º e revogou partes dos artigos 4.º, 10.º e 20.º, mas deixou intactos o artigo 9.º e o artigo 40.º, que também remete para a Portaria n.º 83-A/2009. A remissão continua a apontar para uma norma revogada.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/299-2016-105276964", "https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401", "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602", "https://diariodarepublica.pt/dr/detalhe/portaria/17-2026-1011550853", "https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990"]
+}

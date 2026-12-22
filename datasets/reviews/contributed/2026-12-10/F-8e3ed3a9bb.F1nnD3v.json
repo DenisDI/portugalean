@@ -1,0 +1,9 @@
+{
+ "finding": "F-8e3ed3a9bb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. O artigo 8.º da Lei n.º 50/2004 revogou os artigos 5.º e 7.º e o n.º 2 do artigo 9.º da Lei n.º 62/98, mas a Lei n.º 49/2015 revogou esse artigo 8.º (artigo 7.º, alínea a)) e, no artigo 2.º, deu nova redação aos artigos 1.º a 9.º da Lei n.º 62/98: o artigo 5.º («Cobrança») passou a ter um n.º 5 sobre a comunicação semestral dos fabricantes e importadores à Inspeção-Geral das Atividades Culturais, e o artigo 9.º um n.º 2 que pune «o não envio da comunicação prevista no n.º 5 do artigo 5.º». A republicação no anexo II da Lei n.º 49/2015 (artigo 8.º) traz o artigo 5.º completo, com esse n.º 5. O DRE continua a mostrar o artigo 5.º como revogado, mas o número citado está em vigor; é um erro a comunicar ao DRE.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/49-2015-67409481", "https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605"]
+}

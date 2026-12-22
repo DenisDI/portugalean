@@ -1,0 +1,9 @@
+{
+ "finding": "F-ca6677c6e4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A alínea existe no texto oficial. No PDF da Portaria n.º 102/2015 (Diário da República, 1.ª série, n.º 67, de 7 de abril de 2015, pp. 1764-1765), o n.º 3 do artigo 13.º traz, a seguir à fórmula, a legenda «Em que:» com as alíneas a) a f), e a alínea e) define «α» como «Fator superior a 1, referente ao incremento de produtibilidade dos novos equipamentos», que é o fator a que se refere o n.º 7. O texto do DRE substitui a fórmula e a legenda por «(ver documento original)», e foi por isso que o programa não encontrou a alínea e).",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/102-2015-66902773", "https://files.diariodarepublica.pt/1s/2015/04/06700/0176001767.pdf"]
+}

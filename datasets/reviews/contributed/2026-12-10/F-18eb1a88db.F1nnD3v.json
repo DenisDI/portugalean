@@ -1,0 +1,9 @@
+{
+ "finding": "F-18eb1a88db",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 3.º, na redação da Lei n.º 4/2012, obriga as caixas económicas capitalizadas pelo Estado a adotar a forma de sociedade anónima e afasta o artigo 4.º do Decreto-Lei n.º 136/79, que, na redação do Decreto-Lei n.º 182/90, reservava as ações a pessoas singulares, cooperativas e entidades sem fim lucrativo, com o limite de 5 % por acionista, salvo autorização excecional do Ministro das Finanças (n.º 3). O Decreto-Lei n.º 190/2015 revogou todo o Decreto-Lei n.º 136/79 (artigo 9.º), sem norma que converta as remissões, e os seus artigos 6.º a 8.º tratam só da adaptação e da conversão das caixas existentes. O novo regime jurídico das caixas económicas tem outra restrição, no artigo 6.º, n.º 1 (só associações mutualistas, misericórdias ou outras instituições de beneficência podem ser instituições titulares), que a remissão não abrange. O artigo 3.º da Lei n.º 63-A/2008 continua em vigor e o seu n.º 2 remete para uma norma revogada sem substituto designado.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1979-382614", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-1990-574928","https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306"]
+}

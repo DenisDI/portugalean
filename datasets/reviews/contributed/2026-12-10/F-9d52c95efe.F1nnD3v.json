@@ -1,0 +1,9 @@
+{
+ "finding": "F-9d52c95efe",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 7.º, n.º 1, aditado à Lei n.º 20/99 pela Lei n.º 22/2000, obriga o Governo a pôr em discussão pública as medidas «a adoptar com base nos relatórios a que se referem os artigos 4.º e 5.º», isto é, os relatórios da Comissão Científica Independente sobre o tratamento de resíduos industriais perigosos e sobre o impacte da sua queima na saúde pública. O artigo 4.º do Decreto-Lei n.º 175/2002 revogou os artigos 4.º e 5.º, e os artigos 1.º e 2.º fizeram cessar funções e extinguiram a comissão, sem tocar no artigo 7.º. A remissão aponta para artigos revogados, mas pode ler-se como designação de relatórios entretanto elaborados, que continuam a existir; não é claro se o artigo 7.º ainda tem aplicação ou se se esgotou com o fim desse procedimento em 2002.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/22-2000-339838", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2002-197363"]
+}
