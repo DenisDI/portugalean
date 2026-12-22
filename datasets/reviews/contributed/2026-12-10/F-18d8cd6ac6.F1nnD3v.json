@@ -1,0 +1,16 @@
+{
+ "finding": "F-18d8cd6ac6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 34.º, n.º 2, do Decreto-Lei n.º 31-C/2026 sanciona o incumprimento do dever de manutenção do nível de emprego «estabelecido na alínea b) do n.º 1 do artigo 32.º». O artigo 32.º é o do pedido de apoio, e o seu n.º 1 não tem alíneas. O dever de manter o nível de emprego está na alínea b) do n.º 1 do artigo 31.º, «Deveres do empregador e do trabalhador independente». O artigo 33.º, n.º 6, tem o mesmo desvio, ao falar dos «deveres estabelecidos no artigo 32.º». A Lei n.º 12/2026 alterou o artigo 22.º e aditou os artigos 22.º-A e 36.º-A, e não corrigiu a remissão.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-c-2026-1039107607",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068"
+ ]
+}

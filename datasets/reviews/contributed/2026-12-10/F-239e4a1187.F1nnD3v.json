@@ -1,0 +1,16 @@
+{
+ "finding": "F-239e4a1187",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No anexo iv do Decreto-Lei n.º 79/2011, o artigo 7.º, alínea f), exige um certificado sanitário «de acordo com o n.º 2 do artigo anterior». O artigo anterior é o 6.º, «Laboratório de diagnóstico», que tem uma frase sem números e não trata de certificados. As regras do certificado estão no n.º 1 do artigo 9.º do mesmo anexo. O artigo 12.º repete o engano, ao falar do «certificado sanitário referido no n.º 2 do artigo 6.º». O artigo 19.º, alínea d), do Decreto-Lei n.º 59/2022 revogou os anexos ii, iii e vi, e o iv ficou.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2011-670027",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657"
+ ]
+}

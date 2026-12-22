@@ -1,0 +1,16 @@
+{
+ "finding": "F-3ecd10d990",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 54.º, n.º 2, do NRAU, na redação da Lei n.º 43/2017, manda calcular a renda pelos «critérios previstos nas alíneas a) e b) do n.º 2 do artigo 35.º». O artigo 36.º da Lei n.º 56/2023 deu nova redação ao artigo 35.º, e o n.º 2 passou a dizer que «A renda pode ser atualizada nos termos do artigo 24.º», sem alíneas. O artigo 54.º do NRAU não está entre os que esse artigo 36.º altera. Quem aplica o artigo 54.º deixou de encontrar os critérios no sítio indicado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

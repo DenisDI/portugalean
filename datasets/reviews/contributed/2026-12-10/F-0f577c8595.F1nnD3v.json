@@ -1,0 +1,17 @@
+{
+ "finding": "F-0f577c8595",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 16.º, n.º 5, da Lei n.º 37/2003, na redação do artigo 3.º da Lei n.º 49/2005, entrega a fixação da propina de doutoramento aos «órgãos a que se referem as alíneas a) e c) do artigo 17.º». O artigo 182.º, n.º 1, alínea d), da Lei n.º 62/2007 revogou esse artigo 17.º. O artigo 82.º, n.º 2, alínea g), da mesma lei dá ao conselho geral a competência para fixar as propinas. A Lei n.º 68/2017 voltou a mexer no artigo 16.º e deixou o n.º 5 como estava.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339",
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2017-107981651"
+ ]
+}

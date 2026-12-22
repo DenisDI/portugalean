@@ -1,0 +1,16 @@
+{
+ "finding": "F-9531c7ff45",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 5.º da Portaria n.º 83/2021 pede os elementos das «alíneas a) e d) do número anterior». No texto de 2021 esta regra era o n.º 2, e o número anterior era o n.º 1, que tem as alíneas a) a e). A Portaria n.º 14/2022 pôs no lugar do n.º 2 uma regra nova, que não tem alíneas, e imprimiu «3 - (Anterior n.º2.)» sem acertar a remissão. As alíneas a) e d) continuam no n.º 1.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-2021-161433504",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/14-2022-177160275"
+ ]
+}

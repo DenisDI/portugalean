@@ -1,0 +1,18 @@
+{
+ "finding": "F-84b204f9b5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 19.º, n.º 2, do Decreto-Lei n.º 39/2000 sujeita o destacamento de graduados das forças de segurança ao disposto nos n.os 1 a 4 do artigo 27.º do Decreto-Lei n.º 427/89. O artigo 49.º, alínea b), da Lei n.º 53/2006 revogou esse artigo 27.º, e o artigo 116.º, alínea x), da Lei n.º 12-A/2008 revogou depois o diploma inteiro. O artigo 103.º desta última converte em mobilidade interna os destacamentos que já existiam, mas não acerta remissões. O artigo 9.º do Decreto-Lei n.º 197/2008 revogou o Decreto-Lei n.º 39/2000, salvo o capítulo iv e três anexos, e o artigo 19.º, que está nesse capítulo, ficou com a remissão antiga.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2000-514657",
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928"
+ ]
+}

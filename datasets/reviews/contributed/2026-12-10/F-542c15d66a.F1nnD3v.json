@@ -1,0 +1,16 @@
+{
+ "finding": "F-542c15d66a",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 21.º, n.º 3, do Decreto-Lei n.º 423/83 manda liquidar a sisa e o imposto do selo quando o proprietário do elemento retirado da exploração unitária tiver «gozado dos benefícios previstos no n.º 1 do artigo 20.º». O artigo 319.º da Lei n.º 71/2018 revogou o artigo 20.º sem dizer o que acontece às aquisições já isentas. A frase olha para um benefício passado, por isso ainda pode servir para quem comprou com isenção antes da revogação. Para aquisições posteriores já não há benefício a que se aplique. O texto admite as duas leituras.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/423-1983-442949",
+  "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-be5cc768b6",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 244.º, n.º 1, do Regulamento Geral das Capitanias cita licenças numeradas na alínea ss) do n.º 1 do artigo 10.º e a alínea m) do artigo 11.º. O artigo 23.º, n.º 1, do Decreto-Lei n.º 44/2002 revogou os artigos 10.º e 11.º e não nomeia o 244.º. O n.º 2 do mesmo artigo mantém «todas as disposições legais correspondentes» até entrar em vigor a regulamentação prevista, desde que não contrariem o novo diploma, e o artigo 13.º do Decreto-Lei n.º 44/2002 dá ao capitão do porto competência para conceder licenças. A remissão aponta para uma lista revogada, mas a ressalva permite defender que a lista ainda serve para ler o artigo 244.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979"
+ ]
+}

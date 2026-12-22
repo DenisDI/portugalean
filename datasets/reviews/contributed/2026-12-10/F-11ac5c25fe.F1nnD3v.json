@@ -1,0 +1,19 @@
+{
+ "finding": "F-11ac5c25fe",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 54/2021 é uma medida temporária: o artigo 8.º diz que «produz efeitos até 31 de dezembro de 2021». O artigo 3.º da Portaria n.º 264/2021 manteve o regime em vigor em 2022, e o artigo 3.º da Portaria n.º 22/2023 manteve-o até 30 de junho de 2023. O artigo 4.º, n.º 4, ressalva a atividade contratualizada para 2021 e as atividades específicas do artigo 29.º do Decreto-Lei n.º 298/2007. O artigo 23.º, alínea a), do Decreto-Lei n.º 103/2023 revogou esse decreto-lei mais tarde, com efeitos a 1 de janeiro de 2024. Enquanto o regime se aplicou, a norma citada estava em vigor.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/54-2021-159174082",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/264-2021-174824636",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/22-2023-205822994",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2007-640665",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279"
+ ]
+}

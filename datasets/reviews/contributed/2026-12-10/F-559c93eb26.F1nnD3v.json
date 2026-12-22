@@ -1,0 +1,16 @@
+{
+ "finding": "F-559c93eb26",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 6.º-A, n.º 1, do Decreto-Lei n.º 28-B/2020, aditado pelo artigo 11.º do Decreto-Lei n.º 104/2021, pune «a contraordenação prevista na alínea q) do n.º 1 do artigo 2.º». O artigo 2.º, tal como sai na republicação anexa ao mesmo decreto-lei, não tem números: é um proémio seguido de alíneas. A alínea q) existe e trata do tráfego aéreo e dos aeroportos, e outros artigos do diploma citam-na bem, como «alínea q) do artigo 2.º». O engano está no «n.º 1». O Decreto-Lei n.º 66-A/2022 revogou o Decreto-Lei n.º 104/2021, mas o n.º 2 do seu artigo 2.º ressalva as alterações feitas a diplomas que não revoga expressamente, e o Decreto-Lei n.º 28-B/2020 não aparece no texto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-19",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}
