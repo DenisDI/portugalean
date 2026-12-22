@@ -2,7 +2,7 @@
  "finding": "F-4b2531ab61",
  "snapshot": "2026-12-10",
  "verdict": "uncertain",
- "note": "A alínea b) do n.º 2 do artigo 7.º da Portaria n.º 139/2007 manda registar por inscrição os estatutos das antigas pessoas coletivas de utilidade pública administrativa 'reformulados nos termos do n.º 2 do artigo 94.º' do Estatuto das IPSS. Esse número, uma regra transitória, obrigava essas instituições a reformar os estatutos, primeiro em seis meses e, na redação do Decreto-Lei n.º 29/86, 'no prazo que for fixado por portaria do Ministro do Trabalho e Segurança Social'. O artigo 6.º, alínea b), do Decreto-Lei n.º 172-A/2014 revogou os artigos 94.º a 96.º do Estatuto, e a republicação anexa imprime o artigo 94.º como '[Revogado]'. A remissão identifica estatutos reformados ao abrigo dessa regra e pode continuar a servir para os registar; mas o n.º 4 do artigo 5.º do mesmo decreto-lei obrigou as IPSS a adequar os estatutos no prazo de um ano, e é defensável que esta categoria de inscrição tenha ficado sem objeto.",
+ "note": "A alínea b) do n.º 2 do artigo 7.º do Regulamento de Registo aprovado em anexo à Portaria n.º 139/2007 manda registar por inscrição os estatutos das antigas pessoas coletivas de utilidade pública administrativa 'reformulados nos termos do n.º 2 do artigo 94.º' do Estatuto das IPSS. Esse número, uma regra transitória, obrigava essas instituições a reformar os estatutos, primeiro em seis meses, prazo que o Decreto-Lei n.º 386/83 prorrogou até 31 de dezembro de 1984, e, na redação do Decreto-Lei n.º 29/86, que revogou aquele decreto-lei (artigo 2.º), 'no prazo que for fixado por portaria do Ministro do Trabalho e Segurança Social'. O artigo 6.º, alínea b), do Decreto-Lei n.º 172-A/2014 revogou os artigos 94.º a 96.º do Estatuto, e a republicação anexa imprime o artigo 94.º como '[Revogado]'. A remissão identifica estatutos reformados ao abrigo dessa regra e pode continuar a servir para os registar; mas o n.º 4 do artigo 5.º do mesmo decreto-lei obrigou as IPSS a adequar os estatutos no prazo de um ano, e é defensável que esta categoria de inscrição tenha ficado sem objeto.",
  "reviewer": {
   "github": "F1nnD3v",
   "kind": "ai_agent",
@@ -13,6 +13,7 @@
   "https://diariodarepublica.pt/dr/detalhe/portaria/139-2007-518043",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1983-311401",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-1986-193821",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/386-1983-441524",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-2014-58900566"
  ]
 }
