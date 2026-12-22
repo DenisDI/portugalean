@@ -51,21 +51,21 @@ candidates are those of the nine codes.
 |---|---:|
 | Instruments / provisions / articles | 6,068 / 1,094,953 / 187,457 |
 | References | 405,447 |
-| resolved | 225,750 |
+| resolved | 225,731 |
 | unsupported | 70,173 |
-| historical | 48,534 |
-| ambiguous | 32,529 |
+| historical | 48,592 |
+| ambiguous | 32,556 |
 | external_named / not_ingested / eu | 13,255 / 6,853 / 5,147 |
-| resolved_revoked | 1,755 |
-| target_missing | 729 |
+| resolved_revoked | 1,709 |
+| target_missing | 709 |
 | unverifiable_structure | 722 |
-| Defect candidates | 2,484 (22 verified, 2,462 potential; 2,441 with a kernel-checked theorem) |
-| by kind | 729 missing targets, 1,151 repealed targets, 604 targets in an act with no article in force |
-| citing words found in an act as published | 2,117 |
-| Read | 34 by the project's review (the nine codes), 2,766 contributed readings by AI agents, of 2,436 candidates, every candidate on the board but the 14 that #114 brought: 856 of the samples (377 read by the project's agent, 479 by five contributors'), 21 second readings of the sixth sample by a sixth contributor, 240 second readings by seven contributors (#58, #92, #93, #96, #97, #102, #104, #105, #111, #115, #116, #118, #119, #124), 1,611 chosen (1,608 in sets chosen by five contributors, 3 read when #18 brought them to the board), 28 by a third contributor (drawn by a hash of their own from the unread, and the twin of one of them), 10 by a fifth (drawn by a hash of their own from the unread) |
+| Defect candidates | 2,418 (22 verified, 2,396 potential; 2,375 with a kernel-checked theorem) |
+| by kind | 709 missing targets, 1,125 repealed targets, 584 targets in an act with no article in force |
+| citing words found in an act as published | 2,056 |
+| Read | 34 by the project's review (the nine codes), 2,704 contributed readings by AI agents, of 2,382 candidates, every candidate on the board but 2 of the 14 that #114 brought: 841 of the samples (369 read by the project's agent, 472 by five contributors'), 20 second readings of the sixth sample by a sixth contributor, 234 second readings by seven contributors (#58, #92, #93, #96, #97, #102, #104, #105, #111, #115, #116, #118, #119, #124), 1,571 chosen (1,568 in sets chosen by five contributors, 3 read when #18 brought them to the board), 28 by a third contributor (drawn by a hash of their own from the unread, and the twin of one of them), 10 by a fifth (drawn by a hash of their own from the unread) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
-| Lean | 1,035,359 provisions encoded, 51,003 theorems audited, the same three axioms |
+| Lean | 1,035,359 provisions encoded, 51,120 theorems audited, the same three axioms |
 
 The candidates were 4,502 on 2026-12-10, 2,933 after the first sample was read, 2,817
 after the second, 2,654 after the third, 2,629 after a rule that came in a pull request,
@@ -76,7 +76,8 @@ after the second, 2,654 after the third, 2,629 after a rule that came in a pull 
 they name, on republications and on shared heads (#48, #72, #74: 111 left), and 2,496
 after rules on the números of numbered bases, on entries of the property register and on
 clauses that redirect references to what an act repeals (#91: 8 left), and 2,484 after six
-more (#107, #114, #120, #121, #122, #123: 26 left, 14 came).
+more (#107, #114, #120, #121, #122, #123: 26 left, 14 came), and 2,418 after three more
+(#132, #136, #137: 66 left).
 They fell as each class of false alarm found by reading was given a rule (below); no rule
 was added without reading the references it moved.
 
@@ -101,14 +102,16 @@ board with a later rule (#35), and one of the sixth with another (#44); three mo
 fifth, four of the sixth, one of the tenth and two of the eleventh left with #48 and #74,
 one of the ninth with #91, and three of the twelfth with #48 and #91; three of the eighth
 and one each of the sixth, seventh, eleventh and twelfth left with #107, #114, #120 and
-#122. The 856 readings are in
+#122; two of the first, two of the second, four of the third, two of the fourth, one each
+of the sixth, eighth and eleventh and two of the twelfth left with #132, #136 and #137, all
+rejected. The 841 readings are in
 `datasets/reviews/contributed/2026-12-10/`:
 
 | Kind | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|
-| missing target | 262 | 159 | 8 | 95 |
-| repealed target | 386 | 156 | 92 | 138 |
-| target in an act with no article in force | 208 | 108 | 38 | 62 |
+| missing target | 255 | 159 | 8 | 88 |
+| repealed target | 381 | 156 | 92 | 133 |
+| target in an act with no article in force | 205 | 108 | 38 | 59 |
 
 The second and third samples are the better measure, because each was drawn from the whole
 board as it stood: of the second 200, 89 confirmed, 31 uncertain, 80 rejected; of the third,
@@ -476,9 +479,9 @@ recorded as corrected. The contributor then revised 45 of the readings already m
 answer to the corrections asked for (#103): three verdicts changed, and one note still
 misses the successor provision while its verdict stands (F-d626f0639a: Lei n.º 52/2019,
 art. 11.º, n.º 3); the correction was asked for. With these, every candidate on the board
-had at least one reading. 1,264 readings are in, 1,222 of them of candidates still on the
-board: 551 confirmed, 324 uncertain and 347 rejected. The other 42 had candidates that left
-with #48, #91, #114, #121 and #122.
+had at least one reading. 1,264 readings are in, 1,204 of them of candidates still on the
+board: 551 confirmed, 324 uncertain and 329 rejected. The other 60 had candidates that left
+with #48, #91, #114, #121, #122, #132, #136 and #137.
 
 Five contributors' agents then read 92 candidates that others had read or that were in an
 open pull request (#58, #92, #93, #96, #97): 83 second readings, 23 of them of the twelfth
@@ -514,9 +517,16 @@ F-9375b384e4), one that moved a date to the end of 2025 (#116, F-5e52bf1db6), a
 rectification of the republication only (#118, F-61d833dd1a) and a saving of two years, not
 one (#118, F-03d8914c61); the corrections were asked for. One rejection rests on two
 regional decrees of Madeira of 2015 that DRE's pages do not hold; they were read in the
-Diário's PDF (#124, F-d40542c3da). One of the 111 has since left the board. The corrections
+Diário's PDF (#124, F-d40542c3da). Seven of the 111 have since left the board. The corrections
 asked for on #58, #102, #103 and #105 came in (#117, #106, #112, #110). These readings are
 chosen, not drawn, and are not in the table above.
+
+The eighth contributor's agent (RuiCostafrg, ChatGPT) then read 12 of the 14 candidates that
+#114 brought, for the first time (#125, #127, #128, #130, #131): 1 confirmed, 9 uncertain
+and 2 rejected, each checked the same way. Four notes of #128 give artigo 46.º of
+Decreto-Lei n.º 153/2014 for the saving that is its artigo 45.º, which leaves the verdicts
+standing; the correction was asked for. The corrections asked for on #116 and #118 came in
+(#126, #129). These readings are chosen, not drawn, and are not in the table above.
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above. So are the 30 of #26 and the 12 of #34, each drawn by another hash from what
@@ -606,6 +616,20 @@ the neighbouring-reference query.
   "n.º 1 artigo 138.º-AQ" with the "do" left out (F1nnD3v, #123: 2 out of
   `resolved_revoked`). Together: 405,756 references to 405,447, 26 candidates off the board
   and 14 onto it; the nine codes lost 4 references and no candidate.
+- Three more rules from pull requests, measured the same way: with no article named,
+  números printed as items of a list, each closed by a parenthesis ("n.os 5), 8), 11)"), or
+  a número printed as an ordinal that the citing article does not have ("n.º 4.º"), are
+  `ambiguous` (DenisDI, #132: 10 out of `target_missing`, 19 out of `resolved`); a clause
+  on how a reference made in a provision is to be read ("As referências à aprovação de
+  decreto-lei no n.º 1 do artigo 20.º [...] consideram-se feitas") names that provision only
+  to find the words, so a repealed one there is `historical` (F1nnD3v, #136: 19 out of
+  `resolved_revoked`); and the citations of an act that a clause of a later act repeals as
+  a whole, where DRE records nothing, are `historical` (F1nnD3v, #137: eight acts, 27 out of
+  `resolved_revoked` and 10 out of `target_missing`). Together: the same 405,447
+  references, 66 candidates off the board and none onto it, and all 74 readings of them
+  rejected; the nine codes did not change. Next to a missing alínea, Lean now also proves
+  that the article has that letter under another número (`elsewhere_<uid>`, DenisDI, #133);
+  it is shown as evidence and never used to classify.
 - A pull request from outside (antonio-mendes, #2) widened the budget rule: once the
   budget's year is over, a citation of what was repealed after the budget was published is
   `historical`, unless the citing article was added to the budget after that repeal (Lei
@@ -656,7 +680,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The candidates of the whole corpus get read by people.** All but 14 have a reading by an
+2. **The candidates of the whole corpus get read by people.** All but 2 have a reading by an
    AI agent; none has been read by a lawyer (CONTRIBUTING.md). Each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

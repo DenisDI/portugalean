@@ -1,9 +1,0 @@
-{
- "finding": "F-523fc9dcdd",
- "snapshot": "2026-12-10",
- "verdict": "rejected",
- "note": "The program misread the structure of the act. Portaria n.º 334/84 as published is divided into números headed '1.º', '2.º', '11.º' and so on, which DRE's consolidated text shows as 'Artigo'; Portaria n.º 900/85 itself calls them 'os n.os 1.º, 4.º, 12.º e 15.º da Portaria n.º 334/84'. In n.º 11.º, alínea c), 'com excepção da referida na alínea d) do n.º 2.º' therefore cites n.º 2.º of the portaria, whose alínea d) is 'Aptidão física adequada.', one of the condições gerais de promoção the sentence speaks of. Portaria n.º 900/85 does not change n.º 2.º or n.º 11.º, so the reference is sound. The portaria itself, in n.º 14.º, alínea a), speaks of the 'condição geral de promoção referida na alínea d) do n.º 2.º desta portaria'.",
- "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
- "date": "2026-12-16",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258", "https://diariodarepublica.pt/dr/detalhe/portaria/900-1985-170495"]
-}

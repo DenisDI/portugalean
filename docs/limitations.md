@@ -8,7 +8,7 @@ What the results do not show, and what a reader should check before relying on t
   it as "texto consolidado, sem valor legal". It is an editorial product of INCM. An error
   in the consolidation appears here as an error in the law. The acts as published were read
   for the 34 candidates of the nine codes and, by AI agents, for every candidate of the whole
-  corpus but 14, thirteen samples of 952 in all among them; no person has read the whole-corpus evidence.
+  corpus but 2, thirteen samples of 952 in all among them; no person has read the whole-corpus evidence.
 - **DRE has no documented API.** The pipeline uses the internal endpoints of the website
   (docs/research.md, Part 2). They can change without notice; the client then stops with an
   error instead of ingesting something else.
@@ -102,8 +102,8 @@ What the results do not show, and what a reader should check before relying on t
 `make full` runs the same pipeline on the 6,068 consolidated diplomas. What applies to the
 nine codes applies there, and more:
 
-- **None of it was read by a lawyer.** Of 2,484 candidates, 34 have the
-  project's review and 2,436 a contributed reading by an AI agent. Of those, 1,547 were chosen,
+- **None of it was read by a lawyer.** Of 2,418 candidates, 34 have the
+  project's review and 2,382 a contributed reading by an AI agent. Of those, 1,508 were chosen,
   not drawn, and 33 were drawn by two contributors, each by a hash of their own, from what was
   still unread: neither is a measure of the rate on the board. Twice, 200 were drawn
   from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31
@@ -213,7 +213,7 @@ nine codes applies there, and more:
   CPU time) on the laptop it was developed on. Kernel evaluation costs roughly
   0.3 ms per tree node per theorem, so the design of a few large theorems per instrument
   matters at scale. The whole consolidated corpus builds too (`make full`: 1,035,359
-  provisions, 51,003 theorems). There 43 candidates have no theorem, all of them relative
+  provisions, 51,120 theorems). There 43 candidates have no theorem, all of them relative
   citations ("alínea anterior" inside a subalínea, "número seguinte") for which the model
   has neither a target key nor a proof on the citing side.
 

@@ -1,9 +1,0 @@
-{
- "finding": "F-b2bd2efdd0",
- "snapshot": "2026-12-10",
- "verdict": "rejected",
- "note": "Not a defect of the law. Portaria n.º 550-E/2004, artigo 38.º, n.º 2, cites the 'certificado de qualificação profissional, a que se refere a alínea c) do n.º 1'; n.º 1 as published has alíneas a) to c), and c) is that certificate. Portaria n.º 781/2006 rewrote n.º 1 of artigo 38.º, giving new wording to a) and b) and printing 'c) ...' and '2 - ...', so alínea c) and the citing n.º 2 stand as in 2004. The missing alínea is a gap in the consolidated text the program read, not in the acts as published: an error to report to DRE.",
- "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
- "date": "2026-12-16",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/550-e-2004-238851", "https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602"]
-}

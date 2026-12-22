@@ -1,9 +1,0 @@
-{
- "finding": "F-6a6d8a39fb",
- "snapshot": "2026-12-10",
- "verdict": "rejected",
- "note": "A spent act citing the law of its time. Portaria n.º 318/2011 approved the SIPAC regulation, whose artigo 13.º, n.º 1, says the policy follows 'o estabelecido no artigo 15.º do Decreto-Lei n.º 20/96, de 19 de Março'; its artigo 3.º says the portaria 'entra em vigor a 1 de Janeiro de 2012 e cessa os seus efeitos em 31 de Dezembro de 2013, sem prejuízo da eficácia dos contratos celebrados'. Decreto-Lei n.º 162/2015, artigo 12.º, alínea a), repealed Decreto-Lei n.º 20/96 except artigos 6.º to 11.º 'sem prejuízo da sua aplicação às campanhas executadas até dezembro de 2013 para efeitos do respetivo encerramento', which are exactly the campaigns this portaria governed. DRE lists the portaria as in force, but by its own artigo 3.º it stopped having effect at the end of 2013.",
- "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
- "date": "2026-12-16",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/318-2011-145008", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2015-70014794"]
-}
