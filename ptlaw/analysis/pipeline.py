@@ -305,6 +305,91 @@ _REPUBLISHES = re.compile(r"\bÉ\s+republicad[oa]\b[^\n]{0,500}")
 _REPUBLISHED = re.compile(r"\b(?:é|são)\s+republicad[oa]s?\b", re.IGNORECASE)
 _ACT_NUMBER = re.compile(rf"(?<![\w/])(\d{{1,4}}(?:{_ACT_SUFFIX})?)/(\d{{4}}|\d{{2}})(?:/([AM12]))?(?![\w/])", re.IGNORECASE)
 _READ_AS = re.compile(r"\b(?:consideram|entendem|têm|reportam)-se\b|\bdevem\s+(?:considerar|entender|ter)-se\b|\bpassam\s+a\s+(?:considerar|entender)-se\b", re.IGNORECASE)
+# A clause may repeal an act as a whole without DRE recording it: "São revogados: a) O Decreto-Lei
+# n.º 381/98, de 27 de novembro, alterado pelos Decretos-Leis n.os 20/2007, de 23 de janeiro, e
+# 288/2009, de 8 de outubro, com exceção do artigo 33.º e do artigo 38.º, que se mantêm em vigor até
+# à entrada em vigor do despacho e da portaria [...]" (Decreto-Lei n.º 171/2015, art. 38.º); "É
+# revogada a Portaria n.º 550-E/2004, de 21 de maio, na sua redação atual, e a Portaria n.º 91/2012,
+# de 30 de março" (Portaria n.º 242/2012, art. 32.º). DRE shows every article of both in force. The
+# clause is read only where the sentence begins with the verb and each act is named as a whole,
+# followed by nothing but its date, its wording, the acts that amended it and the articles it keeps.
+# Each of these says more: "Sem prejuízo do disposto no artigo anterior, é revogado o Decreto-Lei
+# n.º 145/2009" (Decreto-Lei n.º 29/2024, art. 53.º), whose artigo 52.º keeps parts of it in force;
+# "com exceção do n.º 1 do artigo 44.º-A" (Decreto-Lei n.º 139/2019, art. 39.º) keeps part of an
+# article; "com efeitos a partir de 31 de julho de 2017" (Portaria n.º 181/2017, art. 8.º) and "de
+# acordo com a calendarização de produção de efeitos fixada no artigo seguinte" (Decreto-Lei
+# n.º 55/2018, art. 37.º) put the repeal off.
+_REPEAL_VERB = re.compile(r"(?:^|[\r\n])[ \t]*(?:\d+[ \t]*-[ \t]*)?(?:É[ \t]+revogad[oa]|São[ \t]+revogad[oa]s|Revogam?-se)\b[ \t]*:?", re.IGNORECASE)
+_REPEAL_END = re.compile(r"\.(?=\s*(?:$|[\r\n]))|[\r\n]+\s*\d+\s*-\s")
+# What comes before each act of the list: the verb, "; b) O", ", e a".
+_REPEALED_ITEM = re.compile(r"(?:\A\s*|[:;,]\s*|[\r\n]\s*|\s+e\s+)(?:[a-z]{1,2}\)\s*)?[oa]s?\s+\Z", re.IGNORECASE)
+# Where the words about one act end: "; b)", a line break before "c)", or another thing repealed,
+# as in "e o n.º 5.º da Portaria n.º 83/98" (Portaria n.º 195/98). Not "a" between two articles:
+# "com excepção dos artigos 16.º a 22.º e 29.º" (Decreto-Lei n.º 18/2008, art. 14.º).
+_REPEALED_ITEM_END = re.compile(r";|[\r\n]|[,;]?\s+(?:e\s+)?[oa]s?\s+(?=[^\d\s])", re.IGNORECASE)
+_REPEALED_TAIL_WORD = re.compile(
+    r"na|sua|reda[cç]{1,2}ão|atual|actual|(?:alterad|republicad|re(?:c)?tificad)[oa]s?|pel[oa]s?|e|de"
+    r"|janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro"
+    r"|n\.\s?[ºo°]s?|n\.os|leis|decretos-leis|decretos|legislativos|regionais|regulamentares|portarias|declara[cç](?:ão|ões)|re(?:c)?tificação"
+    r"|\d[\d.]*(?:-[a-z]{1,2}\d*)?(?:/\d{2,4}(?:/[am12])?)?",
+    re.IGNORECASE,
+)
+_REPEAL_KEEPS = re.compile(r"[,\s]+com\s+exce(?:p)?ção\s+(.*?)(?:,\s*(?:os\s+quais|que)\s+se\s+mant[eêé]m\s+em\s+vigor\b.*)?\Z", re.IGNORECASE | re.DOTALL)
+_KEPT_WORD = re.compile(r"d[oa]s?|n[oa]s?|disposto|seus?|artigos?|e|a|\d+\.º(?:-[A-Z]{1,3})?", re.IGNORECASE)
+# Words by which the repealing act keeps something of what it repeals: "A regulamentação vigente e
+# relativa aos decretos-leis revogados nos termos do artigo anterior, bem como as respetivas
+# disposições sancionatórias, mantém-se em vigor" (Decreto-Lei n.º 15/2022, art. 306.º), under which
+# DRE keeps artigo 8.º-A of Decreto-Lei n.º 138-A/2010 in force.
+_KEEPS_IN_FORCE = re.compile(
+    r"\bmant[eéê]m-se\b[^.;]{0,40}?\b(?:vigor|vigência|aplica)|\bcontinua(?:m)?\s+(?:em\s+vigor|a\s+(?:vigorar|aplicar|ser\s+aplicáve|produzir))|\bsubsiste(?:m)?\b",
+    re.IGNORECASE,
+)
+# A line that names the repealed act again and puts the repeal off or keeps part of it.
+_PUTS_OFF = re.compile(r"efeito|vigor|aplica|prejuízo|exce(?:p)?[çc]|salvo|transit", re.IGNORECASE)
+
+
+def _kept_articles(words: str) -> set[str] | None:
+    """The article designations in "do artigo 33.º e do artigo 38.º" or "dos artigos 16.º a 22.º e
+    29.º" (None if the words keep anything else)."""
+    tokens = re.findall(r"[^\s,]+", words)
+    if not re.search(r"\bartigos?\b", words, re.IGNORECASE) or not all(_KEPT_WORD.fullmatch(token) for token in tokens):
+        return None
+    kept: set[str] = set()
+    previous, ranged = "", False
+    for token in tokens:
+        number = re.fullmatch(r"(\d+)\.º(-[A-Z]{1,3})?", token)
+        if number:
+            designation = number.group(1) + (number.group(2) or "")
+            if ranged and previous.isdigit() and designation.isdigit():
+                kept.update(str(n) for n in range(int(previous), int(designation) + 1))
+            kept.add(designation)
+            previous, ranged = designation, False
+        elif token.lower() == "a":
+            ranged = True
+    return kept
+
+
+def _whole_act_repeals(text: str) -> list[tuple[dict, frozenset[str], tuple[int, int]]]:
+    """The acts that a clause in ``text`` repeals as a whole: (act info as ``_act_info`` gives it,
+    the designations of the articles the clause keeps, the span of the clause)."""
+    out = []
+    for verb in _REPEAL_VERB.finditer(text):
+        end = _REPEAL_END.search(text, verb.end())
+        span = (verb.start(), end.start() if end else len(text))
+        clause = text[verb.end() : span[1]]
+        for act in _ACT.finditer(clause):
+            if not _REPEALED_ITEM.search(clause, 0, act.start()):
+                continue
+            tail = _REPEALED_ITEM_END.split(clause[act.end() :], maxsplit=1)[0]
+            kept: set[str] | None = set()
+            keeps = _REPEAL_KEEPS.search(tail)
+            if keeps:
+                kept = _kept_articles(keeps.group(1))
+                tail = tail[: keeps.start()]
+            words = re.findall(r"[^\s,()]+", _ACT.sub(" ", tail))
+            if kept is not None and all(_REPEALED_TAIL_WORD.fullmatch(word) for word in words):
+                out.append((_act_info(act), frozenset(kept), span))
+    return out
 
 
 def _act_number(numero: str | None) -> tuple[str, str]:
@@ -521,6 +606,69 @@ class Corpus:
             by_number = redirecting_acts.get(row["amending_url"], {}).get(self.prov[row["provision_id"]]["instrument_id"], "") if repealers[row["provision_id"]] == {row["amending_url"]} else ""
             self.redirected[row["provision_id"]] = redirecting.get(row["amending_url"]) or by_number
             self.repealed_by[row["provision_id"]] = row["amending_url"]
+        # Acts that a clause of another act repeals as a whole where DRE recorded nothing of it:
+        # the act -> (the clause, the designations of the articles it keeps).
+        self.repeal_clause: dict[str, tuple[str, frozenset[str]]] = {}
+        self._read_repeal_clauses(repealers)
+
+    def _read_repeal_clauses(self, repealers: dict[str, set[str]]) -> None:
+        """Fill ``repeal_clause`` from the clauses ``_whole_act_repeals`` reads, in articles in force.
+        DRE may have left an act in force on purpose, so a clause counts only where DRE shows its
+        repeal on no article of the act, no article was changed after the clause was published,
+        and the repealing act names the act nowhere else but to repeal it, and keeps nothing in
+        force: "1 - É revogado o Decreto-Lei n.º 564/99, de 21 de dezembro. 2 - Sem prejuízo do
+        disposto no número anterior, até à regulação das matérias [...], continua a aplicar-se, com
+        as necessárias adaptações, o regime previsto do Decreto-Lei n.º 564/99" (Decreto-Lei
+        n.º 111/2017, art. 22.º), whose artigo 20.º names it again for the staff of its career."""
+        found: dict[str, list[tuple[str, frozenset[str], tuple[int, int]]]] = defaultdict(list)
+        for (inst_id, body), ids in self.articles.items():
+            if (inst_id, body) in self.reprints:
+                continue
+            for art in ids:
+                text = self.prov[art]["text"] or ""
+                if self.prov[art]["status"] != "in_force" or "revog" not in text.lower():
+                    continue
+                quoted = _quoted_spans(text)
+                for info, kept, span in _whole_act_repeals(text):
+                    named = _acts_numbered(self, info)
+                    if len(named) == 1 and named[0]["id"] != inst_id and not any(lo <= span[0] < hi for lo, hi in quoted):
+                        found[named[0]["id"]].append((art, kept, span))
+        for act_id, clauses in found.items():
+            act = self.instruments[act_id]
+            own = [art for body in self.bodies[act_id] for art in self.articles[(act_id, body)]]
+            for art, kept, span in clauses:
+                repealing = self.instruments[self.prov[art]["instrument_id"]]
+                published = repealing["publication_date"] or ""
+                if not (act["publication_date"] or "9") < published or (self.prov[art]["valid_from"] or "") > repealing["as_of"]:
+                    continue
+                if any(repealing["original_url"] in repealers.get(own_art, ()) or (self.prov[own_art]["version_date"] or "") > published for own_art in own):
+                    continue
+                if not any(self.prov[own_art]["status"] == "in_force" for own_art in own) or self._keeps_or_names(repealing, act_id, art, span):
+                    continue
+                self.repeal_clause[act_id] = (f"{self.prov[art]['label']} of {repealing['tipo_diploma']} n.º {repealing['numero']}", kept)
+                break
+
+    def _keeps_or_names(self, repealing: dict, act_id: str, clause_article: str, span: tuple[int, int]) -> bool:
+        """Whether, outside the clause, the repealing act keeps anything in force, or names the act
+        it repeals in a line that does not repeal it or that puts the repeal off."""
+        for body in self.bodies[repealing["id"]]:
+            for art in self.articles[(repealing["id"], body)]:
+                text = self.prov[art]["text"] or ""
+                lo, hi = span if art == clause_article else (0, 0)
+                if any(not lo <= match.start() < hi for match in _KEEPS_IN_FORCE.finditer(text)):
+                    return True
+                for match in _ACT.finditer(text):
+                    if lo <= match.start() < hi or [inst["id"] for inst in _acts_numbered(self, _act_info(match))] != [act_id]:
+                        continue
+                    line = re.split(r"[\r\n]", text[max(text.rfind("\n", 0, match.start()), text.rfind("\r", 0, match.start())) + 1 :], maxsplit=1)[0]
+                    if not re.search(r"revog", line, re.IGNORECASE) or _PUTS_OFF.search(line):
+                        return True
+        return False
+
+    def repealed_by_clause(self, article: sqlite3.Row | dict) -> str:
+        """The clause that repealed the article's act as a whole, where DRE shows neither ("" if none)."""
+        entry = self.repeal_clause.get(article["instrument_id"])
+        return entry[0] if entry and article["designation"] not in entry[1] else ""
 
     def _reprints_by_text(self) -> None:
         """Annexes that reprint an act named, by its number, in a sentence of the citing act that
@@ -978,6 +1126,9 @@ def resolve_citation(ctx: ArticleContext, index: int) -> list[tuple[Target, bool
             repealer = ctx.corpus.repealed_as_a_whole_by(ctx.inst)
             if repealer:
                 target.note = f"by DRE's notes {repealer} repealed the citing act as a whole, and DRE still shows this article in force; was: {target.status} ({target.note})".replace(" ()", "")
+                target.status = M.HISTORICAL
+            elif clause := ctx.corpus.repealed_by_clause(ctx.article):
+                target.note = f"{clause} repeals the citing act as a whole, which DRE does not record; was: {target.status} ({target.note})".replace(" ()", "")
                 target.status = M.HISTORICAL
         home = ctx.corpus.reprint_of(ctx.article)
         if home and target.status in (M.TARGET_MISSING, M.RESOLVED_REVOKED, M.RESOLVED_SUSPENDED):
