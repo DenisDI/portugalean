@@ -1159,10 +1159,11 @@ def resolve_citation(ctx: ArticleContext, index: int) -> list[tuple[Target, bool
         # citing article is a coincidence, as with a base. An ordinal, "referidos no n.º 4.º"
         # (Portaria n.º 334/84, n.º 9.º), is a point of an act divided into números; but older
         # acts print their own números so ("As atribuïções dos n.os 1.º, 3.º e 4.º", Código
-        # Administrativo, art. 25.º), so only a miss is in doubt. Historical readings stay.
+        # Administrativo, art. 25.º), so only a miss is in doubt. A number past the article's
+        # last número is in doubt too, however it is printed. Historical readings stay.
         if (target.status in (M.RESOLVED, M.TARGET_MISSING, M.RESOLVED_REVOKED, M.RESOLVED_SUSPENDED)
                 and target.method == "same_article" and citation.numero and citation.numero.kind == "numero"
-                and (form := _not_a_numero_of_the_article(ctx, citation.numero, target))):
+                and (form := _not_a_numero_of_the_article(ctx, citation, target))):
             target = Target(M.AMBIGUOUS, "explicit", ref_type="relative", note=form)
         if target.status == M.RESOLVED_REVOKED:
             cited = ctx.corpus.prov[target.target_id]
@@ -1229,8 +1230,9 @@ def _check_annex_reference(ctx: ArticleContext, citation: Citation, combo: dict,
     target.note = f"'{target.instrument_text}' in the annex refers to the decree-law, which has the cited provision"
 
 
-def _not_a_numero_of_the_article(ctx: ArticleContext, numero: Token, target: Target) -> str:
-    """Why a número with no article named may not be one of the citing article, by how it is printed."""
+def _not_a_numero_of_the_article(ctx: ArticleContext, citation: Citation, target: Target) -> str:
+    """Why a número with no article named may not be one of the citing article, by how it is printed or how high it is."""
+    numero = citation.numero
     if not numero.items:
         return ""
     # The número itself is absent, not an alínea of a número that is there. The tokenizer
@@ -1245,6 +1247,17 @@ def _not_a_numero_of_the_article(ctx: ArticleContext, numero: Token, target: Tar
         first = ctx.corpus.prov.get(f"{ctx.article['id']}/n-1")
         if first is None or not re.match(r"\s*1\)", first["text"] or ""):
             return "números printed as items of a list, each closed by a parenthesis, and no article named"
+    # Past the citing article's last número, a bare "n.º N" counts something else: "entre o
+    # n.º 1 e o n.º 40" (Portaria n.º 316/2023, regulamento, art. 17.º, n.º 2) are the numbers
+    # of a draw, "no eixo n.º 4" (Portaria n.º 392-A/2008, regulamento, art. 1.º) is a
+    # programme's axis. A gap below the last número stays missing, and so does "alínea m) do
+    # n.º 1" (Decreto Regulamentar Regional n.º 21/2023/A, art. 8.º, n.º 4), which describes
+    # the inside of an article.
+    if absent and citation.alinea is None and citation.sub is None and (number := re.match(r"\d+", target.numero)):
+        numeros = [ctx.corpus.prov[c] for c in ctx.corpus.children.get(ctx.article["id"], ())]
+        last = max((int(m.group()) for n in numeros if n["kind"] == "numero" and (m := re.match(r"\d+", n["designation"] or ""))), default=0)
+        if int(number.group()) > last:
+            return f"no article named, and the citing article {f'ends at n.º {last}' if last else 'has no números'}: the number may count something else"
     return ""
 
 
