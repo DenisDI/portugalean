@@ -1,0 +1,9 @@
+{
+ "finding": "F-a8a895b80b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea c) do n.º 2 do artigo 98.º do CSC, na redação do Decreto-Lei n.º 53/2011, admite «o balanço do primeiro semestre do exercício em curso», «caso a sociedade esteja obrigada a divulgar contas semestrais nos termos do n.º 1 do artigo 246.º do Código dos Valores Mobiliários». A Lei n.º 99-A/2021 revogou os artigos 243.º a 248.º-B do CVM (artigo 21.º, alínea g)) e pôs a informação semestral no novo artigo 29.º-J, sem regra que mande ler a remissão antiga como feita ao artigo novo. O Decreto-Lei n.º 114-D/2023 alterou depois o artigo 98.º e deixou o n.º 2 como estava («2 - [...]»), e o texto em vigor ainda cita o artigo 246.º.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1986-220107", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2011-276804", "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-dc9a5735a0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 11.º define quando é favorável o estado de conservação de uma espécie «para efeitos do disposto na alínea i) do número anterior», mas o n.º 2 só tem as alíneas a) a c) e trata dos habitats; a definição de «Estado de conservação de uma espécie» está na alínea i) do n.º 1. O Decreto-Lei n.º 245/2009 (artigo 2.º) e o Decreto-Lei n.º 13/2016 (artigo 37.º) deram nova redação ao artigo 11.º e mantiveram o n.º 3 como estava («3 - ...»). A remissão devia ser para a alínea i) do n.º 1 e continua errada no texto em vigor.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2008-454822", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2009-490409", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2016-73807560"]
+}

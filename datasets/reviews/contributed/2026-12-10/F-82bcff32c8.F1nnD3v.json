@@ -1,0 +1,9 @@
+{
+ "finding": "F-82bcff32c8",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "No texto publicado, o artigo 17.º tem dois números com o algarismo 2: o primeiro enumera nas alíneas a) a g) o que cabe à Repartição Administrativa, e o segundo diz que «a Secção Administrativa exerce as competências referidas nas alíneas a) a f) do número anterior, competindo ao Núcleo Técnico exercer a competência prevista na alínea g)». O número anterior é o primeiro n.º 2, que tem essas alíneas, por isso a remissão tem alvo; o erro está só na numeração repetida, que levou o programa a procurar as alíneas no n.º 1. A Declaração de Rectificação n.º 209/93 corrigiu outros artigos e não tocou no 17.º.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/29-1993-660738", "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/209-1993-664532"]
+}

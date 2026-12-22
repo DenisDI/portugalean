@@ -1,0 +1,9 @@
+{
+ "finding": "F-201d808bb4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea b) do n.º 1 do artigo 10.º prevê uma portaria para o «requerimento de suspensão da desocupação do locado, previsto no n.º 3 do artigo 15.º-M» do NRAU. A Lei n.º 56/2023 deu nova redação ao artigo 15.º-M (artigo 36.º), que agora remete para os artigos 863.º a 865.º do CPC, e revogou os seus n.os 2 a 4 (artigo 53.º, alínea c)), com efeitos 120 dias após a entrada em vigor (artigo 54.º, n.º 1, alínea b)). A mesma lei alterou o artigo 10.º do Decreto-Lei n.º 1/2013 (artigo 38.º), revogou as suas alíneas a) e d) (artigo 53.º, alínea e)) e manteve a alínea b) («b) [...]»), que continua a citar o n.º 3 revogado.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2013-588827", "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"]
+}

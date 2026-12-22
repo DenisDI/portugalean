@@ -1,0 +1,9 @@
+{
+ "finding": "F-ff680ac76b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 4.º torna elegíveis as despesas em ativos intangíveis «efetuadas nos períodos referidos nos n.os 1 e 4 do artigo 3.º», isto é, entre 1 de junho e 31 de dezembro de 2013 ou no período equivalente de quem não usa o ano civil como período de tributação. O crédito era deduzido no período de tributação iniciado em 2013, com reporte por cinco períodos (artigo 3.º, n.os 3 e 6). A Lei n.º 2/2020 revogou o artigo 3.º (artigo 386.º, alínea c)) quando esses períodos já tinham passado, e o artigo 4.º só serve para delimitar esse crédito. A remissão já não tem efeito prático e não é um defeito a corrigir.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/49-2013-497799", "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"]
+}

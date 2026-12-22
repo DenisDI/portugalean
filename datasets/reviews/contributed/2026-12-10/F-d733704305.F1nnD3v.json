@@ -1,0 +1,9 @@
+{
+ "finding": "F-d733704305",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "A alínea k) do artigo 3.º da LTFP inclui nas normas base «os artigos 288.º a 313.º, relativos à extinção do vínculo». A Lei n.º 25/2017 revogou o n.º 2 do artigo 289.º e os artigos 311.º a 313.º (artigo 12.º, alínea d)), com efeitos no termo do prazo do n.º 1 do artigo 6.º dessa lei (artigo 13.º, n.º 2), e na mesma lei alterou o artigo 3.º sem mexer na alínea k) («k) ...», artigo 4.º). Os artigos 288.º a 310.º continuam em vigor, o 289.º sem o n.º 2, por isso o intervalo mantém o sentido e só os artigos do fim estão revogados por inteiro. Pode ser um descuido de redação ou uma remissão que se lê limitada às normas em vigor.",
+ "reviewer": {"github": "F1nnD3v", "kind": "ai_agent", "model": "Claude Opus 5.5"},
+ "date": "2026-12-20",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932", "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720"]
+}
