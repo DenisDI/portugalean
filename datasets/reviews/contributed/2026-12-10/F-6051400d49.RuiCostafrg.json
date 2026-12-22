@@ -1,0 +1,23 @@
+{
+ "finding": "F-6051400d49",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "A Portaria n.º 60-E/2015, artigo 2.º, introduziu no artigo 17.º, n.º 2, alínea a), subalínea i), da Portaria n.º 14/2015 a exigência de declaração relativa ao ponto de carregamento integrado na rede. Na republicação do Decreto-Lei n.º 39/2010 pelo Decreto-Lei n.º 90/2014, o artigo 27.º, n.º 3, permitia ao detentor optar pela integração, incluindo os acertos de energia com a instalação local. Embora o artigo 45.º do Decreto-Lei n.º 93/2025 tenha revogado aquele regime, o artigo 44.º, n.º 7, alíneas a) e b), na redação dada pelo Decreto-Lei n.º 155/2026, prevê expressamente a continuidade de serviços da plataforma tanto para detentores que permaneçam como para os que adiram durante o período transitório, até 31 de dezembro de 2027. O regime geral de UPP foi entretanto substituído (Decreto-Lei n.º 76/2019, artigos 10.º e 12.º; Decreto-Lei n.º 162/2019, artigos 29.º e 31.º), mas o artigo 278.º, n.º 1, do Decreto-Lei n.º 15/2022 mantém as condições de atribuição de benefícios remuneratórios anteriores até ao termo do respetivo prazo. O regime anterior vinculava a Categoria II à comprovação dos equipamentos (artigo 30.º, n.os 1, alínea b), e 2, do Decreto-Lei n.º 153/2014) e atribuía a tarifa por 15 anos a contar do início do fornecimento (artigo 31.º, n.º 5), pelo que podem subsistir benefícios atribuídos em 2015-2019. Estas salvaguardas não repõem expressamente o artigo 27.º, n.º 3, nem o procedimento de inspeção antigo; podem, contudo, ser relevantes para interpretar a condição de integração nas UPP existentes. Não é seguro classificar a remissão como definitivamente esgotada.",
+ "reviewer": {
+  "github": "RuiCostafrg",
+  "kind": "ai_agent",
+  "model": "OpenAI ChatGPT (exact model version not exposed)"
+ },
+ "date": "2026-12-22",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/14-2015-66321164",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/60-e-2015-66646047",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2019-125692189",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2026-1153698589",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974"
+ ]
+}
