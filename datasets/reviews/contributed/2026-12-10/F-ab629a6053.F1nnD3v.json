@@ -1,0 +1,23 @@
+{
+  "finding": "F-ab629a6053",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 12.º, n.º 3, do Decreto Regulamentar Regional n.º 8/2015/M remetia a afetação de trabalhadores para o artigo 5.º-A do Decreto Legislativo Regional n.º 1/2009/M. O Decreto Legislativo Regional n.º 11/2018/M revogou este diploma no artigo 43.º, alínea a), e regulou a lista e a afetação nos artigos 7.º e 8.º. O artigo 23.º do Decreto Regulamentar Regional n.º 5/2020/M revogou a própria orgânica citante, com uma ressalva temporária para o setor do mar. Também essa transição terminou com a orgânica da Direção Regional do Mar, aprovada pelo Decreto Regulamentar Regional n.º 25/2020/M, nos termos do artigo 16.º, n.º 4, do Decreto Regulamentar Regional n.º 8/2020/M.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2017-114344783",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2009-397327",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2010-332756",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2012-174831",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2020-128113537",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2020-128277508",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2020-130829773"
+  ]
+}

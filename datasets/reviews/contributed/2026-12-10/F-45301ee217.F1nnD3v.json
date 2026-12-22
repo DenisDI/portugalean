@@ -1,0 +1,20 @@
+{
+  "finding": "F-45301ee217",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "A alínea e) do n.º 1 do artigo 3.º do Estatuto do Jornalista, na redação da Lei n.º 64/2007, inclui na enumeração a alínea g) do n.º 2 do artigo 1.º da Lei n.º 64/93. Era aí que a Lei n.º 28/95 identificava o deputado ao Parlamento Europeu. O artigo 24.º, n.º 1, alínea b), da Lei n.º 52/2019 revogou a Lei n.º 64/93 e a ressalva do n.º 2 abrange os membros dos governos regionais da alínea b). O cargo de deputado europeu figura agora no artigo 2.º, n.º 1, alínea h), sem que a remissão para a antiga alínea g) tenha sido atualizada.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/1-1999-196219",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-2007-629452",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407",
+    "https://diariodarepublica.pt/dr/detalhe/lei/28-1995-434626",
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220",
+    "https://diariodarepublica.pt/dr/detalhe/lei/52-2019-123610180"
+  ]
+}

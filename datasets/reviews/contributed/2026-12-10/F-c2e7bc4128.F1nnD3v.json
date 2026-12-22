@@ -1,0 +1,18 @@
+{
+  "finding": "F-c2e7bc4128",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Na redação do Decreto-Lei n.º 214-G/2015, a consulta ao Supremo Tribunal Administrativo constava do artigo 93.º, n.º 1, alínea b), do CPTA e o n.º 2 remetia para o número anterior. O artigo 6.º da Lei n.º 118/2019 intercalou um novo n.º 2 e passou o anterior a n.º 3. Na republicação que integra essa lei por força do artigo 12.º, n.º 2, o anexo III imprime no n.º 3 «alínea b) do n.º 1». A consolidação do Diário da República conservou indevidamente «do número anterior».",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756",
+    "https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/54-2019-125560174"
+  ]
+}

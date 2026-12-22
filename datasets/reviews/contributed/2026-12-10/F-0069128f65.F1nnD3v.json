@@ -1,0 +1,17 @@
+{
+  "finding": "F-0069128f65",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Para receberem o subsídio dos artigos 2.º e 3.º do Decreto Legislativo Regional n.º 1/2012/M, os dirigentes de Porto Santo tinham de optar pela remuneração base de origem, segundo a norma interpretativa do artigo 4.º, n.os 1 e 2. O artigo 3.º deu nova redação ao artigo 1.º do Decreto Legislativo Regional n.º 2/92/M e fixou em 15 % o subsídio dos trabalhadores da Junta de Freguesia. O artigo 56.º, n.os 1 e 3, do Decreto Legislativo Regional n.º 17/2015/M revogou os artigos 2.º e 3.º e voltou a alterar o mesmo artigo 1.º. Os artigos 74.º e 98.º do Decreto Legislativo Regional n.º 8/2025/M mantêm o subsídio em 2026. A remissão pode identificar o regime de 2012 para efeitos de pagamentos antigos ou manter a exigência de opção para os dirigentes abrangidos pelo regime atual.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2012-553469",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2015-72991305",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451"
+  ]
+}

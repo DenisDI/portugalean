@@ -1,0 +1,19 @@
+{
+  "finding": "F-ffb468f9fa",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 244.º, n.º 1, do Regulamento Geral das Capitanias inclui a licença para desembarcar cinzas, prevista no ponto 2) da alínea ss) do n.º 1 do artigo 10.º. O artigo 23.º, n.º 1, do Decreto-Lei n.º 44/2002 revogou os artigos 10.º e 11.º, mas o n.º 2 mantém as disposições correspondentes compatíveis até entrar em vigor a regulamentação prevista. O artigo 13.º, n.º 6, alínea d), prevê a concessão de licenças por referência a uma tabela ou a legislação especial. Fica por saber se a ressalva abrange esta licença.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979",
+    "https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091",
+    "https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2014-55235835"
+  ]
+}

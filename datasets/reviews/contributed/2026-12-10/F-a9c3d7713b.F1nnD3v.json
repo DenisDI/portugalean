@@ -1,0 +1,16 @@
+{
+  "finding": "F-a9c3d7713b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 11.º, n.º 4, do Decreto-Lei n.º 99/2001 liga a transferência do património das escolas à integração prevista nos artigos 2.º e 3.º. O artigo 13.º, n.º 2, do Decreto-Lei n.º 175/2004 revogou o artigo 2.º do diploma de 2001. Em Coimbra, Lisboa e Porto, os artigos 1.º e 3.º do diploma de 2004 trataram da integração das escolas de tecnologia da saúde e do seu património, e os artigos 4.º e 9.º regularam a fusão das escolas de enfermagem e a sucessão nos seus direitos. A remissão identificava as escolas de uma reorganização entretanto substituída.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "GPT-6.3-astra (gpt-6.3-astra)"
+  },
+  "date": "2026-12-19",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2001-344966",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637"
+  ]
+}
