@@ -1,0 +1,18 @@
+{
+ "finding": "F-0db484e914",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A frase está no regulamento aprovado pela Portaria n.º 190-B/2015, tal como republicado em anexo à Portaria n.º 42/2022, cujo artigo 2.º acrescentou ao artigo 45.º o n.º 7 («Para efeitos do disposto no número anterior, ...»). O n.º 6 desse artigo tinha sido revogado pelo artigo 4.º da Portaria n.º 51/2017, e a republicação, repetida pela Declaração de Retificação n.º 13/2022, imprime «6 - (Revogado.)»; pelo sentido, o número visado é o n.º 5. O defeito é real, mas pertence ao artigo 45.º, n.º 7, do regulamento da Portaria n.º 190-B/2015, que está em vigor e é onde deve ser decidido; esta ocorrência é a cópia republicada.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/190-b-2015-67618691",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2022-180657816"
+ ]
+}

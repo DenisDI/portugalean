@@ -1,0 +1,16 @@
+{
+ "finding": "F-0cc4c1db4c",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 89.º, n.º 4, alínea h), do Estatuto da Ordem dos Contabilistas Certificados pune com suspensão quem viole «as limitações impostas pelo artigo 71.º relativamente à angariação de clientela». A Lei n.º 68/2023 revogou o artigo 71.º e a alínea a) do n.º 4 do artigo 89.º (artigo 7.º), mas no seu artigo 2.º deixou a alínea h) como «h) [...]». O seu artigo 6.º, n.º 7, aplica as alterações aos processos disciplinares instaurados depois da entrada em vigor, em 1 de março de 2024, de modo que nos processos anteriores a alínea h) e o artigo 71.º continuam a aplicar-se juntos. Nos processos novos a alínea remete para um artigo revogado; como a lei mantém o regime antigo para parte dos casos, fica incerto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/139-2015-70196966",
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114"
+ ]
+}

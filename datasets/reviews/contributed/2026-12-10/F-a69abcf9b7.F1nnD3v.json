@@ -1,0 +1,20 @@
+{
+ "finding": "F-a69abcf9b7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Na versão original do Decreto-Lei n.º 555/99 e na redação do Decreto-Lei n.º 177/2001, o artigo 109.º, n.º 4, remetia para o «artigo 108.º», sobre as despesas da execução coerciva. A Lei n.º 60/2007 trocou essa remissão por «nos termos do artigo anterior» e, na mesma lei, aditou o artigo 108.º-A, de modo que o artigo anterior ao 109.º deixou de ser o 108.º. A republicação anexa ao Decreto-Lei n.º 108/2026, em vigor desde 1 de outubro de 2026 por força do Decreto-Lei n.º 155-B/2026, imprime entre os dois os artigos 108.º-A «[Revogado.]», 108.º-B e 108.º-C «[Revogado.]» e mantém o n.º 4 do artigo 109.º sem alteração («4 - [...]»); a Declaração de Retificação n.º 29-A/2026 não corrige estes artigos. O artigo 108.º está em vigor, mas a letra da remissão aponta para um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-b-2026-1153967387",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-a-2026-1152696606"
+ ]
+}

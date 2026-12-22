@@ -1,0 +1,19 @@
+{
+ "finding": "F-23e086a463",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 1.º, n.º 1, da Lei n.º 19/2016 identifica a Casa do Douro pelo n.º 1 do artigo 17.º do Decreto-Lei n.º 152/2014, que a extinguiu como associação pública em 31 de dezembro de 2014. A Lei n.º 73/2019 revogou esse decreto-lei (artigo 8.º, alínea a)), mas o Acórdão do Tribunal Constitucional n.º 522/2021 declarou inconstitucionais, com força obrigatória geral, todas as normas daquela lei, com efeitos a partir da publicação do acórdão, e refere no ponto 15 o efeito repristinatório do n.º 1 do artigo 282.º da Constituição. A Lei n.º 28/2024 voltou a revogar o Decreto-Lei n.º 182/2015 e a Portaria n.º 268/2014 (artigo 9.º), não o Decreto-Lei n.º 152/2014, e o seu artigo 5.º, n.º 1, mantém autónomo o processo de saneamento da Lei n.º 19/2016. A norma citada voltou a vigorar e a remissão funciona; a consolidação do DRE, que ainda mostra o artigo 17.º revogado pela Lei n.º 73/2019, está errada.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-2016-74788779",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-2019-124346824",
+  "https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/522-2021-172266453",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-2024-853867964",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2014-58325220"
+ ]
+}
