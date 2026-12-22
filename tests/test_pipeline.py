@@ -181,6 +181,34 @@ class Pipeline(unittest.TestCase):
         corpus.prov[first] = {**dict(corpus.prov[first]), "text": "1) " + corpus.prov[first]["text"][4:]}
         self.assertEqual(targets("nas condições dos n.os 2) e 3)."), [(M.RESOLVED, f"{CT}#b1/art-285/n-2"), (M.RESOLVED, f"{CT}#b1/art-285/n-3")])
 
+    def test_bare_numero_past_the_last_numero_of_the_citing_article(self):
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+
+        def targets(article, text, **fields):
+            ctx = ArticleContext(corpus, dict(corpus.prov[f"{CT}#b1/art-{article}"], text=text, **fields))
+            return [(r.status, r.target_id) for i in range(len(ctx.citations)) for r, _ in resolve_citation(ctx, i)]
+
+        doubt = (M.AMBIGUOUS, None)
+        # CT art. 463.º has n.os 1 to 3. Portaria n.º 316/2023, regulamento, art. 17.º, n.º 2:
+        # n.º 1 is there; n.º 40 is a number of a draw.
+        self.assertEqual(targets("463", "um universo de 40 números compreendidos entre o n.º 1 e o n.º 40, para apurar os resultados"),
+                         [(M.RESOLVED, f"{CT}#b1/art-463/n-1"), doubt])
+        # CT art. 334.º has no números. Portaria n.º 392-A/2008, regulamento, art. 1.º: an axis.
+        self.assertEqual(targets("334", "integradas no eixo n.º 4, «Abordagem LEADER»"), [doubt])
+        # An alínea describes the inside of an article: still a candidate (Decreto
+        # Regulamentar Regional n.º 21/2023/A, art. 8.º, n.º 4).
+        self.assertEqual([s for s, _ in targets("334", "4 - Para efeitos do disposto na alínea m) do n.º 1, considera-se valor residual")], [M.TARGET_MISSING])
+        # So is a gap below the last número: take n.º 2 out of art. 463.º.
+        gone = corpus.prov.pop(f"{CT}#b1/art-463/n-2")
+        self.addCleanup(corpus.prov.__setitem__, gone["id"], gone)
+        corpus.children[f"{CT}#b1/art-463"] = [c for c in corpus.children[f"{CT}#b1/art-463"] if c != gone["id"]]
+        self.assertEqual([s for s, _ in targets("463", "nos termos do n.º 2")], [M.TARGET_MISSING])
+        # With the article named, and in a repealed article, nothing changes.
+        self.assertEqual([s for s, _ in targets("334", "nos termos do n.º 40 do artigo 463.º")], [M.TARGET_MISSING])
+        self.assertEqual([s for s, _ in targets("463", "nos termos do n.º 40", status="revoked")], [M.HISTORICAL])
+
     def test_alinea_that_does_not_exist(self):
         # N.º 3 says the same words as n.º 2, but its "número anterior" has no alíneas.
         ref = self.ws.reference("b1/art-463/n-3", "alínea e) do número anterior")
@@ -292,7 +320,8 @@ class Pipeline(unittest.TestCase):
         ):
             with self.subTest(text=text):
                 self.assertEqual(statuses(text), [M.AMBIGUOUS] * 2)
-        self.assertEqual(statuses("No n.º 99. No n.º 3 do mesmo preceito."), [M.TARGET_MISSING, M.AMBIGUOUS])
+        # N.º 99 is past the last número of artigo 2192.º, which is ambiguous for a reason of its own.
+        self.assertEqual(statuses("No n.º 99. No n.º 3 do mesmo preceito."), [M.AMBIGUOUS, M.AMBIGUOUS])
         self.assertEqual(statuses("No n.º 2 do mesmo preceito e no n.º 3."), [M.AMBIGUOUS, M.RESOLVED_REVOKED])
 
     def test_same_provision_in_parallel_alineas(self):
