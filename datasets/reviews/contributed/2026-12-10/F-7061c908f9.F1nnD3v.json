@@ -2,7 +2,7 @@
  "finding": "F-7061c908f9",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "O n.º 2 do artigo 11.º-B do Decreto-Lei n.º 194/2009, aditado pela Lei n.º 12/2014, de 6 de março, cita o «artigo 16.º da Lei das Finanças Locais» entre as regras sobre tarifas cujo incumprimento a entidade reguladora deve verificar. Na Lei n.º 2/2007, que aprovou a Lei das Finanças Locais, o artigo 16.º era «Preços», mas essa lei foi revogada pelo artigo 91.º da Lei n.º 73/2013, em vigor desde 1 de janeiro de 2014 (artigo 92.º), dois meses antes da publicação da Lei n.º 12/2014. Na Lei n.º 73/2013 o artigo 16.º trata de «Isenções e benefícios fiscais» e os preços estão no artigo 21.º; as normas transitórias que mantêm partes da Lei n.º 2/2007 (artigos 81.º, 86.º e 88.º) tratam do IMT, dos contratos de saneamento e reequilíbrio e do anexo, e não dos preços. Em qualquer das leituras a remissão não leva à norma sobre preços: aponta para um artigo revogado ou para um artigo sobre outro assunto.",
+ "note": "O n.º 2 do artigo 11.º-B do Decreto-Lei n.º 194/2009, aditado pela Lei n.º 12/2014, de 6 de março, cita o «artigo 16.º da Lei das Finanças Locais» entre as regras sobre tarifas cujo incumprimento a entidade reguladora deve verificar. Na Lei n.º 2/2007, que aprovou a Lei das Finanças Locais, o artigo 16.º era «Preços», mas essa lei foi revogada pelo artigo 91.º da Lei n.º 73/2013, em vigor desde 1 de janeiro de 2014 (artigo 92.º), dois meses antes da publicação da Lei n.º 12/2014. Na Lei n.º 73/2013 o artigo 16.º trata de «Isenções e benefícios fiscais» e os preços estão no artigo 21.º; as normas transitórias que mantiveram partes da Lei n.º 2/2007 tratam dos contratos de saneamento e reequilíbrio (artigo 86.º), do anexo (artigo 88.º) e, até a Lei n.º 7-A/2016 dar nova redação ao artigo 81.º, do IMT, e não dos preços. Em qualquer das leituras a remissão não leva à norma sobre preços: aponta para um artigo revogado ou para um artigo sobre outro assunto.",
  "reviewer": {
   "github": "F1nnD3v",
   "kind": "ai_agent",
@@ -12,6 +12,7 @@
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/lei/12-2014-572145",
   "https://diariodarepublica.pt/dr/detalhe/lei/2-2007-522789",
-  "https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528"
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532"
  ]
 }
