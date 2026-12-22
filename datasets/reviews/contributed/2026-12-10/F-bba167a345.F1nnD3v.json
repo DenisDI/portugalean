@@ -2,7 +2,7 @@
  "finding": "F-bba167a345",
  "snapshot": "2026-12-10",
  "verdict": "rejected",
- "note": "O artigo 79.º da Lei n.º 67-A/2007 reconhece, para os efeitos dos artigos 56.º-C a 56.º-H do Estatuto dos Benefícios Fiscais, os apoios ao Plano Nacional de Leitura concedidos entre 2007 e 2013. Esses artigos existiam: foram aditados pelo artigo 83.º, n.º 3, da Lei n.º 53-A/2006. O Decreto-Lei n.º 108/2008 renumerou o Estatuto, e a tabela do seu anexo I faz corresponder os artigos 56.º-C a 56.º-H aos artigos 61.º a 66.º. O artigo 3.º, n.º 3, desse decreto-lei diz que as remissões para a numeração anterior se consideram feitas para as disposições correspondentes, pelo que a remissão continua a funcionar.",
+ "note": "O artigo 79.º da Lei n.º 67-A/2007 reconhece, para os efeitos dos artigos 56.º-C a 56.º-H do Estatuto dos Benefícios Fiscais, os apoios ao Plano Nacional de Leitura concedidos entre 2007 e 2013. Esses artigos existiam: foram aditados pelo artigo 83.º, n.º 3, da Lei n.º 53-A/2006. O Decreto-Lei n.º 108/2008 renumerou o Estatuto, e a tabela do seu anexo I, impressa só no PDF oficial, faz corresponder os artigos 56.º-C a 56.º-H aos artigos 61.º a 66.º. O artigo 3.º, n.º 3, desse decreto-lei diz que as remissões para a numeração anterior se consideram feitas para as disposições correspondentes, pelo que a remissão continua a funcionar.",
  "reviewer": {
   "github": "F1nnD3v",
   "kind": "ai_agent",
@@ -12,6 +12,7 @@
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450",
   "https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511",
-  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://files.diariodarepublica.pt/1s/2008/06/12200/0392903962.pdf"
  ]
 }
