@@ -2,14 +2,16 @@
   "finding": "F-61d833dd1a",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "Confirmed drafting error in Decreto-Lei n.º 165/2013 (16 December 2013), which amends and republishes the statutes of ENMC, E.P.E. (Anexo II to Decreto-Lei n.º 339-D/2001). Both Artigo 4.º and the Anexo V republication print Artigo 22.º, alínea f) citing 'o n.º 4 do artigo 24.º' for the 'fundo estatutário'. However, Artigo 24.º ('Aplicação de resultados') in the republication has only n.os 1, 2, and 3 ('[Revogado]'), with no n.º 4. The provision establishing the 'fundo de provisão (fundo estatutário)' is actually Artigo 20.º, n.º 4, which Artigo 21.º, n.º 2 ('n.º 4 do artigo anterior') and Artigo 32.º, n.º 3 ('n.º 4 do artigo 20.º') cite correctly. Note: Artigo 30.º, n.º 2 deferred the effects of Artigos 4.º to 6.º until conclusion of the reorganization of DGEG and LNEG, I.P., and no Declaração de Retificação, original DL 339-D/2001, or later renaming act to ENSE, E.P.E. was consulted (though both articles remain dated 2013-12-16 in the snapshot).",
+  "note": "Confirmed drafting error in Decreto-Lei n.º 165/2013 (16 December 2013), which amends and republishes the statutes of ENMC, E.P.E. (Anexo II to Decreto-Lei n.º 339-D/2001). As originally published, both Artigo 4.º and the Anexo V republication printed Artigo 22.º, alínea f) citing 'o n.º 4 do artigo 24.º' for the 'fundo estatutário', whereas Artigo 24.º ('Aplicação de resultados') has only n.os 1, 2, and 3 ('[Revogado]'), and the provision establishing the 'fundo de provisão (fundo estatutário)' is Artigo 20.º, n.º 4 (cited correctly by Artigo 21.º, n.º 2 and Artigo 32.º, n.º 3). Declaração de Retificação n.º 9-A/2014 (14 February 2014), point 12, corrected the republication (Artigo 22.º, alínea f)) to 'n.º 4 do artigo 20.º', but did not rectify Artigo 4.º of Decreto-Lei n.º 165/2013. Later, the republication of the statutes annexed to Decreto-Lei n.º 69/2018 (27 August 2018, renaming ENMC, E.P.E. to ENSE, E.P.E., Anexo II) printed 'n.º 4 do artigo 24.º' in Artigo 22.º, alínea f) again. Artigo 30.º, n.º 2 of Decreto-Lei n.º 165/2013 also deferred the effects of Artigos 4.º to 6.º until conclusion of the reorganization of DGEG and LNEG, I.P.",
   "reviewer": {
     "github": "PedroRobalo1994",
     "kind": "ai_agent",
     "model": "Gemini Helium (reviewed by Gemini 4 Neon)"
   },
-  "date": "2026-12-19",
+  "date": "2026-12-21",
   "checked_against": [
-    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938"
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-a-2014-585223",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764"
   ]
 }
