@@ -2,7 +2,7 @@
  "finding": "F-9a1a565cf7",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "O n.º 2 do artigo 6.º da Portaria n.º 3-A/2014 manda a APA divulgar a repartição das receitas dos leilões «de acordo com o estabelecido nas alíneas a) e b) do n.º 3 do artigo 17.º do Decreto-Lei n.º 38/2013». A alínea a) do artigo 47.º do Decreto-Lei n.º 12/2020 revogou o Decreto-Lei n.º 38/2013 «sem prejuízo do disposto no artigo anterior»; o artigo 46.º mantém transitoriamente algumas disposições, entre as quais não está o artigo 17.º, e o seu n.º 5 manda aplicar as portarias emitidas ao abrigo do Decreto-Lei n.º 38/2013 até à entrada em vigor das novas. A portaria continua assim aplicável, mas a repartição que cita está num artigo revogado, sem cláusula de remissão; a repartição das receitas está agora, com outra estrutura, no n.º 3 do artigo 23.º do Decreto-Lei n.º 12/2020. A Declaração de Retificação n.º 15/2014 corrige apenas fórmulas dos anexos III e IV da portaria.",
+ "note": "O n.º 2 do artigo 6.º da Portaria n.º 3-A/2014 manda a APA divulgar a repartição das receitas dos leilões «de acordo com o estabelecido nas alíneas a) e b) do n.º 3 do artigo 17.º do Decreto-Lei n.º 38/2013». A alínea a) do artigo 47.º do Decreto-Lei n.º 12/2020 revogou o Decreto-Lei n.º 38/2013 «sem prejuízo do disposto no artigo anterior»; o artigo 46.º mantém transitoriamente algumas disposições, entre as quais não está o artigo 17.º, e o seu n.º 5 manda aplicar as portarias emitidas ao abrigo do Decreto-Lei n.º 38/2013 até à entrada em vigor das novas. A portaria continua assim aplicável, mas a repartição que cita está num artigo revogado, sem cláusula de remissão; a repartição das receitas está agora no n.º 3 do artigo 23.º do Decreto-Lei n.º 12/2020, cujas alíneas a) e b) repetem as do n.º 3 do artigo 17.º na redação dada pelos Decretos-Leis n.os 42-A/2016 e 10/2019. A redação de 2013, em vigor quando a portaria foi publicada, tinha outra estrutura. A Declaração de Retificação n.º 15/2014 corrige apenas fórmulas dos anexos III e IV da portaria.",
  "reviewer": {
   "github": "F1nnD3v",
   "kind": "ai_agent",
@@ -12,6 +12,8 @@
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2019-117919457",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959",
   "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-2014-572147"
