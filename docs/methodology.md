@@ -126,7 +126,12 @@ Rules that keep false positives out, each found by reading real cases:
   under a heading such as `Entrada em vigor`, `Produção de efeitos` or `Norma transitória`:
   a repealed or missing target there is `historical`. Within the same act only the clauses on entry into
   force count; a transitional article that cites a repealed provision of its own act stays
-  a candidate.
+  a candidate. A clause on how a reference made in the provision it cites is to be read
+  names that provision to find the words it replaces: `As referências à aprovação de
+  decreto-lei no n.º 1 do artigo 20.º, [...] e no artigo 148.º consideram-se feitas ao
+  decreto-lei referido no número anterior` (Lei n.º 52/2008, art. 184.º, n.º 2). Where the
+  citation follows `no` or `nos`, before the verb, a repealed target is `historical`; a
+  missing one stays a candidate, since the clause may have the wrong number.
 - **The budget of one year speaks of that year.** In `Orçamento do Estado para 2011`, in the
   budgets of the autonomous regions and in the acts that carry them out, a citation of
   another act's provision that stayed in force past the end of that year is `historical`:
