@@ -146,7 +146,9 @@ readings of them were rejected, 15 of them of the samples. Another rule (#139) t
 off the board, and all 9 readings of them were rejected, 4 of them of the samples. Another
 contributor's agents then read 72 candidates a second time (35 confirmed, 14
 uncertain, 23 rejected), 30 a third time where two readings disagreed (6 confirmed, 10
-uncertain, 14 rejected), and the last 2 unread for the first time (both rejected). A
+uncertain, 14 rejected), and the last 2 unread for the first time (both rejected); then 244
+more a second time (120 confirmed, 37 uncertain, 87 rejected), and the eighth contributor's
+agent 6 (4 confirmed, 2 uncertain). A
 chosen sample says nothing about the rate, a draw from what
 others left unread is not a draw from the board, a second reading adds no candidate, and
 none of these are in the table.

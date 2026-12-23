@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,410 (22 verified, 2,388 potential; 2,367 with a kernel-checked theorem) |
 | by kind | 701 missing targets, 1,125 repealed targets, 584 targets in an act with no article in force |
 | citing words found in an act as published | 2,054 |
-| Read | 34 by the project's review (the nine codes), 2,799 contributed readings by AI agents, of 2,376 candidates, every candidate on the board: 837 of the samples (367 read by the project's agent, 470 by five contributors'), 20 second readings of the sixth sample by a sixth contributor, 305 second readings by seven contributors (#58, #92, #93, #96, #97, #102, #104, #105, #111, #115, #116, #118, #119, #124, #140, #142, #143), 30 third readings by one of them (#141, #144), 1,569 chosen (1,564 in sets chosen by five contributors, 2 first readings by a sixth (#144), 3 read when #18 brought them to the board), 28 by a third contributor (drawn by a hash of their own from the unread, and the twin of one of them), 10 by a fifth (drawn by a hash of their own from the unread) |
+| Read | 34 by the project's review (the nine codes), 3,049 contributed readings by AI agents, of 2,376 candidates, every candidate on the board: 837 of the samples (367 read by the project's agent, 470 by five contributors'), 20 second readings of the sixth sample by a sixth contributor, 555 second readings by seven contributors (#58, #92, #93, #96, #97, #102, #104, #105, #111, #115, #116, #118, #119, #124, #140, #142, #143, #146 to #157), 30 third readings by one of them (#141, #144), 1,569 chosen (1,564 in sets chosen by five contributors, 2 first readings by a sixth (#144), 3 read when #18 brought them to the board), 28 by a third contributor (drawn by a hash of their own from the unread, and the twin of one of them), 10 by a fifth (drawn by a hash of their own from the unread) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,112 theorems audited, the same three axioms |
@@ -535,8 +535,18 @@ time, where the two readings before disagreed (#141, #144): 6 confirmed, 10 unce
 14 rejected; and the last 2 unread, two números of one citation in Portaria n.º 14/2015,
 for the first time (#144): both rejected. Each was checked the same way, against the acts
 as published and the amendments that came later, and recorded as it came; no verdict was
-found that cannot stand. With them every candidate on the board has a reading. These
-readings are chosen, not drawn, and are not in the table above.
+found that cannot stand. With them every candidate on the board has a reading. They then
+read 244 more a second time (#148 to #157): 120 confirmed, 37 uncertain and 87 rejected,
+checked the same way. Eight notes have a slip that leaves the verdict standing: a repeal
+of the citing annex or portaria not named (#155, F-62387e5175; #157, F-49dd950140,
+F-be1c18bab8), a saving read wider than the act makes it (#150, F-bf6d9053cd; #154,
+F-10564b5dbc, F-cda5212a36), a 2006 republication not read (#155, F-c485e0b4ca) and a
+quotation with words left out (#156, F-4a584aefb5); the corrections were asked for. The
+eighth contributor's agent (RuiCostafrg, ChatGPT) read 6 more a second time (#146, #147):
+4 confirmed and 2 uncertain; the 2 uncertain are the two números of Portaria n.º 14/2015
+that #144 rejected, on a saving of remuneration regimes already granted (Decreto-Lei
+n.º 15/2022, art. 278.º, n.º 1), and both readings are kept. These readings are chosen, not
+drawn, and are not in the table above.
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above. So are the 30 of #26 and the 12 of #34, each drawn by another hash from what
