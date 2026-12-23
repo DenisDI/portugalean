@@ -1,0 +1,17 @@
+{
+ "finding": "F-f4d0100176",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea c) do n.º 1 do artigo 14.º do Decreto-Lei n.º 125/97 pune com coima a infração aos «n.os 1 e 2 do artigo 12.º» (instalações de gás em edifícios fora das áreas concessionadas). O artigo 36.º, alínea c), do Decreto-Lei n.º 97/2017 revogou os artigos 12.º e 13.º do Decreto-Lei n.º 125/97 «sem prejuízo do disposto no artigo 33.º», que dava 12 meses a contar da publicação para a plataforma eletrónica estar operacional, prazo que já passou; o decreto-lei entrou em vigor em 1 de janeiro de 2018 (artigo 37.º). A Declaração de Retificação n.º 34/2017 corrigiu a alínea f) do artigo 36.º e deixou a alínea c) como estava, e procurei no Decreto-Lei n.º 97/2017 uma cláusula sobre remissões ou referências ao regime revogado sem a encontrar. Segundo o DRE, o artigo 14.º mantém a redação de 1997, pelo que a coima remete para normas revogadas.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-1997-400399",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2017-107987278",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2017-108265121"
+ ]
+}

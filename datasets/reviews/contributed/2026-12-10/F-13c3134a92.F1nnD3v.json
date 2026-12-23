@@ -1,0 +1,16 @@
+{
+ "finding": "F-13c3134a92",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 2.º da Portaria n.º 203-A/2025/1 deu nova redação ao artigo 9.º da Portaria n.º 112/2022: o n.º 2, que isentava os clientes eletrointensivos do sobrecusto da produção em regime especial a partir de fontes renováveis, passou a «(Revogado.)», e o n.º 3, que manda a DGEG remeter à ERSE a lista das instalações beneficiárias da «isenção prevista no número anterior», ficou em «[...]». O artigo 5.º, n.º 1, da mesma portaria diz que ela «não prejudica os contratos de adesão ao Estatuto do Cliente Eletrointensivo vigentes», que se adaptam a pedido do titular ou na renovação ou alteração (n.º 2). Pode ler-se que os contratos anteriores mantêm a isenção até à adaptação, e nesse caso a lista do n.º 3 ainda tem objeto. Como o texto admite essa leitura, o resultado é incerto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/112-2022-180398375",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/203-a-2025-916205897"
+ ]
+}

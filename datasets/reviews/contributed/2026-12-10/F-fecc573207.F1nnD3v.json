@@ -1,0 +1,15 @@
+{
+ "finding": "F-fecc573207",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No artigo 172.º do Decreto Legislativo Regional n.º 29/2011/A, tal como publicado, o n.º 2 enumera os dados a publicar nas alíneas a) a h), o n.º 3 tem as alíneas a) e b) e o n.º 4 remete para as «alíneas e) a h) do número anterior». O número anterior ao n.º 4 é o n.º 3, que não tem alíneas e) a h); os quantitativos de resíduos que o n.º 4 manda discriminar são as alíneas e) a h) do n.º 2, tal como o n.º 3 remete, corretamente, para as «alíneas b) e c) do número anterior». Segundo o DRE, o artigo 172.º mantém a redação de 2011. É um lapso de redação no texto em vigor.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2011-146215"
+ ]
+}

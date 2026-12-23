@@ -1,0 +1,16 @@
+{
+ "finding": "F-20de29ea27",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 105.º do Regulamento anexo ao Decreto Regulamentar n.º 34/95 manda os locais de projeção e comando em espaços móveis satisfazer «as condições das alíneas a), c) e d) do n.º 6 do artigo 92.º», mas o artigo 92.º («Fosso de orquestra»), tal como publicado, tem apenas os n.os 1 e 2. O n.º 6 com alíneas a) a d) sobre a disposição dos equipamentos técnicos e cénicos está no artigo 91.º, pelo que o número do artigo citado está errado. O artigo 36.º, alínea f), do Decreto-Lei n.º 220/2008 revogou o Regulamento com exceção, entre outros, do artigo 105.º, das «alíneas b) e d) do n.º 6 do artigo 91.º» e do n.º 1 do artigo 92.º, de modo que as alíneas a) e c) do n.º 6 do artigo 91.º ficaram revogadas. A remissão do artigo 105.º, ainda em vigor, aponta para um número que o artigo 92.º nunca teve e, lida como feita para o artigo 91.º, cita em parte alíneas revogadas.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/34-1995-634904",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866"
+ ]
+}

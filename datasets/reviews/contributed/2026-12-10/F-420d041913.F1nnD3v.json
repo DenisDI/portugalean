@@ -1,0 +1,17 @@
+{
+ "finding": "F-420d041913",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 140.º do Código do Registo Civil torna público o processo preliminar de casamento na parte das «alíneas a), b), c) e g) do n.º 2 do artigo 136.º», redação do Decreto-Lei n.º 324/2007 corrigida pelo n.º 3 da Declaração de Retificação n.º 107/2007. As alíneas b) (nome dos pais do nubente menor) e c) (tutor do nubente menor) do n.º 2 do artigo 136.º foram revogadas pelo artigo 7.º, alínea b), da Lei n.º 39/2025. O artigo 6.º da mesma lei mantém as normas revogadas aplicáveis aos casamentos de maiores de 16 e menores de 18 anos realizados antes da sua entrada em vigor, até à maioridade de ambos os cônjuges, e as declarações desses processos contêm esses elementos. A remissão pode ainda servir para a publicidade desses processos, por isso fica incerta.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/107-2007-628488",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399"
+ ]
+}

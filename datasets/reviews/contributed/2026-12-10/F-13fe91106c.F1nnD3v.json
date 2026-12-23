@@ -1,0 +1,18 @@
+{
+ "finding": "F-13fe91106c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 5.º do Decreto-Lei n.º 24/2014 remete para as «alíneas d), e), f), g), h), i), q) e u) do n.º 1 do artigo anterior», redação dada pelo Decreto-Lei n.º 78/2018 quando o artigo anterior era o 4.º, sobre a informação pré-contratual. O artigo 6.º do Decreto-Lei n.º 109-G/2021 inseriu uma nova alínea l) no n.º 1 do artigo 4.º, passando a anterior q) a r) e a anterior u) a v), e deixou o n.º 2 do artigo 5.º em «[...]»; o artigo 12.º do mesmo decreto-lei aditou os artigos 4.º-A e 4.º-B. Na republicação anexa à Lei n.º 10/2023, o n.º 2 do artigo 5.º mantém «q) e u)» e vem logo a seguir ao artigo 4.º-B («Sistemas de avaliação»), cujo n.º 1 só tem as alíneas a) a d). Nessa republicação, a alínea q) do n.º 1 do artigo 4.º é o «Custo de utilização da técnica de comunicação à distância» e a alínea u) a existência de códigos de conduta, enquanto a duração do contrato e a duração mínima das obrigações do consumidor estão nas alíneas r) e v). A remissão falha em qualquer das leituras: à letra, as alíneas e) a u) não existem no artigo 4.º-B; pela história da norma, q) e u) do artigo 4.º já não são as informações que o Decreto-Lei n.º 78/2018 designava.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2014-572450",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2018-116673878",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207",
+  "https://diariodarepublica.pt/dr/detalhe/lei/10-2023-208124552"
+ ]
+}

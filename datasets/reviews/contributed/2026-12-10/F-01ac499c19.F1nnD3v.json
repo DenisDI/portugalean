@@ -1,0 +1,18 @@
+{
+ "finding": "F-01ac499c19",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 275-B/2011 regulamenta o apoio social extraordinário ao consumidor de energia (ASECE), criado pelo Decreto-Lei n.º 102/2011, e o n.º 4 do seu artigo 7.º remete para as prestações sociais do n.º 2 do artigo 2.º do Decreto-Lei n.º 138-A/2010 para presumir a residência permanente dos beneficiários do ASECE. O Decreto-Lei n.º 102/2011 foi revogado pelo artigo 215.º, n.º 1, alínea l), da Lei n.º 7-A/2016, cujo artigo 201.º, n.º 2, financiou em 2016 os apoios atribuídos até essa revogação. O Decreto-Lei n.º 138-A/2010 foi revogado mais tarde, pelo artigo 305.º, alínea h), do Decreto-Lei n.º 15/2022, quando a portaria já não tinha apoio a regulamentar. A norma está esgotada desde 2016 e a remissão já não produz efeitos.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/275-b-2011-149199",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880"
+ ]
+}
