@@ -1,0 +1,17 @@
+{
+  "finding": "F-10ac6c630b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 18.º, n.º 3, do Decreto-Lei n.º 180/2009 identifica expressamente serviços de visualização e refere a alínea b) do artigo 15.º, n.º 1. Na publicação original, essa alínea não existe, mas o artigo 15.º, n.º 2, alínea b), descreve as funções de visualização, navegação e alteração da escala, correspondendo ao serviço nomeado. O Decreto-Lei n.º 84/2015 não altera os artigos 15.º ou 18.º. O anexo II republicado pelo artigo 6.º do Decreto-Lei n.º 29/2017 mantém o n.º 1 sem alíneas e o mesmo texto no artigo 18.º, n.º 3. É erro estrutural do texto publicado, não da consolidação.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-22",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2009-494010",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2015-67250268",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-93e6d3dc77",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 18.º, n.º 1, do Decreto-Lei n.º 180/2009 remete a gratuitidade para duas alíneas do artigo 15.º, n.º 1, incluindo a alínea b) aqui analisada. O n.º 1 não tem subdivisões; os serviços de visualização são descritos no n.º 2, alínea b). A exceção à gratuitidade, no artigo 18.º, n.º 2, confirma o contexto de serviços de visualização. A alteração e as revogações do Decreto-Lei n.º 84/2015 incidem sobre o artigo 5.º; a republicação no anexo II do Decreto-Lei n.º 29/2017 (artigo 6.º) conserva o erro. A remissão permanece incorreta no texto legal, ainda que seja interpretável.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-22",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2009-494010",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2015-67250268",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122"
+  ]
+}
