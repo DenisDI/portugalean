@@ -169,6 +169,9 @@ the steps below as a scheduled job. A local pipeline and CI are what runs. The i
    target must have disappeared from an instrument still present, or itself changed
    from in force to repealed or suspended. New citations, rewordings and changes in
    corpus coverage do not suffice. Use the same resolver on both snapshots.
+   For each instrument the old side is the last day it was ingested, not the day before: a
+   day on which it failed to download leaves it on one side only, and a repeal during that
+   gap would be reported by neither comparison (docs/limitations.md, The proofs).
    `--fail-on-regression` exits with code 3 after writing the output if this list is
    nonempty. These are structural alerts for review, not legal verdicts.
 6. **Prove and report.** Regenerate the Lean data, run the check, write a dated report and

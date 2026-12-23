@@ -238,6 +238,13 @@ nine codes applies there, and more:
   two-day check took 23 to 30 seconds of wall time in two runs on the laptop it was
   developed on (13 to 18 s for the Código Civil, 9 to 11 s for the Código do Trabalho, one
   file after the other). A day on which no provision changed status writes no file.
+- `ptlaw diff`, and the two-day check with it, is complete for one pair of databases, not for
+  a chain of days. If an instrument fails to download on one day and a provision it cites
+  into is repealed during that gap, the comparison of each day with the day before has the
+  instrument on one side only, on both sides of the gap, and neither reports the repeal. On
+  the test fixture, with the Código Civil missing on day 1: day 0 to day 1 gives no
+  regression, day 1 to day 2 none, day 0 to day 2 one. The old side for an instrument has to
+  be the last day it was ingested, not the day before (docs/architecture.md, Monitoring).
 
 ## Citations left behind
 
