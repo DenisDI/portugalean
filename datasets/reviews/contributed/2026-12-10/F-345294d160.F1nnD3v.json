@@ -1,0 +1,18 @@
+{
+ "finding": "F-345294d160",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 85-A/2020 regula apoios «de caráter extraordinário, temporário e transitório» ao setor social por causa da COVID-19 (artigo 1.º), e o artigo 10.º equipara trabalhadores para efeitos do artigo 10.º do Decreto-Lei n.º 10-A/2020. Esse artigo foi revogado pela alínea a) do artigo 9.º do Decreto-Lei n.º 78-A/2021, com efeitos a 1 de outubro de 2021 (artigo 10.º), num diploma cujo preâmbulo identifica as normas «que já não devem produzir efeitos jurídicos». O Decreto-Lei n.º 66-A/2022 revogou depois o próprio Decreto-Lei n.º 78-A/2021, mas o n.º 2 do seu artigo 2.º ressalva as alterações que este fez a outros diplomas. A remissão pertence ao mesmo regime temporário que terminou, não a uma norma permanente por atualizar.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/85-a-2020-131122780",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

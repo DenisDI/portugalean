@@ -1,0 +1,17 @@
+{
+ "finding": "F-901a0df387",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 3.º do Decreto-Lei n.º 16/2009, que o Decreto-Lei n.º 65/2017 manteve («2 - [...].»), equipara a planos de gestão florestal os planos de utilização de baldios «previstos nos artigos 6.º a 8.º da Lei n.º 68/93». O n.º 1 do artigo 58.º da Lei n.º 75/2017 revogou a Lei n.º 68/93 e a regulamentação dela decorrente, e o n.º 3 desse artigo repristina apenas os Decretos-Leis n.os 39/76 e 40/76; os planos de utilização estão agora nos artigos 10.º a 12.º da Lei n.º 75/2017. Não encontrei norma que redirecione as remissões para a Lei n.º 68/93, e o n.º 2 do artigo 10.º da nova lei aplica o regime dos planos de gestão florestal só «nos casos neles indicados», o que não coincide com a equiparação «para todos os efeitos».",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2009-397359",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871"
+ ]
+}

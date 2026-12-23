@@ -1,0 +1,16 @@
+{
+ "finding": "F-9f9ee0b998",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Na redação de 1988 do Decreto-Lei n.º 483-D/88, as alíneas do n.º 5 do artigo 1.º enumeravam os tipos de projeto apoiados, e o n.º 5 do artigo 3.º remete para as «alíneas a), b) e c) do n.º 5 do artigo 1.º». O artigo único do Decreto-Lei n.º 179/91 reescreveu o artigo 1.º: a lista passou para o n.º 4 e o n.º 5 trata agora do tratamento preferencial, sem alíneas. O mesmo diploma reescreveu o n.º 4 do artigo 3.º com remissão para o novo n.º 5, mas imprimiu o n.º 5 do artigo 3.º como «5 - ...», mantendo a remissão antiga.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/483-d-1988-274274",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1991-640950"
+ ]
+}

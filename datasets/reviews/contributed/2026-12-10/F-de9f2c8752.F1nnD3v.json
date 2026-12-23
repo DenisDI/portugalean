@@ -1,0 +1,17 @@
+{
+ "finding": "F-de9f2c8752",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. O n.º 2 do artigo 222.º-E do CIRE, aditado pelo artigo 4.º do Decreto-Lei n.º 79/2017, saiu a remeter para as «alíneas d), e), f) e g) do n.º 2 do artigo 161.º», mas no artigo 161.º essas alíneas estão no n.º 3. O ponto 16 da Declaração de Retificação n.º 21/2017 corrigiu o texto para «do n.º 3 do artigo 161.º». A Lei n.º 9/2022 imprimiu o n.º 2 como «2 - ...», sem o alterar; o DRE continua a mostrar a versão não retificada.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-2017-108052022",
+  "https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547"
+ ]
+}

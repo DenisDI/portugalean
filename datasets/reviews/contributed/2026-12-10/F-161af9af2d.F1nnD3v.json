@@ -1,0 +1,18 @@
+{
+ "finding": "F-161af9af2d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 13 do artigo 46.º do EBF usa a definição de emigrante do artigo 3.º do Decreto-Lei n.º 323/95. O n.º 1 do artigo 9.º do Decreto-Lei n.º 169/2006 revogou esse decreto-lei «para efeitos da contratação de novas operações» de crédito, e o n.º 4 do artigo 8.º mantém-no aplicável às operações já pedidas. A definição continua no ordenamento e o legislador manteve a remissão depois de 2006: o Decreto-Lei n.º 108/2008 reescreveu o EBF com ela e a Lei n.º 82/2023 imprimiu o n.º 13 como «13 - [...]». A remissão serve para importar uma definição, e essa definição continua legível e aplicável.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1995-627208",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042"
+ ]
+}

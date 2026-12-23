@@ -1,0 +1,17 @@
+{
+ "finding": "F-d747705d1a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 305.º da Lei n.º 71/2018 deu ao n.º 3 do artigo 32.º da Lei n.º 50/2012 a remissão para os «n.os 14 e 15 do artigo 62.º» e, no mesmo artigo, escreveu o n.º 15 do artigo 62.º e manteve o n.º 14. Os dois números existem no texto em vigor, e o n.º 15 foi depois reescrito pela Lei n.º 82/2023 e pela Lei n.º 45-A/2024. O alerta vem da leitura automática: a alínea c) do n.º 12 do artigo 62.º abre aspas («Aprova ...) que não fecham, e os n.os 13 a 18 ficaram dentro dessa alínea.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042",
+  "https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-020479c06b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A alínea d) do n.º 4 do artigo 78.º-A do Código do IVA remete para o acordo do artigo 12.º do Decreto-Lei n.º 178/2012 (SIREVE). A Lei n.º 8/2018 revogou ao mesmo tempo esse decreto-lei (n.º 1 do artigo 36.º) e a própria alínea d) (alínea c) do n.º 2 do artigo 36.º), e reescreveu o artigo 78.º-A com «d) (Revogada.)» e uma alínea e) para o RERE. O n.º 4 do artigo 35.º mantém a alínea d) aplicável aos acordos dos procedimentos SIREVE pendentes, que o n.º 3 deixa concluir ao abrigo do Decreto-Lei n.º 178/2012. A consolidação do DRE não regista a Lei n.º 8/2018 neste artigo e ainda mostra a alínea d) em vigor; a Lei n.º 2/2020 imprimiu o n.º 4 como «4 - ...».",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2012-179028",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-1d243bfb18",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea b) do n.º 3 do artigo 4.º do Decreto-Lei n.º 141/2009 ressalva as instalações desportivas «citadas nas alíneas a), e) e g) do n.º 2 do artigo 15.º» do Decreto-Lei n.º 39/2008: campos de golfe, hipódromos e centros equestres, autódromos e kartódromos. O artigo 6.º do Decreto-Lei n.º 15/2014 revogou os n.os 2, 3, 5 e 7 desse artigo 15.º, e a consolidação do DRE mostra «2 - [Revogado]». O Decreto-Lei n.º 15/2014 não volta a enumerar estes equipamentos, e a consolidação do DRE não regista alteração ao artigo 4.º do Decreto-Lei n.º 141/2009.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048"
+ ]
+}
