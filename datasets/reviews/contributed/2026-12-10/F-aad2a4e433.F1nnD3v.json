@@ -1,0 +1,17 @@
+{
+ "finding": "F-aad2a4e433",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 9.º da Portaria n.º 207-A/2017 dá o apoio à destilação aos destiladores «referidos no n.º 2 do artigo 4.º», os inscritos no IVV com entreposto fiscal de produção. O artigo 9.º da Portaria n.º 134/2023 revogou o n.º 1 do artigo 1.º e os artigos 2.º a 8.º, com efeitos a 1 de agosto de 2023, mas não o n.º 2 do artigo 1.º nem o artigo 9.º, e a mesma regra sobre destiladores está agora na alínea a) do n.º 2 do artigo 4.º da Portaria n.º 134/2023. A Portaria n.º 236/2023 regula desde a mesma data o apoio à destilação com critérios próprios e não revoga o artigo 9.º. Não é claro se o artigo 9.º ainda se aplica nem se a remissão se deve ler como feita à regra nova, por isso a leitura é incerta.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/207-a-2017-107677706",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/134-2023-213069633",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/236-2023-216253494"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-6c2125ff74",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 24.º do Decreto-Lei n.º 39/2018 dispensa de VLE, em certas condições, as fontes das instalações e atividades das alíneas c), d) e e) do n.º 1 do artigo 2.º. O artigo 17.º do Decreto-Lei n.º 11/2023 reescreveu o n.º 1 do artigo 2.º com as alíneas d) e e) como «(Revogada.)», e a alínea j) do artigo 36.º revoga-as expressamente; a norma transitória do artigo 35.º não se refere ao Decreto-Lei n.º 39/2018. O artigo 2.º do Decreto-Lei n.º 124/2026 voltou a alterar o artigo 2.º, imprimindo as alíneas d) e e) como «[...]», e não alterou o artigo 24.º. A remissão aponta para duas alíneas revogadas.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703"
+ ]
+}

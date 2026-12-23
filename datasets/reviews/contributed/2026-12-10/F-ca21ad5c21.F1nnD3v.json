@@ -1,0 +1,20 @@
+{
+ "finding": "F-ca21ad5c21",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 1.º da Portaria n.º 108-A/2015, aditado pelo artigo 3.º da Portaria n.º 359/2015, estende à eletricidade o mecanismo do fator de agravamento da tarifa transitória previsto no artigo 6.º do Decreto-Lei n.º 104/2010, na redação do Decreto-Lei n.º 15/2015. A alínea g) do artigo 305.º do Decreto-Lei n.º 15/2022 revogou esse decreto-lei, e o n.º 2 do artigo 289.º fixa a tarifa transitória «sem qualquer fator de agravamento», número que o Decreto-Lei n.º 69/2025 deixou como estava. O artigo 306.º mantém a regulamentação anterior «em tudo o que não contrarie» o novo regime, e um fator de agravamento contraria o artigo 289.º. A norma da portaria perdeu o objeto na parte da eletricidade e a remissão não tem efeito a corrigir.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/108-a-2015-66990206",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/359-2015-70686129",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2010-342644",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2025-915820784"
+ ]
+}

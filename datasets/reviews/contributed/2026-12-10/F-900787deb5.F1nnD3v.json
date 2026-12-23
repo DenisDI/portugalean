@@ -1,0 +1,16 @@
+{
+ "finding": "F-900787deb5",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 4 do artigo 16.º do Decreto-Lei n.º 55/2020 mandava publicar, até 30 de maio de 2021, o mapa dos montantes do Fundo de Financiamento da Descentralização a transferir em 2022 no âmbito dos artigos 10.º e 11.º. É uma norma que já produziu o seu efeito. A alínea p) do artigo 62.º do Decreto-Lei n.º 166/2026 revoga o artigo 11.º, mas o artigo 63.º desse diploma faz a revogação produzir efeitos a 31 de dezembro de 2026, depois desta versão. A remissão não tem efeito a corrigir.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2020-140087205",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556"
+ ]
+}

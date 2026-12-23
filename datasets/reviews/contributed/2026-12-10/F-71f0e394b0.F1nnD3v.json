@@ -1,0 +1,16 @@
+{
+ "finding": "F-71f0e394b0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º do Decreto-Lei n.º 20/2024 aditou ao Decreto-Lei n.º 16/2019 os artigos 9.º-A a 9.º-E. O n.º 5 do artigo 9.º-D deixa a Agência Espacial Portuguesa reduzir os prazos em um terço «nas situações previstas no n.º 6 do artigo 9.º-C», mas o artigo 9.º-C publicado, sobre o procedimento de atribuição de licença, acaba no n.º 5. A Declaração de Retificação n.º 19/2024/1 retificou o artigo 6.º do Decreto-Lei n.º 16/2019 e o corpo dos artigos 4.º e 6.º do Decreto-Lei n.º 20/2024, sem tocar nos artigos 9.º-C e 9.º-D. O número citado não existe.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2024-840060196",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2024-856886482"
+ ]
+}

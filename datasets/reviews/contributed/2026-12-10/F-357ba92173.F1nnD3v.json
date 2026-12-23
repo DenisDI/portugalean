@@ -1,0 +1,15 @@
+{
+ "finding": "F-357ba92173",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 2.º do Decreto Legislativo Regional n.º 3/2026/A deu nova redação ao n.º 7 do artigo 15.º do Regulamento de Concurso do Pessoal Docente, anexo ao Decreto Legislativo Regional n.º 22/2012/A, que manda aplicar «o disposto nos n.os 6 e 7 do artigo 25.º». O mesmo artigo 2.º imprime o n.º 7 do artigo 25.º como «(Revogado.)», o artigo 4.º revoga os n.os 4 e 7 do artigo 25.º, e a republicação feita pelo artigo 5.º mantém as duas coisas. A remissão para o n.º 7 aponta para um número que o próprio diploma revogou; o n.º 6 existe.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2026-1017369037"
+ ]
+}

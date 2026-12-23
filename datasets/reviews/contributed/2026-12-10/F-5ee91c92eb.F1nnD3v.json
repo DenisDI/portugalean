@@ -1,0 +1,19 @@
+{
+ "finding": "F-5ee91c92eb",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 5 do artigo 1.º do Decreto-Lei n.º 142/99, na redação do artigo 2.º do Decreto-Lei n.º 185/2007, remete para o n.º 1 do artigo 295.º e o n.º 3 do artigo 303.º do Código do Trabalho de 2003, artigos que, pelo n.º 2 do artigo 3.º da Lei n.º 99/2003, esperavam pela legislação especial sobre acidentes de trabalho; até essa legislação, o artigo 4.º do Decreto-Lei n.º 185/2007 lia as remissões como feitas à Lei n.º 100/97. A Lei n.º 7/2009 revogou o Código de 2003, e a Declaração de Rectificação n.º 21/2009 tirou os artigos 281.º a 312.º da revogação diferida da alínea a) do n.º 3 do seu artigo 12.º. A legislação especial veio com a Lei n.º 98/2009, em vigor desde 1 de janeiro de 2010, cujo artigo 181.º manda ler as remissões para a legislação que revogou, como a Lei n.º 100/97, como feitas às disposições correspondentes, que existem no n.º 1 do artigo 18.º e no n.º 3 do artigo 79.º. Se essa cadeia alcança uma remissão escrita para o Código de 2003, revogado antes, é questão de leitura, por isso a leitura é incerta.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2007-520664",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-2009-605343",
+  "https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505"
+ ]
+}

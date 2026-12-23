@@ -1,0 +1,19 @@
+{
+ "finding": "F-a76bcebe81",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 1.º do Decreto-Lei n.º 230/2008 repercute a renda das concessões de distribuição em baixa tensão na tarifa de uso das redes «em conformidade com o disposto no n.º 2 do artigo 44.º do Decreto-Lei n.º 172/2006». Os artigos 210.º e 211.º da Lei n.º 7-A/2016 alteraram o artigo 44.º e o artigo 1.º e mantiveram os dois n.os 2. A alínea d) do artigo 305.º do Decreto-Lei n.º 15/2022 revogou o Decreto-Lei n.º 172/2006 sem norma que redirecione as remissões; o artigo 118.º do novo regime reproduz a regra e o artigo 306.º mantém a regulamentação anterior, o que não atualiza a remissão. O n.º 2 cita um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2008-440570",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

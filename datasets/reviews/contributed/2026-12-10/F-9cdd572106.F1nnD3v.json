@@ -1,0 +1,17 @@
+{
+ "finding": "F-9cdd572106",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea d) do n.º 1 do artigo 46.º do Decreto-Lei n.º 109/94 começa com «No caso previsto no número anterior», mas está dentro do n.º 1, o primeiro número do artigo. O caso a que se refere, um campo de petróleo que abrange as áreas de duas ou mais concessões contíguas, é o da alínea c) do mesmo número. A Declaração de Rectificação n.º 64/94 corrigiu a alínea a) do artigo 46.º e a Lei n.º 82/2017 alterou o artigo 5.º, e a alínea d) mantém a redação original. O número citado não existe; a remissão devia ser para a alínea anterior.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1994-265543",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/64-1994-468804",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-2017-108021177"
+ ]
+}

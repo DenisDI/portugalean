@@ -1,0 +1,18 @@
+{
+ "finding": "F-0db506247e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 11.º do Decreto-Lei n.º 133/2009 garante o acesso de credores de outros Estados membros à Central de Responsabilidades de Crédito «nos termos previstos no artigo 8.º do Decreto-Lei n.º 204/2008»; o artigo 88.º do Decreto-Lei n.º 72-A/2010 alterou o n.º 4 e manteve o n.º 2. A alínea a) do artigo 13.º do Decreto-Lei n.º 103/2025 revogou o regime de 2008, e o seu anexo II aprovou um regime novo, com a cooperação internacional no artigo 10.º, em vigor desde 10 de dezembro de 2025. O artigo 12.º mantém apenas a regulamentação antiga até haver nova, e o diploma não tem norma que redirecione as remissões. O Decreto-Lei n.º 103/2025 alterou o artigo 14.º e revogou o artigo 21.º do Decreto-Lei n.º 133/2009, mas deixou o artigo 11.º com a remissão antiga.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2010-569757",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2008-452697",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232"
+ ]
+}

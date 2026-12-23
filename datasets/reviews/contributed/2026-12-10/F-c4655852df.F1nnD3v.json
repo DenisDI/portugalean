@@ -1,0 +1,16 @@
+{
+ "finding": "F-c4655852df",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 308.º do Código da Propriedade Industrial torna anulável o registo de denominação de origem ou indicação geográfica quando, na sua concessão, tenha sido infringido o previsto nas alíneas a), c), e) e g) do n.º 1 e no n.º 2 do artigo 302.º; a alínea e) é a infração de direitos de autor. A alínea b) do artigo 19.º do Decreto-Lei n.º 194/2026 revogou os artigos 301.º e 302.º «sem prejuízo» do artigo 18.º, que manda aplicar esses artigos aos pedidos de registo de indicações geográficas de produtos artesanais e industriais apresentados antes de 1 de dezembro de 2025 e ainda não decididos. Os registos concedidos ao abrigo do artigo 302.º continuam sujeitos ao artigo 308.º, que o decreto-lei de 2026 não alterou. A remissão ainda serve esses casos, por isso a leitura é incerta.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2026-1173491823"
+ ]
+}

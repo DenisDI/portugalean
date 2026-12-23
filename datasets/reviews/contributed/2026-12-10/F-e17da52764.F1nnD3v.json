@@ -1,0 +1,16 @@
+{
+ "finding": "F-e17da52764",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 2.º da Portaria n.º 50/2020 não está dividido em números e refere as atividades e equipamentos «previstos nas disposições legais referidas no número anterior». Essas disposições, alíneas dos artigos 89.º e 93.º do Código dos Impostos Especiais de Consumo, estão no artigo 1.º, que também não tem números. A Portaria n.º 186-A/2022 alterou o artigo 43.º e o anexo II, e o artigo 2.º mantém a redação original. O número citado não existe; a remissão devia ser para o artigo anterior.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/186-a-2022-186429700"
+ ]
+}
