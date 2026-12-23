@@ -1,0 +1,18 @@
+{
+  "finding": "F-37e96f73a4",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "A alínea b) do n.º 1 do artigo 45.º do EBF, na redação da Lei n.º 114/2017, exige os requisitos de eficiência energética aplicáveis aos edifícios «a que se refere o artigo 30.º do Decreto-Lei n.º 118/2013». O artigo 45.º, alínea a), do Decreto-Lei n.º 101-D/2020 revogou o Decreto-Lei n.º 118/2013 com efeitos a 1 de julho de 2021 (artigo 46.º, n.º 2), e o seu artigo 41.º redireciona as referências às entidades do SCE e a do n.º 6 do artigo 12.º do Decreto-Lei n.º 68-A/2015, não esta. A Lei n.º 12/2022 alterou o artigo 45.º do EBF e manteve o n.º 1 («1 - ...»). O artigo 44.º, n.º 1, do Decreto-Lei n.º 101-D/2020 manda os licenciamentos pendentes cumprir os requisitos da legislação aplicável ao tempo, pelo que a remissão pode ainda servir obras desse período; para as restantes fica desatualizada.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2013-499237"
+  ]
+}

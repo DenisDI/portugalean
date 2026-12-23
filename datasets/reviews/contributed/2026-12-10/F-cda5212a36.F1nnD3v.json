@@ -1,0 +1,18 @@
+{
+  "finding": "F-cda5212a36",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O n.º 1 do artigo 5.º da Portaria n.º 140/2012 calcula o prémio de eficiência «a que se refere a alínea c) do n.º 3 do artigo 4.º do Decreto-Lei n.º 23/2010», que era esse prémio na redação original, mantida pela Lei n.º 19/2010. O artigo 25.º do Decreto-Lei n.º 68-A/2015 deu nova redação ao artigo 4.º: o n.º 3 passou a fixar o prazo de 60 dias para uma portaria e deixou de ter alíneas. Mas o artigo 37.º do mesmo decreto-lei mantém, para as cogerações existentes, as condições remuneratórias anteriores, e os n.os 7 e 8 mantêm expressamente o prémio de eficiência por um período máximo de 120 meses. A remissão aponta para texto que já não existe, mas o cálculo continua a servir instalações do regime transitório.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330",
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2010-343464",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272"
+  ]
+}

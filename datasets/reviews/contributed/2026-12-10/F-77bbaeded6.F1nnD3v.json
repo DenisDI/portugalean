@@ -1,0 +1,18 @@
+{
+  "finding": "F-77bbaeded6",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 7.º do Decreto-Lei n.º 236/2000 sujeita as transferências de dados da GESTIGAE, aplicação da IGAE, aos artigos 18.º a 20.º da Lei n.º 67/98, revogada pelo artigo 66.º, n.º 1, da Lei n.º 58/2019. O artigo 67.º, n.º 3, da Lei n.º 59/2019 manda ler as referências à Lei n.º 67/98 como feitas a essa lei quando digam respeito a tratamentos pelas autoridades competentes para prevenção, deteção, investigação ou repressão de infrações penais; o capítulo V dessa lei regula as transferências. A GESTIGAE junta dados de processos-crime da IGAE, enquanto órgão de polícia criminal, com dados de contraordenações e de expediente interno, e para esta parte não encontrei regra de remissão na Lei n.º 58/2019. A remissão tem destino legal numa parte e não na outra.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2000-560268",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+  ]
+}

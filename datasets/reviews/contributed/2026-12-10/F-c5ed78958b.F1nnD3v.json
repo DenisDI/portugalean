@@ -1,0 +1,18 @@
+{
+  "finding": "F-c5ed78958b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O n.º 3 do artigo 3.º-A do Aviso do Banco de Portugal n.º 6/2003, aditado pelo artigo 2.º do Aviso n.º 4/2006, remetia as caixas económicas para o artigo 28.º do Decreto-Lei n.º 136/79. O artigo 1.º do Aviso do Banco de Portugal n.º 11/2007 (Diário da República, 2.ª série, n.º 99, de 23 de maio de 2007) revogou os n.os 3 e 4 do artigo 3.º-A, e o artigo 11.º, n.º 1, alínea a), do Aviso do Banco de Portugal n.º 1/2019 revogou todo o Aviso n.º 6/2003. A consolidação do DRE parou em 2006 e ainda mostra o número; a norma que cita já não está em vigor.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/6-2003-176535",
+    "https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/4-2006-538622",
+    "https://files.diariodarepublica.pt/2s/2007/05/099000000/1381513815.pdf",
+    "https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/1-2019-118813255"
+  ]
+}

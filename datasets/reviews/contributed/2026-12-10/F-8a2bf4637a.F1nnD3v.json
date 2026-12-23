@@ -1,0 +1,16 @@
+{
+  "finding": "F-8a2bf4637a",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O n.º 1 do artigo 28.º da Lei n.º 64-B/2011 (Orçamento do Estado para 2012) controla as contratações das entidades das «alíneas e) e f) do n.º 1 e o n.º 3 do artigo 48.º da Lei n.º 3/2004», e identifica essa lei pelas alterações até à Lei n.º 57/2011, isto é, na redação de então. A alínea f) foi revogada pelo artigo 8.º, alínea a), do Decreto-Lei n.º 40/2015, publicado a 16 de março de 2015. A lei orçamental entrou em vigor a 1 de janeiro de 2012 e a citação estava certa no ano a que se aplica: é uma lei feita para um ano que cita a lei do seu tempo.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2015-66761450"
+  ]
+}

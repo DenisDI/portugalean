@@ -1,0 +1,19 @@
+{
+  "finding": "F-8ad4dbc0bd",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O n.º 4 do artigo 9.º da Portaria n.º 1333/2010 (avaliação dos docentes em funções de gestão nas escolas, uma adaptação do SIADAP) cita o n.º 2 do artigo 37.º da Lei n.º 66-B/2007, revogado pelo artigo 49.º, n.º 3, da Lei n.º 66-B/2012. O n.º 6 desse artigo 49.º diz que as alterações não prejudicam os sistemas SIADAP adaptados, e o artigo 6.º, n.º 6, do Decreto-Lei n.º 12/2024, na redação do artigo 2.º do Decreto-Lei n.º 9/2026, mantém-nos em vigor até à revisão, que deve ocorrer até 30 de junho de 2026, sob pena de caducidade. A Portaria n.º 266/2012 regula a avaliação dos diretores sem revogar a Portaria n.º 1333/2010. Não consegui apurar se a portaria foi revista ou caducou, por isso não sei se a remissão ainda tem efeito.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1333-2010-306623",
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2026-1006464123",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/266-2012-174816"
+  ]
+}

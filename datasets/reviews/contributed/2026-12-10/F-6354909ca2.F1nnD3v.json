@@ -1,0 +1,18 @@
+{
+  "finding": "F-6354909ca2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 1.º-B do Decreto-Lei n.º 15/95, aditado pelo artigo 3.º da Lei n.º 17/2010, manda o INPI colaborar com as entidades homólogas «nos termos do n.º 2 do artigo 51.º e do n.º 4 do artigo 52.º da Lei n.º 9/2009». Esse n.º 4 tratava do ponto de contacto e foi revogado pelo artigo 6.º da Lei n.º 26/2017, que deu essas funções aos centros de assistência do novo artigo 52.º-D. A republicação feita pela Lei n.º 31/2021 mantém «4 - (Revogado.)». As normas transitórias do artigo 5.º da Lei n.º 26/2017 tratam da designação dos centros e da comunicação à Comissão, sem regra que redirecione remissões. A citação aponta para um número revogado.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/17-2010-333519",
+    "https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779",
+    "https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-dddaff8b04",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O n.º 3 do artigo 10.º dos estatutos da SULDOURO, anexos ao Decreto-Lei n.º 89/96, remete para o n.º 2 do artigo 6.º. O artigo 6.º do Decreto-Lei n.º 99/2014 revogou o artigo 6.º e o n.º 3 do artigo 10.º dos estatutos, e a republicação anexa a esse decreto-lei imprime «3 - [Revogado].» no artigo 10.º. A consolidação do DRE ainda mostra o n.º 3 em vigor: o número que cita caiu com o número citado, e o erro é da consolidação.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-1996-424342",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2014-25345601"
+  ]
+}

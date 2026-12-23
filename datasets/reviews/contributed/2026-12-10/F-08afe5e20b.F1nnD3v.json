@@ -1,0 +1,16 @@
+{
+  "finding": "F-08afe5e20b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O n.º 1 do artigo 50.º do DLR n.º 13/2007/A diz que o diploma «aplica-se apenas para o futuro», com exceção de uma lista de normas, entre elas o «46.º, n.º 2», que se aplicam desde a entrada em vigor. É uma regra de aplicação no tempo, que produziu o seu efeito em 2007. O artigo 2.º do DLR n.º 13/2011/A revogou o artigo 46.º, e a republicação feita por esse diploma mantém o artigo 50.º com a mesma lista. A lista descreve o regime de entrada em vigor e não pede correção.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2007-638174",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2011-287823"
+  ]
+}

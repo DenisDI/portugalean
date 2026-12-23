@@ -1,0 +1,16 @@
+{
+  "finding": "F-a7586c91ee",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 4.º do Decreto-Lei n.º 218/95 pune como contraordenação «a violação do disposto no n.º 1 do artigo 1.º e no artigo 2.º». O artigo 26.º, n.º 1, alínea b), do Decreto-Lei n.º 159/2012 revogou o artigo 1.º do Decreto-Lei n.º 218/95, e a proibição de circular nas praias passou para o artigo 17.º daquele diploma, punida pela alínea e) do n.º 1 do seu artigo 19.º. O Decreto-Lei n.º 159/2012 não tem regra que redirecione as remissões do Decreto-Lei n.º 218/95. A parte do artigo 4.º que cita o n.º 1 do artigo 1.º ficou sem objeto.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1995-432458",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2012-179368"
+  ]
+}

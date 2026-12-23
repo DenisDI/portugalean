@@ -1,0 +1,15 @@
+{
+  "finding": "F-66611f6bfa",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O n.º 1 do artigo 15.º do Decreto-Lei n.º 289/2003 refere as distâncias «definidas nas normas JAR-OPS 1245, alínea a)»: a alínea é da norma técnica, não do artigo. O anexo transcreve essa norma no ponto 2, «Normas técnicas JAR-OPS a que se refere o artigo 15.º», como JAR-OPS 1.245, com a sua alínea a). O programa leu a alínea como remissão interna.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2003-445970"
+  ]
+}

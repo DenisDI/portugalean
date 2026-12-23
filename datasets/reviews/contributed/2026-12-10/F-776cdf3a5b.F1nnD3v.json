@@ -1,0 +1,17 @@
+{
+  "finding": "F-776cdf3a5b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A alínea a) do n.º 3 do artigo 16.º da Portaria n.º 102-A/2021, na redação da Portaria n.º 22/2022 (com efeitos a 1 de janeiro de 2022), permite passar do novo incentivo à normalização para o apoio à retoma progressiva «nos termos do n.º 8 do artigo 5.º do Decreto-Lei n.º 23-A/2021, de 23 de março» (o decreto-lei é de 24 de março). O artigo 2.º, n.º 1, alínea www), do Decreto-Lei n.º 66-A/2022 declara revogado o Decreto-Lei n.º 23-A/2021, e a alínea ll) faz o mesmo com o Decreto-Lei n.º 46-A/2020; o artigo 5.º, n.º 2, ressalva os efeitos futuros de factos ocorridos durante a sua vigência. A portaria regula um apoio extraordinário da pandemia cujos diplomas foram declarados não vigentes: é uma norma esgotada que cita a lei do seu tempo.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/22-2022-177160323",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+  ]
+}
