@@ -1,0 +1,16 @@
+{
+ "finding": "F-84a219ac7a",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 2 do artigo 101.º do Estatuto da Aposentação remete para a «alínea a) do número anterior», que existia no texto de 1972. O artigo 54.º do Decreto-Lei n.º 503/99 reescreveu o n.º 1 sem alíneas e manteve o n.º 2. Mas o artigo 56.º, n.º 2, do mesmo decreto-lei mantém em vigor as disposições do Estatuto alteradas ou revogadas para as pensões extraordinárias e de invalidez atribuídas ou referentes a factos anteriores à sua entrada em vigor, a 1 de maio de 2000 (artigo 58.º). Para esses casos a alínea a) original continua a aplicar-se, e a remissão pode ainda servir.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282"
+ ]
+}

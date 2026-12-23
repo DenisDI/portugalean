@@ -1,0 +1,17 @@
+{
+ "finding": "F-eb9e1df836",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º, n.º 1, do Decreto-Lei n.º 185/2005 aplica-se aos medicamentos veterinários administrados a animais de exploração «nos termos do artigo 6.º». O artigo 131.º, n.º 1, alínea h), do Decreto-Lei n.º 148/2008 revogou os artigos 6.º e 11.º do Decreto-Lei n.º 185/2005. O Decreto-Lei n.º 146/2009 aditou o artigo 6.º-A, que retoma, com alterações, a maior parte das condições de administração do n.º 1 do artigo 6.º, mas alterou os artigos 3.º e 4.º e o anexo I, não o artigo 7.º, e não diz que as remissões para o artigo 6.º passam para o 6.º-A. A remissão aponta assim para um artigo revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2005-583786",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2009-491973"
+ ]
+}

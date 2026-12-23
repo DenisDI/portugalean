@@ -1,0 +1,19 @@
+{
+ "finding": "F-16eda2f571",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 4.º, n.º 1, da Portaria n.º 229-A/2014, na redação da Portaria n.º 308-A/2020, remete para a cobrança coerciva do n.º 2 do artigo 69.º do Decreto-Lei n.º 178/2006, que cobra ao infrator as despesas de quem atua por sua conta, aqui a CCDR-N na remoção dos resíduos de São Pedro da Cova. O artigo 17.º, alínea a), do Decreto-Lei n.º 102-D/2020 revogou o Decreto-Lei n.º 178/2006 com efeitos a 1 de julho de 2021 (artigo 19.º), e o artigo 16.º manda ler as remissões para o diploma revogado como feitas para o novo decreto-lei. No texto publicado do novo regime geral da gestão de resíduos (anexo I) não encontrei regra igual à do artigo 69.º, n.º 2. Segundo os preâmbulos das duas portarias, a CCDR-N atua desde 2011 em substituição dos responsáveis, ao abrigo da lei antiga, e a portaria vigora até ao fim dos trabalhos (artigo 7.º), por isso a remissão pode continuar a servir para cobrar essas despesas.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2014-58801098",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/308-a-2020-152531791",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-76fe65fe3d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 64.º, n.º 2, do Regulamento Geral e Disciplinar dos Centros Educativos, anexo ao Decreto-Lei n.º 323-D/2000, manda aplicar os n.os 7 e 8 do artigo 52.º à guarda dos objetos pessoais que o educando não pode ter consigo. O artigo 52.º, sobre a colaboração com as autoridades policiais, tem dois números. A regra pretendida está nos n.os 8 e 9 do artigo 53.º, que tratam do auto de entrega desses objetos no acolhimento, pelo que é um lapso de numeração. A Lei n.º 11/2026 alterou o artigo 37.º do regulamento e aditou o artigo 37.º-A, sem tocar nos artigos 52.º, 53.º e 64.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-d-2000-315335",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2026-1072545706"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-26624e37e4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º, n.º 3, do Decreto-Lei n.º 320/2002 permite às câmaras municipais recorrer às entidades previstas no artigo 10.º (entidades inspetoras). O artigo 40.º da Lei n.º 65/2013 revogou o artigo 10.º e o anexo IV, e as inspeções passaram para as entidades inspetoras de instalações de elevação reconhecidas pela Direção-Geral de Energia e Geologia (artigo 2.º, n.os 2 e 3). O artigo 38.º, n.º 2, manteve as entidades inspetoras existentes até ao termo do seu reconhecimento, que o anexo IV, n.º 2.1, fixava em cinco anos, pelo que esse regime transitório já se esgotou. A Lei n.º 65/2013 não diz para onde passam as remissões para o artigo 10.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196",
+  "https://diariodarepublica.pt/dr/detalhe/lei/65-2013-499523"
+ ]
+}

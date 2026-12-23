@@ -1,0 +1,17 @@
+{
+ "finding": "F-77a13e2741",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º, n.º 1, alínea c), do Decreto-Lei n.º 389/99 remete para as «alíneas c) e d) do n.º 1 do artigo 6.º», mas o artigo 6.º não tem números: as alíneas c) e d) estão diretamente no artigo. O artigo 26.º, n.º 1, alínea b), do Decreto-Lei n.º 48/2017 revogou o Decreto-Lei n.º 389/99, mas o artigo 27.º, n.º 2, adiou essa revogação, salvo quanto ao capítulo VI, para a entrada em vigor do diploma que alterar o Decreto-Lei n.º 282/2009. O artigo 181.º do Decreto-Lei n.º 33/2018 repristinou o regime do Decreto-Lei n.º 389/99, exceto as normas relativas ao Conselho Superior para a Promoção do Voluntariado. O lapso vem do texto de 1999 e continua no regime repristinado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-1999-667920",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-b54ec93a02",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 19.º, n.º 3, do Decreto-Lei n.º 74-A/2017 remete para o artigo 8.º do Decreto-Lei n.º 204/2008, sobre a cooperação internacional da Central de Responsabilidades de Crédito. O artigo 13.º, alínea a), do Decreto-Lei n.º 103/2025 revogou o regime aprovado pelo Decreto-Lei n.º 204/2008, com entrada em vigor 90 dias após a publicação de 11 de setembro de 2025 (artigo 15.º), e o artigo 12.º mantém em vigor a regulamentação adotada ao abrigo dele, não os seus artigos. A regra equivalente está agora no artigo 10.º do regime do anexo II do Decreto-Lei n.º 103/2025, que não diz para onde passam as remissões. O artigo 8.º desse decreto-lei alterou os artigos 22.º e 29.º do Decreto-Lei n.º 74-A/2017 e a Lei n.º 14/2026 alterou o artigo 11.º, deixando o artigo 19.º como estava.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2008-452697",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232",
+  "https://diariodarepublica.pt/dr/detalhe/lei/14-2026-1092323202"
+ ]
+}

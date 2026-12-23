@@ -1,0 +1,17 @@
+{
+ "finding": "F-b2a56fd762",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 12.º, n.º 4, da Portaria n.º 102-A/2021 trata do empregador que recebeu o apoio simplificado no primeiro semestre de 2021 e que, em junho de 2021, se mantenha em situação de crise empresarial nos termos do artigo 3.º do Decreto-Lei n.º 46-A/2020. O artigo 2.º, n.º 1, alínea ll), do Decreto-Lei n.º 66-A/2022 considerou revogado esse decreto-lei, mas o artigo 5.º, n.º 2, ressalva os efeitos futuros de factos ocorridos enquanto vigorou. É uma medida feita para um período da pandemia que já terminou, e a remissão identifica o critério de crise desse período.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-a-2020-139209038",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

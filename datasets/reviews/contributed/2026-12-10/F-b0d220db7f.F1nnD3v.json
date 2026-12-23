@@ -1,0 +1,22 @@
+{
+ "finding": "F-b0d220db7f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 60.º, n.º 4, da Portaria n.º 54-A/2023 remete para os n.os 1 e 2 do artigo 58.º. O artigo 5.º, n.º 1, da Portaria n.º 83-A/2024 revogou os n.os 1, 2, 3 e 5 do artigo 58.º, com efeitos a 1 de janeiro de 2024 (artigo 7.º), e a portaria não diz para onde passam as remissões. As portarias de alteração seguintes (n.os 278/2024, 363/2024, 366/2025, 482-B/2025, 246-A/2026 e 432/2026) alteraram outros artigos e deixaram os artigos 58.º e 60.º como estavam.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/54-a-2023-207942895",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2024-854483071",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2024-893516875",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/363-2024-901536095",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/366-2025-941845860",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/246-a-2026-1128770882",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/432-2026-1171008709"
+ ]
+}

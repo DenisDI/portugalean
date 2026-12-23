@@ -1,0 +1,17 @@
+{
+ "finding": "F-26a9618029",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 73.º, n.º 2, da Lei n.º 50/2006, na republicação da Lei n.º 114/2015, diz que, enquanto não entrar em vigor o decreto-lei referido no n.º 2 do artigo 69.º, a parte das coimas atribuível ao Fundo de Intervenção Ambiental continua a ser receita do Estado. Esse decreto-lei é o Decreto-Lei n.º 150/2008, que estabeleceu o regulamento do Fundo e entrou em vigor no dia seguinte ao da publicação, pelo que a condição se cumpriu em 2008. O artigo 22.º, n.º 1, alíneas a) e e), do Decreto-Lei n.º 42-A/2016 revogou depois o artigo 69.º e o Decreto-Lei n.º 150/2008, e o artigo 2.º, n.º 5, manda ler as referências aos fundos extintos como feitas ao Fundo Ambiental. É uma norma transitória esgotada.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2015-70133806",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2008-454828",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234"
+ ]
+}
