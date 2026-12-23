@@ -1,0 +1,17 @@
+{
+ "finding": "F-12e6a3db1d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 17.º, n.º 1, alínea g), do DL 185/2005 remete para as «condições estabelecidas no n.º 2 do artigo 6.º» (identificação, livro de registo, receita não renovável). O DL 148/2008, artigo 131.º, n.º 1, alínea h), revogou os artigos 6.º e 11.º do DL 185/2005. O DL 146/2009 aditou o artigo 6.º-A («Condições específicas de administração»), que retoma o antigo n.º 1 do artigo 6.º, mas não repôs o n.º 2 nem alterou o artigo 17.º. A remissão aponta para uma norma revogada sem regra transitória.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2005-583786",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2009-491973"
+ ]
+}

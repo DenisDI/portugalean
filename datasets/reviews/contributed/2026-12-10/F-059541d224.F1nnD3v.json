@@ -1,0 +1,21 @@
+{
+ "finding": "F-059541d224",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, n.º 1, alínea f), do DL 79/2013 define «dispositivo médico» por remissão para a alínea t) do artigo 3.º do DL 145/2009. O DL 29/2024, artigo 53.º, revoga o DL 145/2009, e o artigo 52.º mantém transitoriamente os artigos 9.º e 10.º, os n.os 1, 2, 3 e 5 do artigo 11.º, a alínea b) do n.º 1 do artigo 41.º, o capítulo XIII e outras normas, mas não o artigo 3.º, sem norma que encaminhe as remissões. O artigo 3.º foi alterado pelo DL 30/2016 e pelo DL 59/2019, que imprimiram a alínea f) como «...» e «[...]»; o DL 88/2026 e o DL 185/2026 mudaram o anexo I e a Declaração de Retificação n.º 35/2013 corrige o artigo 23.º. A definição equivalente está hoje no Regulamento (UE) 2017/745.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2013-496704",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2016-74788785",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2026-1088732648",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2026-1171382772",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/35-2013-499031"
+ ]
+}

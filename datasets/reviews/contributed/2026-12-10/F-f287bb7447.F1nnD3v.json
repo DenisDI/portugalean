@@ -1,0 +1,26 @@
+{
+ "finding": "F-f287bb7447",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 44.º, n.º 1, alínea m), do Estatuto dos Benefícios Fiscais, na redação do DL 108/2008, faz depender a isenção de IMI das sedes de coletividades de utilidade pública de deliberação da assembleia municipal «nos termos previstos pelo n.º 2 do artigo 12.º da Lei n.º 2/2007». A Lei n.º 73/2013, artigo 91.º, revogou a Lei n.º 2/2007 a partir de 1/1/2014, sem norma que encaminhe as remissões. As alterações posteriores ao artigo 44.º, da Lei n.º 3-B/2010 à Lei n.º 24-D/2022, imprimiram o n.º 1 como «...», e a Declaração de Retificação n.º 6/2015 corrigiu o n.º 8. A norma mais próxima é o artigo 16.º, n.º 2, da Lei n.º 73/2013, que desde a Lei n.º 51/2018 exige um regulamento municipal com os critérios das isenções, reconhecidas pela câmara municipal (n.º 9).",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990",
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942",
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2015-66619889",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+  "https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528",
+  "https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878"
+ ]
+}

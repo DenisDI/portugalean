@@ -1,0 +1,17 @@
+{
+ "finding": "F-6c51021a85",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 82.º, n.º 9, do DL 270/2003, na redação do DL 231/2007, conta o prazo de 12 meses do n.º 7 a partir da entrada em vigor do regulamento previsto no artigo 66.º-I. Esse regulamento é o Regulamento n.º 443/2010 (Diário da República, 2.ª série, n.º 95, de 17/5/2010), emitido ao abrigo do n.º 1 do artigo 66.º-I, que entrou em vigor 30 dias após a publicação (artigo 14.º); o prazo terminou em 2011. O DL 85/2020, artigo 26.º, revogou o artigo 66.º-I quando esta norma transitória já tinha cumprido a sua função.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352",
+  "https://files.diariodarepublica.pt/2s/2010/05/095000000/2632226324.pdf"
+ ]
+}

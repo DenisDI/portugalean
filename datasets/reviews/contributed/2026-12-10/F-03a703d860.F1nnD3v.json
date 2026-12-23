@@ -1,0 +1,17 @@
+{
+ "finding": "F-03a703d860",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 24.º, n.º 2, do Código Fiscal do Investimento (anexo ao DL 162/2014), na redação da Declaração de Retificação n.º 49/2014, remete para os «n.os 5 e 6 do artigo anterior», que eram os limites dos auxílios no artigo 23.º. A Lei n.º 7-A/2016, artigo 195.º, aditou o artigo 23.º-A, com três números, e não ajustou esta remissão, pelo que o «artigo anterior» passou a ser o 23.º-A, onde os n.os 5 e 6 não existem. A versão consolidada do artigo 24.º continua com a redação da retificação.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2014-58683382",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/49-2014-59231564",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532"
+ ]
+}

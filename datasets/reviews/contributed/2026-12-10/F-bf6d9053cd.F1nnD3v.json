@@ -1,0 +1,18 @@
+{
+ "finding": "F-bf6d9053cd",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 16.º, n.º 10, do DL 139-B/2023 remete para os n.os 1 e 2 do artigo 43.º do DL 32-A/2023 (vinculação dinâmica). O DL 209/2026, artigo 28.º, revoga o DL 32-A/2023, ressalvando os artigos 39.º, 40.º e 44.º e o anexo II, mas o artigo 27.º, n.º 2, mantém o DL 32-A/2023 aplicável aos concursos de 2026/2027 e aos seus efeitos, e o n.º 1 aplica o novo regime a partir de 2027/2028. O DL 209/2026 abrange as escolas públicas do continente (artigo 1.º) e não tem norma que encaminhe as remissões, pelo que a remissão das escolas portuguesas no estrangeiro mantém alvo para o ano em curso e perde-o depois. O DL 78/2025 imprimiu o n.º 10 como «[...]».",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-b-2023-835994078",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2025-917593145",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816"
+ ]
+}

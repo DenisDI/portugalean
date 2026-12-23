@@ -1,0 +1,17 @@
+{
+ "finding": "F-71b80b2359",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 69.º, n.º 1, alínea d), da Lei da Rádio (Lei n.º 54/2010) pune a inobservância do «artigo 3.º», que tratava da transparência da propriedade e da gestão. A Lei n.º 78/2015, artigo 20.º, alínea b), revogou esse artigo 3.º e passou a regular a transparência e as respetivas sanções no seu próprio texto (artigo 17.º), sem norma de remissão. A Lei n.º 16/2024 alterou os artigos 4.º, 41.º, 43.º, 44.º, 45.º e 47.º, aditou os artigos 47.º-A e 47.º-B e revogou o 46.º, deixando o artigo 69.º como estava.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/54-2010-306576",
+  "https://diariodarepublica.pt/dr/detalhe/lei/78-2015-69889523",
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2024-840278732"
+ ]
+}

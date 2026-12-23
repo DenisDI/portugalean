@@ -1,0 +1,17 @@
+{
+ "finding": "F-96c67dfe73",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 48.º, n.º 1, alínea a), do DL 84/2022 remete para as «alíneas a), b) e c) do n.º 1 do artigo 9.º», mas o artigo 9.º é um parágrafo sem números com essas alíneas, tanto na versão original como na redação do DL 23/2023, que imprimiu a alínea a) do artigo 48.º como «[...]». O DL 219-A/2026, artigo 65.º, alínea c), revoga o DL 84/2022, mas o seu artigo 68.º fá-lo entrar em vigor no décimo dia após a publicação de 3/12/2026, ou seja a 13/12/2026, depois da data do instantâneo (10/12/2026). Na data do instantâneo o defeito existia; a revogação tira-lhe o objeto a partir de 13/12/2026.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-d1c6303e8a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 20.º do DL 23/2010, na redação do DL 68-A/2015, aplica à cogeração os artigos 15.º, 18.º, 20.º-A, 20.º-B, 21.º, 23.º a 28.º e 30.º do DL 172/2006, entre eles o artigo 28.º (responsabilidade civil e criminal do titular da licença de produção), cujo n.º 2 o DL 76/2019 já tinha revogado. O DL 15/2022, artigo 305.º, alínea d), revogou o DL 172/2006 por inteiro, e o seu artigo 2.º, n.º 2, alínea a), exclui do seu âmbito a cogeração regulada pelo DL 23/2010, pelo que o novo regime também não ocupa esse lugar. O artigo 306.º mantém em vigor a regulamentação dos diplomas revogados e as respetivas disposições sancionatórias, e nenhum dos artigos citados estabelece sanções; o artigo 28.º remete para a responsabilidade «nos termos legais». O DL 15/2022 não tem norma que encaminhe as remissões. O artigo 20.º do DL 23/2010 mantém a redação de 2015.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

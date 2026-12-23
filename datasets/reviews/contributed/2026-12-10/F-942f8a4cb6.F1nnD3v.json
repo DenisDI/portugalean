@@ -1,0 +1,17 @@
+{
+ "finding": "F-942f8a4cb6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 17.º, n.º 1, alínea c), do DL 95/2019 manda aprovar, «no prazo de 60 dias a contar da data de publicação» (18/7/2019), uma portaria com os requisitos das operações de reabilitação nos casos do n.º 1 do artigo 30.º do DL 118/2013, artigo que o próprio DL 95/2019 alterou (artigo 10.º). É um mandato de regulamentação cujo prazo correu em 2019, quando o DL 118/2013 estava em vigor. O DL 101-D/2020 revogou o DL 118/2013 (artigo 45.º, alínea a)) com efeitos a 1/7/2021 (artigo 46.º, n.º 2), e o DL 10/2024 alterou o artigo 8.º do DL 95/2019 e deixou o artigo 17.º como estava.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2019-123279819",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484"
+ ]
+}
