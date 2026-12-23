@@ -69,9 +69,12 @@ def cmd_analyze(args) -> None:
 
 
 def cmd_lean(args) -> None:
-    from ptlaw.verification.leangen import generate
+    from ptlaw.verification.leangen import generate, generate_diff
 
-    generate()
+    if args.diff:
+        generate_diff(*args.diff, args.out)
+    else:
+        generate()
 
 
 def cmd_refs(args) -> None:
@@ -195,7 +198,9 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--url", metavar="BASE_URL", help="download MANIFEST.json and table files from this base URL before importing")
     add("references", cmd_references, "extract and resolve references")
     add("analyze", cmd_analyze, "classify references into findings")
-    add("lean", cmd_lean, "generate the Lean data and theorems")
+    p = add("lean", cmd_lean, "generate the Lean data and theorems")
+    p.add_argument("--diff", nargs=2, metavar=("OLD", "NEW"), help="instead, the two-day check of `ptlaw diff OLD NEW`, for the instruments that changed")
+    p.add_argument("--out", metavar="DIR", default=str(paths.BUILD_DIR / "lean-diff"), help="where --diff writes its Lean files (default %(default)s)")
     add("crosscheck", cmd_crosscheck, "fetch the acts as published and compare them with each defect candidate", net=True)
     add("report", cmd_report, "write reports/ (JSON and Markdown)")
     p = add("diff", cmd_diff, "what changed between two databases built from the snapshots of two days")

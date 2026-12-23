@@ -237,11 +237,10 @@ def namespace(slug: str, instrument_id: str) -> str:
     return re.sub(r"[^a-z0-9]", "_", instrument_id.removeprefix("pt/")).capitalize()
 
 
-def generate(*, log=print) -> dict:
-    conn = connect(paths.DB_PATH)
-    instruments = [dict(row) for row in conn.execute("SELECT * FROM instrument ORDER BY slug")]
-    by_id = {inst["id"]: inst for inst in instruments}
-
+def _provisions(conn: sqlite3.Connection, schema: str = "main") -> tuple[dict, dict, int, int]:
+    """Every provision of one database as a key, per instrument: (nodes, key_of, containers
+    and unencodable skipped, unencodable). ``nodes`` maps instrument -> key -> (status, since,
+    provision id)."""
     # Provisions -> keys. Where the text repeats a designation (a decree that prints the new
     # wording of another act's "Artigo 5.º" inside its own article), the n-th provision with
     # it, in document order, gets occurrence index n - 1. Counting on the key and not on the
@@ -249,12 +248,12 @@ def generate(*, log=print) -> dict:
     # the first provision with the parent's designations has index 0.
     seen: dict[tuple, int] = defaultdict(int)
 
-    article_date = {row["id"]: row["version_date"] for row in conn.execute("SELECT id, version_date FROM provision WHERE kind = 'artigo'")}
-    nodes: dict[str, dict[tuple, tuple]] = defaultdict(dict)  # instrument -> key -> (status, since, provision id)
+    article_date = {row["id"]: row["version_date"] for row in conn.execute(f"SELECT id, version_date FROM {schema}.provision WHERE kind = 'artigo'")}
+    nodes: dict[str, dict[tuple, tuple]] = defaultdict(dict)
     key_of: dict[str, tuple] = {}
     # Count structural containers separately from designations that do not fit a key.
     skipped = unencodable = 0
-    for row in conn.execute("SELECT id, instrument_id, article_id, status, version_date FROM provision ORDER BY instrument_id, ord"):
+    for row in conn.execute(f"SELECT id, instrument_id, article_id, status, version_date FROM {schema}.provision ORDER BY instrument_id, ord"):
         try:
             key = provision_key(row["id"])
         except (ValueError, KeyError):
@@ -270,6 +269,15 @@ def generate(*, log=print) -> dict:
         date = row["version_date"] or article_date.get(row["article_id"]) or ""
         nodes[row["instrument_id"]][key] = (_STATUS[row["status"]], int(date.replace("-", "") or 0), row["id"])
         key_of[row["id"]] = key
+    return nodes, key_of, skipped, unencodable
+
+
+def generate(*, log=print) -> dict:
+    conn = connect(paths.DB_PATH)
+    instruments = [dict(row) for row in conn.execute("SELECT * FROM instrument ORDER BY slug")]
+    by_id = {inst["id"]: inst for inst in instruments}
+
+    nodes, key_of, skipped, unencodable = _provisions(conn)
 
     # A relative citation without a target key can still have a proof at the source.
     refs: dict[str, list[dict]] = defaultdict(list)
@@ -480,6 +488,10 @@ def generate(*, log=print) -> dict:
         "target_of_mem_exceptions",
         "live_of_not_exception",
         "present_of_allPresent",
+        "mem_regressions_iff",
+        "mem_regressions",
+        "regressed_of_mem_regressions",
+        "regressions_eq_nil",
     ]
     (paths.LEAN_DIR / "Audit.lean").write_text(
         "-- Generated. Run by scripts/check_lean.py: lists the axioms every theorem depends on.\n"
@@ -490,4 +502,197 @@ def generate(*, log=print) -> dict:
     manifest_path.write_text(json.dumps(manifest, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
     conn.close()
     log(f"lean: wrote {len(namespaces)} data files, {len(manifest['findings'])} finding theorems, {len(not_encoded)} reference(s) not encodable")
+    return manifest
+
+
+def generate_diff(old_path, new_path, out_dir, *, log=print) -> dict:
+    """Two trees per instrument, from the two databases ``ptlaw diff`` takes, and a theorem
+    that the regressions it reports are exactly those Lean computes (``regressions_eq``).
+
+    Only the instruments in which some provision changed key or status are written: in any
+    other, every lookup gives the same answer on both days, so no reference can regress
+    (``regressions_eq_nil`` in Basic.lean). An instrument on one side only is not compared.
+
+    Told, as for the findings: both trees and the references paired across the two days,
+    each with the key its target had on the old day. Told, then checked: the list
+    ``ptlaw diff`` reports. Never told: which references regressed.
+    """
+    from pathlib import Path
+
+    from ptlaw.analysis.diff import diff
+
+    old_path, new_path, out_dir = Path(old_path), Path(new_path), Path(out_dir)
+    for path in (old_path, new_path):
+        if not path.exists():
+            raise FileNotFoundError(path)
+    conn = sqlite3.connect(old_path.absolute().as_uri() + "?mode=ro", uri=True)
+    conn.row_factory = sqlite3.Row
+    conn.execute("ATTACH DATABASE ? AS new", (new_path.absolute().as_uri() + "?mode=ro",))
+    old_nodes, old_key, *_ = _provisions(conn, "main")
+    new_nodes, _new_key, *_ = _provisions(conn, "new")
+    old_insts = {row["id"]: dict(row) for row in conn.execute("SELECT * FROM main.instrument")}
+    new_insts = {row["id"]: dict(row) for row in conn.execute("SELECT * FROM new.instrument")}
+    in_both = sorted(set(old_insts) & set(new_insts))
+
+    def statuses(nodes: dict) -> dict:
+        return {key: status for key, (status, _since, _pid) in nodes.items()}
+
+    changed = {inst for inst in in_both if statuses(old_nodes[inst]) != statuses(new_nodes[inst])}
+
+    # What `ptlaw diff` reports, by the old reference and the instrument of its old target.
+    result = diff(old_path, new_path)
+    uid_to_id: dict[str, list[int]] = defaultdict(list)
+    for row in conn.execute("SELECT uid, id FROM main.reference"):
+        uid_to_id[row["uid"]].append(row["id"])
+    instrument_of = {row["id"]: row["instrument_id"] for row in conn.execute("SELECT id, instrument_id FROM main.provision")}
+    reported: dict[str, list[int]] = defaultdict(list)
+    for row in result["references"]["regressions"]:
+        ids = uid_to_id.get(row["previous_uid"], [])
+        if len(ids) != 1:
+            raise RuntimeError(f"regression {row['uid']}: {len(ids)} old references with uid {row['previous_uid']}")
+        inst = instrument_of.get(row["previous_target_id"])
+        if inst not in new_insts:
+            raise RuntimeError(f"regression {row['uid']}: its old target {row['previous_target_id']} is not in an instrument of both days")
+        reported[inst].append(ids[0])
+    # A reported regression in an instrument where nothing changed is still put to the kernel,
+    # which then rejects the list.
+    compared = sorted(changed | set(reported))
+
+    # The pairing of `ptlaw diff`: same citing unit, same words, same target coordinates; the
+    # same uid, or a match that is unique both ways. Here it is not restricted to the pairs that
+    # regressed, so Lean is told every previously resolved citation still made on the new day.
+    # Kept: a citation the resolver checked again on the new day (resolved, or a candidate).
+    # Left out: any other reading, such as historical (its own article repealed, an amending
+    # clause, a text that speaks of the past), ambiguous or unverifiable structure. The diff
+    # does not alarm on those and the trees cannot check a reading; found when a repeal of CT
+    # art. 366.º made the citations inside it historical and the kernel rejected the list.
+    # The uniqueness counts run over these pairs; the diff counts over the pairs that regressed,
+    # so a repeated citation can pair in one and not the other (docs/limitations.md).
+    pairs = conn.execute(
+        """
+        WITH pairs AS (
+            SELECT o.id, o.uid, o.target_id, before.instrument_id, n.uid AS new_uid,
+                   count(*) OVER (PARTITION BY n.uid) AS old_matches,
+                   count(*) OVER (PARTITION BY o.uid) AS new_matches
+            FROM main.reference o
+            JOIN main.provision before ON before.id = o.target_id
+            JOIN new.reference n ON n.source_article_id = o.source_article_id
+                AND n.source_id = o.source_id AND n.quote = o.quote
+                AND n.target_instrument = o.target_instrument AND n.target_body IS o.target_body
+                AND n.target_article IS o.target_article AND n.target_numero IS o.target_numero
+                AND n.target_alinea IS o.target_alinea AND n.target_sub IS o.target_sub
+                AND n.target_sub_kind IS o.target_sub_kind
+            WHERE o.status = ? AND n.status IN (SELECT value FROM json_each(?)) AND before.instrument_id IN (SELECT value FROM json_each(?))
+        )
+        SELECT DISTINCT id, uid, target_id, instrument_id FROM pairs
+        WHERE uid = new_uid OR (old_matches = 1 AND new_matches = 1)
+        ORDER BY id
+        """,
+        (M.RESOLVED, json.dumps(list(M.CHECKED)), json.dumps(compared)),
+    ).fetchall()
+    refs: dict[str, list[tuple[int, tuple]]] = defaultdict(list)
+    not_encoded: list[str] = []
+    for row in pairs:
+        key = old_key.get(row["target_id"])
+        if key is None:
+            not_encoded.append(row["uid"])
+            continue
+        refs[row["instrument_id"]].append((row["id"], key))
+    paired = {row["id"] for row in pairs}
+    unpaired = conn.execute(
+        "SELECT count(*) FROM main.reference o JOIN main.provision p ON p.id = o.target_id "
+        "WHERE o.status = ? AND p.instrument_id IN (SELECT value FROM json_each(?))",
+        (M.RESOLVED, json.dumps(compared)),
+    ).fetchone()[0] - len(paired)
+    conn.close()
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for stale in out_dir.glob("*.lean"):
+        stale.unlink()
+    manifest = {
+        "from": result["from"], "to": result["to"], "instruments": {},
+        "unchanged": [inst for inst in in_both if inst not in compared],
+        "not_compared": sorted(set(old_insts) ^ set(new_insts)),
+        "refs_not_encoded": not_encoded, "refs_unpaired": unpaired,
+    }  # fmt: skip
+    modules: dict[str, str] = {}  # compared without case, as in `generate`
+    for inst_id in compared:
+        inst = new_insts[inst_id]
+        ns = namespace(inst["slug"], inst_id)
+        if modules.setdefault(ns.lower(), inst_id) != inst_id:
+            raise RuntimeError(f"two instruments would share the Lean module {ns}: {inst_id} and {modules[ns.lower()]}")
+        inst_refs = refs[inst_id]
+        order = {ref_id: i for i, (ref_id, _key) in enumerate(inst_refs)}
+        # `regressions` keeps the order of `refs`; an id the pairing does not know goes last,
+        # where the kernel will reject it.
+        claimed = sorted(reported[inst_id], key=lambda ref_id: (order.get(ref_id, len(order)), ref_id))
+        trees = {}
+        for side, nodes in (("old", old_nodes[inst_id]), ("new", new_nodes[inst_id])):
+            trees[side] = [(key, status, since) for key, (status, since, _pid) in sorted(nodes.items())]
+        live = "∃ n ∈ {side}.toList, n.key = r.target ∧ n.status = .live"
+        theorems = ["old_wf", "new_wf", "regressions_eq", "nothing_missed", "nothing_extra"]
+        out = [
+            "import PtLaw.Basic",
+            "",
+            "/-!",
+            f"{inst['name']} ({inst_id}) on two days: {old_insts[inst_id]['as_of']} (old) and {inst['as_of']} (new).",
+            f"Generated by `python -m ptlaw lean --diff` from content hashes {old_insts[inst_id]['content_hash'][:16]} and",
+            f"{inst['content_hash'][:16]}. Do not edit.",
+            "",
+            f"{len(trees['old'])} provisions on the old day, {len(trees['new'])} on the new; {len(inst_refs)} previously",
+            "resolved references into this instrument still made on the new day, of which `ptlaw diff`",
+            f"reports {len(claimed)} as regressions.",
+            "-/",
+            "",
+            "set_option maxRecDepth 100000",
+            "",
+            f"namespace PtLaw.Diff.{ns}",
+            "open PtLaw",
+            "",
+            "/-- The instrument on the old day. -/",
+            "def old : T :=",
+            _tree(trees["old"]),
+            "",
+            "/-- The instrument on the new day. -/",
+            "def new : T :=",
+            _tree(trees["new"]),
+            "",
+            "theorem old_wf : old.wf 0 bound = true := by decide +kernel",
+            "",
+            "theorem new_wf : new.wf 0 bound = true := by decide +kernel",
+            "",
+            "/-- Previously resolved references paired across the two days: (old reference id, key of",
+            "the provision it landed on). -/",
+            "def refs : List Ref := " + _wrap([f"⟨{ref_id}, {_key_lit(key)}⟩" for ref_id, key in inst_refs], 4),
+            "",
+            "/-- The regressions `ptlaw diff` reports, by old reference id. -/",
+            "def reported : List Nat := " + _wrap([str(ref_id) for ref_id in claimed], 8),
+            "",
+            "/-- Lean recomputes that list from the two trees and gets the same one. -/",
+            "theorem regressions_eq : regressions old new refs = reported := by decide +kernel",
+            "",
+            "/-- Every reference whose target was in force on the old day and is not on the new one is reported. -/",
+            f"theorem nothing_missed : ∀ r ∈ refs, ({live.format(side='old')}) →",
+            f"    (¬ {live.format(side='new')}) → r.id ∈ reported :=",
+            "  fun _ hr ho hn => mem_regressions old_wf new_wf regressions_eq hr ho hn",
+            "",
+            "/-- Every reported id is such a reference. -/",
+            f"theorem nothing_extra : ∀ id ∈ reported, ∃ r ∈ refs, r.id = id ∧ ({live.format(side='old')}) ∧",
+            f"    ¬ {live.format(side='new')} :=",
+            "  fun _ h => regressed_of_mem_regressions old_wf new_wf (by rw [regressions_eq]; exact h)",
+            "",
+            f"end PtLaw.Diff.{ns}",
+            "",
+            *[f"#print axioms PtLaw.Diff.{ns}.{name}" for name in theorems],
+            "",
+        ]
+        (out_dir / f"{ns}.lean").write_text("\n".join(out), encoding="utf-8")
+        manifest["instruments"][inst_id] = {
+            "namespace": f"PtLaw.Diff.{ns}", "file": f"{ns}.lean", "theorems": theorems,
+            "provisions": [len(trees["old"]), len(trees["new"])], "references": len(inst_refs), "reported": claimed,
+        }  # fmt: skip
+        log(f"lean diff: {ns:5} {len(trees['old']):6} -> {len(trees['new']):6} provisions {len(inst_refs):6} paired references {len(claimed):4} reported")
+    (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+    log(f"lean diff: {result['from']} -> {result['to']}: {len(compared)} instrument(s) changed, {len(manifest['unchanged'])} unchanged, "
+        f"{len(manifest['not_compared'])} on one side only; {unpaired} previously resolved reference(s) not paired or not checked again on the new day, {len(not_encoded)} not encodable")
     return manifest

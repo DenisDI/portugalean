@@ -413,6 +413,70 @@ theorem live_of_not_exception {t : T} {lo hi : Nat} (hwf : t.wf lo hi = true) {r
       mem_exceptions_iff.mpr ⟨hn, r, hr, rfl, rfl⟩, rfl⟩
   exact T.exists_of_statusOf? hwf hlive
 
+/-! ### Two days
+
+`old` and `new` are the same instrument as two snapshots encode it. A reference is the same
+on both days and is looked up by the same target key in both trees: that is how `ptlaw diff`
+pairs a citation across days (same citing unit, same words, same target coordinates). -/
+
+/-- The references that landed on a provision in force on the old day and do not on the
+new one: the provision is gone, repealed or suspended. -/
+def regressions (old new : T) (rs : List Ref) : List Nat :=
+  rs.filterMap fun r =>
+    if old.statusOf? r.target = some .live ∧ new.statusOf? r.target ≠ some .live then some r.id
+    else none
+
+theorem mem_regressions_iff {old new : T} {rs : List Ref} {id : Nat} :
+    id ∈ regressions old new rs ↔
+      ∃ r ∈ rs, r.id = id ∧ old.statusOf? r.target = some .live ∧ new.statusOf? r.target ≠ some .live := by
+  unfold regressions
+  rw [List.mem_filterMap]
+  constructor
+  · rintro ⟨r, hr, h⟩
+    by_cases hc : old.statusOf? r.target = some .live ∧ new.statusOf? r.target ≠ some .live
+    · rw [ite_eq_left hc, Option.some.injEq] at h
+      exact ⟨r, hr, h, hc⟩
+    · rw [ite_eq_right hc] at h
+      cases h
+  · rintro ⟨r, hr, rfl, hc⟩
+    exact ⟨r, hr, ite_eq_left hc⟩
+
+/-- **Nothing missed.** When the list the pipeline reports is the one Lean computes, every
+reference whose target was in force on the old day and is not in force on the new one is on
+it. -/
+theorem mem_regressions {old new : T} {lo hi lo' hi' : Nat}
+    (hwo : old.wf lo hi = true) (hwn : new.wf lo' hi' = true)
+    {rs : List Ref} {R : List Nat} (hR : regressions old new rs = R) {r : Ref} (hr : r ∈ rs)
+    (hold : ∃ n ∈ old.toList, n.key = r.target ∧ n.status = .live)
+    (hnew : ¬ ∃ n ∈ new.toList, n.key = r.target ∧ n.status = .live) :
+    r.id ∈ R := by
+  have h1 : old.statusOf? r.target = some .live := (T.statusOf?_eq_some_iff hwo).mpr hold
+  have h2 : new.statusOf? r.target ≠ some .live := fun h => hnew ((T.statusOf?_eq_some_iff hwn).mp h)
+  rw [← hR]
+  exact mem_regressions_iff.mpr ⟨r, hr, rfl, h1, h2⟩
+
+/-- **Nothing extra.** Every id on the computed list belongs to a reference whose target was
+in force on the old day and is not in force on the new one. -/
+theorem regressed_of_mem_regressions {old new : T} {lo hi lo' hi' : Nat}
+    (hwo : old.wf lo hi = true) (hwn : new.wf lo' hi' = true)
+    {rs : List Ref} {id : Nat} (h : id ∈ regressions old new rs) :
+    ∃ r ∈ rs, r.id = id ∧ (∃ n ∈ old.toList, n.key = r.target ∧ n.status = .live) ∧
+      ¬ ∃ n ∈ new.toList, n.key = r.target ∧ n.status = .live := by
+  obtain ⟨r, hr, hid, h1, h2⟩ := mem_regressions_iff.mp h
+  exact ⟨r, hr, hid, (T.statusOf?_eq_some_iff hwo).mp h1,
+    fun hn => h2 ((T.statusOf?_eq_some_iff hwn).mpr hn)⟩
+
+/-- An instrument whose every lookup gives the same answer on both days has no regression,
+whatever the references. This is why the generator leaves out the instruments in which no
+provision changed key or status. -/
+theorem regressions_eq_nil {old new : T} (h : ∀ k, old.statusOf? k = new.statusOf? k)
+    (rs : List Ref) : regressions old new rs = [] := by
+  unfold regressions
+  rw [List.filterMap_eq_nil_iff]
+  intro r _
+  rw [h r.target]
+  exact ite_eq_right fun hc => hc.2 hc.1
+
 /-- Every key of the list names a provision of the instrument. -/
 def allPresent (t : T) (ks : List Key) : Bool :=
   ks.all fun k => (t.statusOf? k).isSome

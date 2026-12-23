@@ -216,6 +216,28 @@ nine codes applies there, and more:
   provisions, 51,112 theorems). There 43 candidates have no theorem, all of them relative
   citations ("alínea anterior" inside a subalínea, "número seguinte") for which the model
   has neither a target key nor a proof on the citing side.
+- The two-day check (`make lean-diff`, docs/methodology.md) proves that, among the citations
+  the generator pairs across the two days, the regressions `ptlaw diff` reports are exactly
+  the ones the two trees give. It takes both snapshots as given: it says nothing about
+  whether either database is the law on its day. Which citations are paired is decided in
+  Python (docs/methodology.md, trust boundary). A citation is matched across the days by the
+  key of its old target, looked up in both trees. A citation whose words changed, or whose
+  citing unit is gone, is not paired and not covered; neither is one the resolver does not
+  check again on the new day (historical, ambiguous, unverifiable structure), nor one whose
+  old target has no key (`refs_not_encoded` in the manifest). An instrument on one side
+  only is not compared.
+- A failed two-day build means the diff and the model disagree, which is not always a
+  regression the diff missed. The known cases where both are right by their own
+  definitions: a provision whose key changed between the days (a repeated designation
+  whose occurrence index moved) is looked up under its old key; a repeated citation can
+  pair in one and not the other, because the diff counts unique matches among the pairs
+  that regressed and the generator among all checked pairs; and a citation now resolved as
+  repealed but to a different provision than before is a regression to Lean and not to the
+  diff. Read the citation the build names before acting on it.
+- On the nine codes, with the Código Civil and the Código do Trabalho both changed, the
+  two-day check took 23 to 30 seconds of wall time in two runs on the laptop it was
+  developed on (13 to 18 s for the Código Civil, 9 to 11 s for the Código do Trabalho, one
+  file after the other). A day on which no provision changed status writes no file.
 
 ## Citations left behind
 

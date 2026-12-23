@@ -3,14 +3,16 @@
 import json
 import re
 import shutil
+import sqlite3
 import subprocess
 import unittest
 from contextlib import closing
+from pathlib import Path
 
 from ptlaw import paths
 from ptlaw.analysis.findings import analyze
 from ptlaw.analysis.pipeline import extract_and_resolve
-from ptlaw.verification.leangen import BOUND, decode, encode, generate, namespace, provision_key
+from ptlaw.verification.leangen import BOUND, decode, encode, generate, generate_diff, namespace, provision_key
 from tests.support import Workspace, quiet
 
 
@@ -289,6 +291,146 @@ example : tree.AlineaElsewhere ⟨1, 463, 0, {cited}, 5, 0, 0⟩ :=
         self.assertNotEqual(tampered, source)
         (paths.LEAN_DIR / "Data" / "Cc.lean").write_text(tampered, encoding="utf-8")
         self.assertNotEqual(self.build().returncode, 0)
+
+
+class TwoDays(unittest.TestCase):
+    """`python -m ptlaw lean --diff`: the regressions of `ptlaw diff`, recomputed by the kernel."""
+
+    def setUp(self):
+        self.ws = Workspace().__enter__()
+        self.addCleanup(self.ws.__exit__)
+        extract_and_resolve(log=quiet)
+        self.old = self.ws.root / "old.sqlite"
+        shutil.copy(paths.DB_PATH, self.old)
+        self.out = self.ws.root / "lean-diff"
+
+    def later(self, *statements) -> Path:
+        new = self.ws.root / "new.sqlite"
+        shutil.copy(self.old, new)
+        with closing(sqlite3.connect(new)) as conn:
+            for sql, *params in statements:
+                conn.execute(sql, params)
+            conn.execute("UPDATE instrument SET as_of = '2026-12-11'")
+            conn.commit()
+        return new
+
+    def ids(self, target: str) -> list[int]:
+        with closing(sqlite3.connect(self.old)) as conn:
+            return [row[0] for row in conn.execute("SELECT id FROM reference WHERE status = 'resolved' AND target_id = ? ORDER BY id", (target,))]
+
+    def kernel(self, name: str, source: str | None = None) -> subprocess.CompletedProcess:
+        path = self.out / name
+        if source is not None:
+            path.write_text(source, encoding="utf-8")
+        subprocess.run(["lake", "build", "PtLaw.Basic"], cwd=self.ws.root, check=True, capture_output=True)
+        return subprocess.run(["lake", "env", "lean", str(path)], cwd=self.ws.root, capture_output=True, encoding="utf-8")
+
+    def test_only_the_instruments_that_changed(self):
+        manifest = generate_diff(self.old, self.old, self.out, log=quiet)
+        self.assertEqual((manifest["instruments"], list(self.out.glob("*.lean"))), ({}, []))
+        self.assertEqual(len(manifest["unchanged"]), 3)
+        # A reworded article with the same statuses cannot regress a citation.
+        new = self.later(("UPDATE provision SET text = text || ' ' WHERE id = 'pt/lei/7/2009#b1/art-285'",))
+        self.assertEqual(generate_diff(self.old, new, self.out, log=quiet)["instruments"], {})
+
+    @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
+    def test_a_repeal_is_reported_and_a_list_without_it_fails(self):
+        # Código do Trabalho, art. 285.º, n.º 1, repealed on the second day.
+        target = "pt/lei/7/2009#b1/art-285/n-1"
+        expected = self.ids(target)
+        self.assertGreater(len(expected), 1)
+        new = self.later(("UPDATE provision SET status = 'revoked' WHERE id = ?", target),
+                         ("UPDATE reference SET status = 'resolved_revoked' WHERE target_id = ?", target))
+        manifest = generate_diff(self.old, new, self.out, log=quiet)
+        self.assertEqual(list(manifest["instruments"]), ["pt/lei/7/2009"])
+        self.assertEqual(manifest["instruments"]["pt/lei/7/2009"]["reported"], expected)
+        source = (self.out / "Ct.lean").read_text(encoding="utf-8")
+        result = self.kernel("Ct.lean")
+        self.assertEqual(result.returncode, 0, result.stdout[-2000:] + result.stderr[-2000:])
+        audited = re.findall(r"'PtLaw\.Diff\.Ct\.(\w+)' (?:does not depend on any axioms|depends on axioms: \[propext, Classical\.choice, Quot\.sound\])", result.stdout)
+        self.assertEqual(audited, ["old_wf", "new_wf", "regressions_eq", "nothing_missed", "nothing_extra"], result.stdout)
+
+        # The mutant: the reported list leaves out one regression.
+        reported = "def reported : List Nat := [\n  " + ", ".join(map(str, expected)) + "\n]"
+        self.assertIn(reported, source)
+        mutant = source.replace(reported, "def reported : List Nat := [\n  " + ", ".join(map(str, expected[1:])) + "\n]")
+        result = self.kernel("Mutant.lean", mutant)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertRegex(result.stdout + result.stderr, r"(?s)regressions old new refs = reported\s+is false")
+        # And one that adds a citation whose target did not change.
+        other = next(ref_id for ref_id in self.ids("pt/lei/7/2009#b1/art-285/n-2"))
+        mutant = source.replace(reported, "def reported : List Nat := [\n  " + ", ".join(map(str, expected + [other])) + "\n]")
+        self.assertNotEqual(self.kernel("Mutant.lean", mutant).returncode, 0)
+
+    @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
+    def test_a_provision_gone_is_a_regression(self):
+        # Código Civil, art. 2195.º, b): "n.º 2 do artigo 2192.º"; the número is gone on the new day.
+        target = "pt/dec-lei/47344/1966#b1/art-2192/n-2"
+        expected = self.ids(target)
+        new = self.later(("DELETE FROM provision WHERE id = ?", target),
+                         ("UPDATE reference SET status = 'target_missing', target_id = NULL WHERE target_id = ?", target))
+        manifest = generate_diff(self.old, new, self.out, log=quiet)
+        self.assertEqual(manifest["instruments"]["pt/dec-lei/47344/1966"]["reported"], expected)
+        result = self.kernel("Cc.lean")
+        self.assertEqual(result.returncode, 0, result.stdout[-2000:] + result.stderr[-2000:])
+
+    @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
+    def test_citations_inside_a_repealed_article_are_left_to_the_resolver(self):
+        # Código do Trabalho, art. 285.º, repealed as a whole and resolved again: its own
+        # "número anterior" becomes historical, which the diff does not alarm on.
+        article = "pt/lei/7/2009#b1/art-285"
+        with closing(sqlite3.connect(self.old)) as conn:
+            outside = [row[0] for row in conn.execute("SELECT id FROM reference WHERE status = 'resolved' AND (target_id = ? OR target_id LIKE ?) AND source_article_id != ? ORDER BY id", (article, article + "/%", article))]
+        with closing(self.ws.db()) as conn:
+            conn.execute("UPDATE provision SET status = 'revoked' WHERE id = ? OR id LIKE ?", (article, article + "/%"))
+            conn.commit()
+        extract_and_resolve(log=quiet)
+        with closing(self.ws.db()) as conn:
+            inside = conn.execute("SELECT count(*) FROM reference WHERE source_article_id = ? AND target_id LIKE ? AND status = 'historical'", (article, article + "%")).fetchone()[0]
+        self.assertGreater(inside, 0)
+        manifest = generate_diff(self.old, paths.DB_PATH, self.out, log=quiet)
+        self.assertEqual(manifest["instruments"]["pt/lei/7/2009"]["reported"], outside)
+        self.assertGreaterEqual(manifest["refs_unpaired"], inside)
+        result = self.kernel("Ct.lean")
+        self.assertEqual(result.returncode, 0, result.stdout[-2000:] + result.stderr[-2000:])
+
+    @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
+    def test_a_citation_paired_by_words_when_its_uid_changed(self):
+        # Text moved before the citations, so their uids changed: the diff pairs them as the
+        # only match both ways, and so does the generator.
+        target = "pt/lei/7/2009#b1/art-285/n-1"
+        expected = self.ids(target)
+        new = self.later(("UPDATE provision SET status = 'revoked' WHERE id = ?", target),
+                         ("UPDATE reference SET status = 'resolved_revoked', uid = 'z' || substr(uid, 2), start = start + 1, end = end + 1 WHERE target_id = ?", target))
+        manifest = generate_diff(self.old, new, self.out, log=quiet)
+        self.assertEqual(manifest["instruments"]["pt/lei/7/2009"]["reported"], expected)
+        result = self.kernel("Ct.lean")
+        self.assertEqual(result.returncode, 0, result.stdout[-2000:] + result.stderr[-2000:])
+
+    @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
+    def test_a_reading_the_resolver_declines_is_not_a_regression(self):
+        # The número is gone and the resolver cannot split the article any more: the citation is
+        # unverifiable, the diff does not alarm, and the kernel agrees.
+        target = "pt/dec-lei/47344/1966#b1/art-2192/n-2"
+        new = self.later(("DELETE FROM provision WHERE id = ?", target),
+                         ("UPDATE reference SET status = 'unverifiable_structure', target_id = NULL WHERE target_id = ?", target))
+        manifest = generate_diff(self.old, new, self.out, log=quiet)
+        self.assertEqual(manifest["instruments"]["pt/dec-lei/47344/1966"]["reported"], [])
+        self.assertGreaterEqual(manifest["refs_unpaired"], len(self.ids(target)))
+        result = self.kernel("Cc.lean")
+        self.assertEqual(result.returncode, 0, result.stdout[-2000:] + result.stderr[-2000:])
+
+    @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
+    def test_a_regression_the_diff_does_not_report_fails_the_build(self):
+        # The provision is repealed, but the citations into it were not resolved again, so
+        # `ptlaw diff` sees no candidate. The kernel sees the repeal in the tree.
+        target = "pt/lei/7/2009#b1/art-285/n-1"
+        new = self.later(("UPDATE provision SET status = 'revoked' WHERE id = ?", target))
+        manifest = generate_diff(self.old, new, self.out, log=quiet)
+        self.assertEqual(manifest["instruments"]["pt/lei/7/2009"]["reported"], [])
+        result = self.kernel("Ct.lean")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertRegex(result.stdout + result.stderr, r"(?s)regressions old new refs = reported\s+is false")
 
 
 if __name__ == "__main__":

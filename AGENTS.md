@@ -5,6 +5,7 @@
 ```
 make test       # must pass before and after any change (about 2 s)
 make check      # Lean build + source guard + axiom audit (about 15 s clean)
+make lean-diff OLD=a.sqlite NEW=b.sqlite  # opt-in: the kernel rechecks the regressions of ptlaw diff
 make offline    # whole pipeline from datasets/snapshots/<date>, no network
 make all        # whole pipeline from DRE; cached after the first run
 make reviews    # cross-check + verdicts + re-classify + report

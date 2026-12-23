@@ -15,6 +15,10 @@ import PtLaw
 #print axioms PtLaw.target_of_mem_exceptions
 #print axioms PtLaw.live_of_not_exception
 #print axioms PtLaw.present_of_allPresent
+#print axioms PtLaw.mem_regressions_iff
+#print axioms PtLaw.mem_regressions
+#print axioms PtLaw.regressed_of_mem_regressions
+#print axioms PtLaw.regressions_eq_nil
 #print axioms PtLaw.Data.Cc.tree_wf
 #print axioms PtLaw.Data.Cc.keys_unique
 #print axioms PtLaw.Data.Cc.tree_closed

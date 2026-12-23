@@ -1,7 +1,7 @@
 # Every step of the pipeline. Run `make` or `make help` to list commands.
 .PHONY: help \
 	list-containers start-dependencies _start-dev stop-dependencies rebuild-dev enter-container show-container-logs \
-	all offline pipeline fetch catalog normalize import references lean check analyze report export crosscheck reviews fixtures site readme portal \
+	all offline pipeline fetch catalog normalize import references lean check lean-diff analyze report export crosscheck reviews fixtures site readme portal \
 	full full-pipeline full-export full-offline test clean
 
 PY            ?= python3
@@ -307,6 +307,12 @@ lean: ### Generates Lean 4 verification files from the database
 
 check: ### Runs lake build, source guard, and axiom audit of the generated Lean
 	$(call RUN,$(PY) scripts/check_lean.py)
+
+# Opt-in, not part of `check`: the regressions `ptlaw diff OLD NEW` reports, recomputed by the
+# kernel from both days' trees, in the instruments that changed. Writes build/lean-diff.
+lean-diff: ### Kernel-checks the regressions of ptlaw diff OLD NEW (OLD=old.sqlite NEW=new.sqlite)
+	$(if $(and $(OLD),$(NEW)),,$(error Give the two databases: make lean-diff OLD=old.sqlite NEW=new.sqlite))
+	$(call RUN,$(PY) -m ptlaw lean --diff "$(OLD)" "$(NEW)" --out build/lean-diff && $(PY) scripts/check_lean.py --diff build/lean-diff)
 
 analyze: ### Classifies references and writes findings to the database
 	$(call RUN,$(PY) -m ptlaw analyze)
