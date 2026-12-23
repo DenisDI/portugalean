@@ -1,0 +1,20 @@
+{
+ "finding": "F-4a584aefb5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 2, alínea l), dos estatutos do IUM anexos ao Decreto-Lei n.º 249/2015 remete para a subalínea ii) da alínea g) do artigo 3.º do Decreto-Lei n.º 74/2006, subalínea criada pelo Decreto-Lei n.º 115/2013 (grau académico, dez anos de experiência e currículo reconhecido pelo órgão científico ou técnico-científico) e mantida pelo Decreto-Lei n.º 63/2016. O Decreto-Lei n.º 65/2018 deu nova redação à alínea g) («detentor do título de especialista conferido nos termos do Decreto-Lei n.º 206/2009»), sem subalíneas, levou um critério parecido para o artigo 57.º, n.º 5, alínea c), como poder excecional da A3ES, e não diz o que acontece às remissões para a antiga subalínea. O Decreto-Lei n.º 214/2026, artigo 75.º, alínea e), revoga ainda o Decreto-Lei n.º 74/2006, com entrada em vigor 60 dias após 6 de novembro de 2026 (artigo 77.º). O artigo 14.º dos estatutos mantém a redação de 2015, pelo que cita uma subalínea que deixou de existir.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2026-1192107480"
+ ]
+}

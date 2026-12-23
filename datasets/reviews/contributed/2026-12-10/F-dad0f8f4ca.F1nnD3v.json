@@ -1,0 +1,17 @@
+{
+ "finding": "F-dad0f8f4ca",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 44.º, n.º 3, do Regulamento da Nacionalidade (redação do Decreto-Lei n.º 26/2022) remete para os n.os 2, 3, 5 e 9 do artigo 6.º da Lei n.º 37/81. A Lei Orgânica n.º 1/2026, artigo 5.º, revoga os n.os 5, 7 e 13 desse artigo 6.º, mas o artigo 7.º, n.º 2, manda aplicar aos procedimentos pendentes a redação anterior da lei, e o artigo 4.º prevê a alteração do Regulamento no prazo de 90 dias. A Declaração de Retificação n.º 17/2026/1 corrige o n.º 11 do artigo 6.º, e o artigo 44.º do Regulamento mantém a redação de 2022. Enquanto houver pedidos pendentes a remissão para o n.º 5 ainda serve, pelo que a leitura fica incerta.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/17-2026-1123539997"
+ ]
+}

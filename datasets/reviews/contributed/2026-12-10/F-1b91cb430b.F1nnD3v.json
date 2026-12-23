@@ -1,0 +1,16 @@
+{
+ "finding": "F-1b91cb430b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Lei n.º 2-B/85, Orçamento do Estado para 1985, artigo 63.º, n.º 1, manda cobrar «durante o ano de 1985» o imposto para o serviço de incêndios nos termos dos §§ 1.º a 5.º do artigo 708.º do Código Administrativo, e os n.os 2 e 3 remetem para os mesmos parágrafos. A Lei n.º 1/79, artigo 27.º, alínea a), já tinha revogado a parte III do Código Administrativo, exceto os artigos 689.º e 691.º, mas o artigo 5.º, alínea a), 3.º, manteve aquele imposto como receita municipal. A lei do orçamento aplica de propósito, por um ano, o regime do artigo 708.º: é um ato feito para um ano que cita a lei do seu tempo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-b-1985-190671",
+  "https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532"
+ ]
+}

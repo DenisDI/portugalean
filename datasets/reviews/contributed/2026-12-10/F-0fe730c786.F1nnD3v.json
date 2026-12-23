@@ -1,0 +1,16 @@
+{
+ "finding": "F-0fe730c786",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 52.º do Regulamento Geral e Disciplinar dos Centros Educativos, aprovado pelo Decreto-Lei n.º 323-D/2000, tem os n.os 1 e 2, pelo que a remissão do artigo 64.º, n.º 2, para «os n.os 7 e 8 do artigo 52.º» aponta para números que não existem. A matéria citada (objetos e auto de entrega) está nos n.os 8 e 9 do artigo 53.º. A Lei n.º 11/2026, primeira alteração do Regulamento, altera o artigo 37.º e adita o artigo 37.º-A; os artigos 52.º e 64.º mantêm a redação de 2000.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-d-2000-315335",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2026-1072545706"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-b57ebcfdec",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 15.º, n.º 1, do Decreto-Lei n.º 180/2009 não tem alíneas; os serviços estão enumerados no n.º 2, alíneas a) a e). A remissão do artigo 20.º, n.º 1, para a «alínea a) do n.º 1 do artigo 15.º» aponta, portanto, para uma alínea inexistente, e o mesmo deslize aparece no artigo 20.º, n.º 2, e no artigo 15.º, n.º 4. O Decreto-Lei n.º 84/2015 alterou o artigo 5.º, e a republicação feita pelo Decreto-Lei n.º 29/2017 mantém estas redações.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2009-494010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2015-67250268",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122"
+ ]
+}

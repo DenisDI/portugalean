@@ -1,0 +1,17 @@
+{
+ "finding": "F-a4dc15c0a1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 294-A/2020, artigo 1.º, suspende temporariamente os n.os 3 a 6 do artigo 7.º da Portaria n.º 128/2009, com efeitos de 9 de dezembro de 2020 a 30 de junho de 2021 (artigo 3.º), prazo que a Portaria n.º 128/2021, artigo 5.º, prorrogou até 31 de dezembro de 2021. A Portaria n.º 118/2025/1, artigo 19.º, revogou depois a Portaria n.º 128/2009, mantendo-a no artigo 20.º, n.º 1, para as candidaturas pendentes. É uma suspensão temporária já esgotada que cita a lei do seu tempo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/294-a-2020-151658532",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/128-2021-165723204",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-0f8964a328",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º da Portaria n.º 50/2020 tem os n.os 1 e 2, e o n.º 2 remete para o «número seguinte», que não existe. O cartão de que a frase trata está regulado no artigo 6.º, pelo que o texto queria dizer «artigo seguinte». A Portaria n.º 186-A/2022, primeira alteração, altera o artigo 43.º e o anexo II e deixa o artigo 5.º como estava.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/186-a-2022-186429700"
+ ]
+}

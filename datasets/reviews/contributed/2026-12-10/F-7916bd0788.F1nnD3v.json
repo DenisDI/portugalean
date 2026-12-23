@@ -1,0 +1,16 @@
+{
+ "finding": "F-7916bd0788",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 18.º do Decreto-Lei n.º 109-H/2021 suspende até 28 de fevereiro de 2023 o dever de disponibilizar os relatórios previstos nos n.os 14 a 16 do artigo 330.º do Código dos Valores Mobiliários. O prazo terminou antes de o Decreto-Lei n.º 171/2026 revogar os n.os 14, 16 e 17 desse artigo, e o artigo 18.º mantém a redação de 2021. É uma suspensão temporária já esgotada que cita a lei do seu tempo.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915"
+ ]
+}
