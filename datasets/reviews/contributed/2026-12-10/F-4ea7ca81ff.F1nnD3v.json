@@ -1,0 +1,17 @@
+{
+  "finding": "F-4ea7ca81ff",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O Decreto-Lei n.º 78/2018 deu ao artigo 5.º, n.º 2, a remissão para as «alíneas d), e), f), g), h), i), q) e u) do n.º 1 do artigo anterior», quando o artigo anterior era o artigo 4.º. O artigo 12.º do Decreto-Lei n.º 109-G/2021 aditou os artigos 4.º-A e 4.º-B, e o artigo 6.º do mesmo diploma alterou o artigo 5.º mantendo o n.º 2 («2 - [...]»). A republicação anexa à Lei n.º 10/2023 imprime a mesma frase, e o artigo 4.º-B, que é agora o artigo anterior, tem no n.º 1 apenas as alíneas a) a d). As informações visadas estão nas alíneas do n.º 1 do artigo 4.º, mas a remissão escrita deixou de as designar.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2018-116673878",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207",
+    "https://diariodarepublica.pt/dr/detalhe/lei/10-2023-208124552"
+  ]
+}

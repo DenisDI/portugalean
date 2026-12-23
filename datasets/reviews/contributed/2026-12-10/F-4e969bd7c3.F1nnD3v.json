@@ -1,0 +1,18 @@
+{
+  "finding": "F-4e969bd7c3",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 10.º do Decreto Legislativo Regional n.º 18/2004/A acrescenta uma deficiência do tipo 2 às «deficiências graduadas no artigo 9.º do Decreto-Lei n.º 554/99». O artigo 17.º do Decreto-Lei n.º 144/2012 revogou o Decreto-Lei n.º 554/99, ressalvando apenas o n.º 2 do artigo 15.º (disposições regulamentares), e o novo diploma, que gradua as deficiências no seu artigo 10.º, não manda ler as remissões para o diploma revogado como feitas para ele. O Decreto Legislativo Regional n.º 13/2025/A revogou o artigo 9.º do diploma regional e republicou-o «com as necessárias correções materiais», mas o artigo 10.º republicado mantém a remissão para o artigo 9.º do Decreto-Lei n.º 554/99.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2004-268646",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/554-1999-655681",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2012-179784",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2025-912066250"
+  ]
+}

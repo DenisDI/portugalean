@@ -1,0 +1,16 @@
+{
+  "finding": "F-f3d074700e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 175.º-A, n.º 1, aditado pelo Decreto-Lei n.º 20/2013, refere o «portal europeu de medicamentos referido no n.º 1 do artigo 170.º-A». O artigo 170.º-A, aditado pelo mesmo diploma, é um só parágrafo sem números, que menciona o portal europeu e enumera depois as alíneas a) a e). A republicação anexa ao Decreto-Lei n.º 128/2013 imprime os dois artigos da mesma forma, e o DRE não regista alterações posteriores a nenhum deles. O alvo pretendido é claro, mas o n.º 1 citado não existe.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269"
+  ]
+}

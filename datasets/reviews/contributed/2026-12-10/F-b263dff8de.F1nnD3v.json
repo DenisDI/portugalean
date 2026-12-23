@@ -1,0 +1,17 @@
+{
+  "finding": "F-b263dff8de",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A alínea ee) do n.º 2 do artigo 31.º do Decreto-Lei n.º 306/2007, na redação do Decreto-Lei n.º 152/2017, que o Decreto-Lei n.º 9/2021 manteve, remete para os n.os 5 e 6 do artigo 30.º. O artigo 54.º, alínea a), do Decreto-Lei n.º 69/2023 revogou todo o Decreto-Lei n.º 306/2007, e o artigo 55.º, n.º 2, adia para 1 de janeiro de 2028 os efeitos dessa revogação apenas quanto ao artigo 14.º-A e às alíneas m), n), o) e p) do n.º 2 do artigo 31.º. A alínea ee) ficou revogada com o resto do diploma, mas o DRE apresenta-a como em vigor. É um erro da consolidação, não uma remissão de uma norma vigente para uma norma revogada.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-9f40448e1d",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 11.º, n.º 2, do Decreto-Lei n.º 130/2013 remete para «o n.º 7 do artigo 11.º, do n.º 7 do artigo 13.º, do n.º 4 do artigo 14.º e do capítulo viii do Regulamento», e o artigo 1.º designa por «Regulamento» o Regulamento (UE) n.º 305/2011. As três remissões são para artigos desse regulamento, não para o próprio artigo 11.º do decreto-lei. O Decreto-Lei n.º 9/2021 (artigo 131.º) alterou os artigos 12.º, 13.º e 15.º e não mudou esta frase.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2013-500018",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+  ]
+}

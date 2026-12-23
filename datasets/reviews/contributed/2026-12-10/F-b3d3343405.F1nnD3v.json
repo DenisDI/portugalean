@@ -1,0 +1,19 @@
+{
+  "finding": "F-b3d3343405",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O n.º 6 do artigo 6.º do Decreto-Lei n.º 78/2003, na redação do Decreto-Lei n.º 40/2008, faz reger a divulgação na BEP dos procedimentos de seleção da alínea d) do n.º 1 do artigo 4.º pelo «n.º 2 do artigo 34.º da Lei n.º 53/2006», que mandava publicitar na BEP o despacho de abertura. O artigo 32.º, n.º 4, da Lei n.º 64-A/2008 revogou esse artigo 34.º a partir de 2009 e, nos n.os 2 e 3, trocou as remissões para ele nos artigos 29.º e 39.º da Lei n.º 53/2006 por «procedimento concursal», sem tocar no Decreto-Lei n.º 78/2003. A Lei n.º 80/2013 revogou depois toda a Lei n.º 53/2006 e mandou ler as referências a ela como feitas para si (artigo 48.º), mas o artigo 12.º, alínea a), da Lei n.º 25/2017 revogou a Lei n.º 80/2013 por inteiro, e esta lei não menciona a Lei n.º 53/2006. O DRE não regista outra alteração do artigo 6.º, que continua a remeter para um número revogado desde 2009.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2008-247223",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720"
+  ]
+}

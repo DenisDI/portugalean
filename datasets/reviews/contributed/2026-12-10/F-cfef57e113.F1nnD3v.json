@@ -1,0 +1,17 @@
+{
+  "finding": "F-cfef57e113",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A alínea f) do n.º 5 do artigo 3.º do Decreto Legislativo Regional n.º 7/2019/M, na redação do Decreto Legislativo Regional n.º 22/2021/M, trata de progressões resultantes de concursos entre 2007 e 2009, «incluindo as situações previstas no n.º 2 do artigo 27.º do Decreto-Lei n.º 248/2009», para «a então existente categoria de enfermeiro especialista». Esse n.º 2 era uma regra de transição para os concursos pendentes em 2009, e o artigo 12.º, alínea b), do Decreto-Lei n.º 71/2019 revogou o artigo 27.º dois anos antes da redação regional. A remissão identifica de propósito situações passadas pela norma que as regia na altura e não depende de essa norma estar em vigor.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2021-170221047",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2019-122403266",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413"
+  ]
+}

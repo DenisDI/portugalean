@@ -1,0 +1,17 @@
+{
+  "finding": "F-cf8f5c3129",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "No Decreto-Lei n.º 45/2002, tal como publicado, o artigo 9.º, n.º 1, enumera as sanções acessórias nas alíneas a) e b), e o n.º 2 não tem alíneas. O n.º 3 remete para a «alínea b) do número anterior», isto é, do n.º 2, que não existe; pelo sentido, devia remeter para a alínea b) do n.º 1 (suspensão de licenças ou autorizações). As alterações do Decreto-Lei n.º 180/2004 (artigo 27.º) e do Decreto-Lei n.º 263/2009 (artigo 26.º) incidem sobre o artigo 4.º e não corrigem o artigo 9.º.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2002-251982",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2004-507225",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/263-2009-490689"
+  ]
+}

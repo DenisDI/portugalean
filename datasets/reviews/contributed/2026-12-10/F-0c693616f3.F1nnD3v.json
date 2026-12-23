@@ -1,0 +1,17 @@
+{
+  "finding": "F-0c693616f3",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 16.º do Decreto-Lei n.º 90/92 faz transitar para o quadro do CES o pessoal dos organismos que o artigo 16.º da Lei n.º 108/91 declarou extintos (Conselho Nacional do Plano, Conselho de Rendimentos e Preços e Conselho Permanente de Concertação Social). É uma regra de transição que se esgotou com a extinção desses organismos e a transição do seu pessoal. A revogação do artigo 16.º da Lei n.º 108/91 pelo artigo 5.º da Lei n.º 81/2017 retirou do texto uma norma também esgotada e não afeta a remissão, que só serve para identificar os organismos extintos.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1992-522994",
+    "https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430",
+    "https://diariodarepublica.pt/dr/detalhe/lei/81-2017-108021176"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-adc8d8096f",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 6.º da Lei Orgânica n.º 2/2000 republicou o Decreto-Lei n.º 267/80 com renumeração de artigos e «consequentes ajustamentos de remissões internas». Na republicação anexa, o artigo 33.º, n.º 2, remete para o «n.º 5 do artigo 31.º», que manda afixar a relação completa das listas admitidas, e a republicação anexa à Lei Orgânica n.º 3/2026 imprime a mesma remissão. O texto consolidado do DRE conserva a redação que o artigo 1.º daquela lei deu ao antigo artigo 32.º, anterior à renumeração, onde o número 30 ainda estava certo. É um erro da consolidação do DRE, que se deve comunicar.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955",
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2026-1168979169"
+  ]
+}

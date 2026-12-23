@@ -1,0 +1,16 @@
+{
+  "finding": "F-3551069f3e",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 66.º, n.º 1, alínea c), do Decreto-Lei n.º 145/2009 manda aplicar aos dispositivos médicos para diagnóstico in vitro os artigos 36.º a 41.º, relativos à distribuição por grosso. O artigo 53.º do Decreto-Lei n.º 29/2024 revogou o Decreto-Lei n.º 145/2009 «sem prejuízo do disposto no artigo anterior», e o artigo 52.º, n.º 6, mantém em vigor os artigos 66.º, 67.º e 68.º até à publicação do ato que execute o Regulamento (UE) 2017/746. O n.º 2, alínea b), do mesmo artigo mantém aplicável ao distribuidor, a título transitório, a alínea b) do n.º 1 do artigo 41.º, mas os artigos 36.º a 41.º não constam do n.º 6. Manter em vigor uma norma que remete para eles pode ler-se como mantendo o seu conteúdo aplicável aos dispositivos in vitro, ou como deixando a remissão sem alvo; o texto admite as duas leituras.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-49f4c4f28b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O Decreto-Lei n.º 198/2012 tem 11 artigos; o artigo 14.º em causa é o do regime de bens em circulação, republicado no anexo a que se refere o artigo 10.º, e o «artigo 4.º» que cita é o artigo 4.º desse regime (documentos de transporte), que tem os n.os 4 e 8. O artigo revogado pela Lei n.º 12/2022 (artigo 329.º, n.º 1, alínea e)) é o artigo 4.º do próprio decreto-lei, que aditava o artigo 66.º-B ao Estatuto dos Benefícios Fiscais. A consolidação do DRE junta os dois textos na mesma numeração, e é isso que produz o alerta.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662"
+  ]
+}

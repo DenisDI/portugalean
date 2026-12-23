@@ -1,0 +1,16 @@
+{
+  "finding": "F-d6b68401fc",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 27.º do Decreto-Lei n.º 411/98, na redação da Lei n.º 30/2006, permite delegar a competência contraordenacional «nos termos do disposto na alínea q) do n.º 1 do artigo 38.º e na alínea p) do n.º 2 do artigo 68.º da Lei n.º 169/99». O artigo 3.º, n.º 1, alínea d), da Lei n.º 75/2013 revogou os artigos 30.º a 41.º e 62.º a 74.º da Lei n.º 169/99, e essa lei não tem cláusula que redirecione as remissões para o regime jurídico que aprova. O DRE não regista alteração posterior do artigo 27.º, que continua a remeter para uma norma revogada.",
+  "reviewer": {
+    "github": "F1nnD3v",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-20",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/30-2006-537249",
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023"
+  ]
+}
