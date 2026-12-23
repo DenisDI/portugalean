@@ -1,0 +1,16 @@
+{
+ "finding": "F-3e2d329030",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 4 do artigo 10.º do Decreto-Lei n.º 201/2003 exige o comprovativo do pagamento 'da quantia referida nos n.os 6 e 7 do artigo 8.º'. Na redação de 2003, o n.º 6 do artigo 8.º fixava o quarto de unidade de conta e o n.º 7 o dobro em caso de urgência. O Decreto-Lei n.º 226/2008 passou essa quantia para o n.º 5 do artigo 8.º, revogou os n.os 6 e 8 do mesmo artigo (artigo 21.º, alínea c)) e imprimiu o n.º 4 do artigo 10.º como '4 - ...', mantendo a remissão. O n.º 6 citado está revogado e o valor está agora no n.º 5.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2003-511826",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815"
+ ]
+}

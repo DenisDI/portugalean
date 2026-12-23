@@ -1,0 +1,19 @@
+{
+ "finding": "F-2d1184074e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 6.º da Portaria n.º 220-A/2010 abre com 'Nos termos do n.º 2 do artigo 37.º da Lei n.º 112/2009' para a comunicação de dados para fins estatísticos. Na redação de 2009, esse número ressalvava as regras de tratamento de dados estatísticos da justiça em matéria de violência doméstica; a Lei n.º 129/2015 reescreveu o artigo 37.º e passou essa ressalva para o n.º 4. O artigo 6.º da Lei n.º 57/2021 revogou depois o artigo 37.º inteiro, e essa lei não contém cláusula sobre as remissões para ele. A Portaria n.º 5/2025/1 alterou o artigo 2.º e revogou o artigo 4.º da Portaria n.º 220-A/2010, deixando o artigo 6.º como estava.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/220-a-2010-580796",
+  "https://diariodarepublica.pt/dr/detalhe/lei/112-2009-490247",
+  "https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158",
+  "https://diariodarepublica.pt/dr/detalhe/lei/57-2021-169602019",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/5-2025-901998027"
+ ]
+}

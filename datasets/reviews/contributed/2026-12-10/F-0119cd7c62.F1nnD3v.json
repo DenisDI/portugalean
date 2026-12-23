@@ -1,0 +1,18 @@
+{
+ "finding": "F-0119cd7c62",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea a) do n.º 1 do artigo 1.º da Portaria n.º 318-A/2023 aprova o modelo único de anúncio de abertura de procedimento, entre outros, nos termos 'da alínea a) do artigo 2.º da Lei n.º 30/2021'. O artigo 8.º, alínea b), do Decreto-Lei n.º 177/2026 revogou os artigos 2.º a 16.º da Lei n.º 30/2021, com entrada em vigor a 1 de outubro de 2026 (artigo 11.º), e trouxe os procedimentos simplificados para o Código dos Contratos Públicos. O artigo 7.º (norma transitória) trata da Portaria n.º 372/2017 e de valores do Código, e o artigo 10.º (aplicação no tempo) das alterações ao Código; nenhum mantém o artigo 2.º da Lei n.º 30/2021 para procedimentos novos. A Declaração de Retificação n.º 33-A/2023 corrige os artigos 4.º, 9.º e 12.º da portaria e republica corrigidos os anexos I a III, sem mudar o texto desta alínea.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/318-a-2023-223338606",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-a-2023-835674276"
+ ]
+}

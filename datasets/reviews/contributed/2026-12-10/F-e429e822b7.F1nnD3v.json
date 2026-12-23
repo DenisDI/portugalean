@@ -1,0 +1,23 @@
+{
+ "finding": "F-e429e822b7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 72.º do Decreto-Lei n.º 152-D/2017, na redação do Decreto-Lei n.º 102-D/2020, começa 'Sem prejuízo do disposto no n.º 1 do artigo 70.º-A'. O artigo 70.º-A foi aditado pelo mesmo Decreto-Lei n.º 102-D/2020 com um corpo sem números, e as republicações anexas a esse decreto-lei e à Lei n.º 52/2021 imprimem-no da mesma forma, com a mesma remissão no n.º 1 do artigo 72.º. O Decreto-Lei n.º 24/2024 voltou a alterar o artigo 72.º, imprimiu '1 - [...]' e manteve a remissão; a Declaração de Retificação n.º 3/2021 e os Decretos-Leis n.os 9/2021, 11/2023, 106/2023, 34/2024 e 139-A/2025 (este alterou o artigo 58.º) não tratam dos artigos 70.º-A e 72.º. O sentido percebe-se, porque o corpo do artigo 70.º-A é a regra visada, mas o número citado não existe.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2024-865172007",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-2025-993270169",
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2023-224427488"
+ ]
+}

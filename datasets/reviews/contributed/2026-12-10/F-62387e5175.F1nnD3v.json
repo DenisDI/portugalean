@@ -1,0 +1,18 @@
+{
+ "finding": "F-62387e5175",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 12.º da orgânica da Vice-Presidência do Governo, anexo A ao Decreto Regulamentar Regional n.º 7/2018/M, cita os artigos 140.º e 141.º do Estatuto Político-Administrativo da Madeira (Lei n.º 13/91), revisto pelas Leis n.os 130/99 e 12/2000. A Lei n.º 130/99 deu ao Estatuto nova redação e numeração e publicou o novo texto em anexo (artigo 72.º, n.º 2), onde o artigo 140.º trata das competências administrativas regionais em matéria fiscal e o artigo 141.º da concessão de benefícios e incentivos fiscais; a Lei n.º 12/2000, de artigo único, alterou o artigo 15.º. Os artigos citados existem no texto publicado. O alarme vem da versão consolidada da Lei n.º 13/91 no DRE, que termina no artigo 78.º e tem versões de 1991 e 1995: é um erro a comunicar ao DRE.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2018-115288238",
+  "https://diariodarepublica.pt/dr/detalhe/lei/130-1999-434224",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2000-303585",
+  "https://diariodarepublica.pt/dr/detalhe/lei/13-1991-629666"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-2e66dc7fdf",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 19.º do Decreto-Lei n.º 186/2007 (obrigações do operador de aeródromo) é um corpo seguido de alíneas, sem números, e a alínea j) manda garantir a 'cooperação de todos os utilizadores referidos no número anterior'. Os utilizadores estão na alínea i), que fala de 'todos os utilizadores do aeródromo'. O Decreto-Lei n.º 55/2010 alterou a alínea h) do artigo 19.º, e a republicação que fez mantém o artigo sem números e as alíneas i) e j) com a mesma redação; a Lei n.º 37/2023 alterou o artigo 5.º. A remissão aponta para um número que não existe; devia dizer alínea anterior.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2007-520665",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2023-216406847"
+ ]
+}

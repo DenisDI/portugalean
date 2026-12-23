@@ -1,0 +1,16 @@
+{
+ "finding": "F-d8b6d6a9c0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 33.º, alínea b), do Decreto-Lei n.º 25/2022 revoga o Decreto-Lei n.º 139/2004 'com exceção dos artigos 10.º, 11.º, 13.º e 18.º e dos quadros n.os 3, 4 e 5', que passam a aplicar-se às operações do n.º 2 do seu artigo 2.º (táxi aéreo, emergência médica, aviões monopiloto). O n.º 2 do artigo 11.º, que se mantém, proíbe combinar o aumento do período de serviço de voo repartido com 'o aumento previsto no n.º 1 do artigo 14.º', e o artigo 14.º (prolongamento por decisão do comandante) foi revogado. O artigo 30.º, n.º 1, do Decreto-Lei n.º 25/2022 mantém o regime antigo junto das normas excecionais aprovadas ao abrigo do artigo 8.º, que eram fixadas 'por períodos de tempo limitados', e não cobre o caso geral. Não encontrei no Decreto-Lei n.º 25/2022 cláusula que redirecione as remissões para o artigo 14.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2004-277850",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-84682c460a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea a) do n.º 1 do artigo 14.º do Decreto-Lei n.º 125/97 pune a infração 'ao disposto nos n.os 1 e 2 do artigo 8.º e no n.º 2 do artigo 10.º'. O artigo 63.º, alínea b), da Lei n.º 15/2015 revogou os artigos 10.º e 17.º do Decreto-Lei n.º 125/97. Os deveres de assistência técnica do antigo artigo 10.º passaram para o artigo 26.º da Lei n.º 15/2015, cuja violação tem contraordenação própria nessa lei, e a lei não contém cláusula sobre as remissões para o artigo revogado. O artigo 14.º continua no texto em vigor e esta parte da alínea a) ficou sem objeto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-1997-400399",
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-2015-66528824"
+ ]
+}

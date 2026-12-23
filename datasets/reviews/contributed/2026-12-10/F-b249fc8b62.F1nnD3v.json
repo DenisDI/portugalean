@@ -1,0 +1,16 @@
+{
+ "finding": "F-b249fc8b62",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 6 do artigo 82.º da Portaria n.º 273/2013 remete para o 'exame previsto no número anterior', mas o exame cinotécnico está no n.º 4; o n.º 5 tratava da designação dos elementos das forças de segurança que integram o júri. A Portaria n.º 292/2020 revogou o n.º 5 e manteve o n.º 6 como '6 - [...]', e a republicação anexa imprime o n.º 6 com a mesma remissão logo a seguir a '5 - (Revogado.)'. A remissão já estava desviada em 2013 e desde 2020 aponta para um número revogado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/273-2013-499243",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-075b0fc037",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 250.º do Código dos Valores Mobiliários, na redação da Lei n.º 28/2017, ressalva as alíneas a) a d) e f) do n.º 2 do artigo 249.º. O artigo 21.º, alínea g), da Lei n.º 99-A/2021 revogou 'os artigos 249.º a 251.º-E' do Código, o que inclui o próprio artigo 250.º que faz a citação. A versão consolidada do DRE regista essa revogação na lista de alterações do artigo 250.º, mas continua a mostrar o seu texto, que é onde o programa encontrou a remissão. É um erro de consolidação a comunicar ao DRE, não um defeito da lei.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983"
+ ]
+}

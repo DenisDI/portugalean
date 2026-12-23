@@ -1,0 +1,16 @@
+{
+ "finding": "F-7235803623",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 5.º da Portaria n.º 167/2019 (disposição transitória) refere os documentos e elementos 'mencionados nos n.os 2 e 3 do artigo 4.º'. São os do artigo 4.º da Portaria n.º 240/2018 na redação que o artigo 2.º da Portaria n.º 167/2019 lhe dá: o n.º 2 fixa as obrigações dos operadores e o n.º 3 os elementos a anexar à manifestação de intenção. O artigo 4.º da própria Portaria n.º 167/2019 é o aditamento do anexo II, sem números. O programa ligou a remissão ao diploma errado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/167-2019-122434538",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/240-2018-116236984"
+ ]
+}

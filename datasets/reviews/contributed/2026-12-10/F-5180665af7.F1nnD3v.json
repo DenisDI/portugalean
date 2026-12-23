@@ -1,0 +1,16 @@
+{
+ "finding": "F-5180665af7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 6.º dos Estatutos do IGCP, E. P. E., aprovados em anexo ao Decreto-Lei n.º 200/2012, remete para a 'atribuição indicada na alínea f) do número anterior', mas o n.º 2 do mesmo artigo não tem alíneas: trata do contrato de mandato para as operações de derivados. A função de leiloeiro de licenças de emissão, que é a matéria do n.º 3, está na alínea f) do n.º 1. A Declaração de Retificação n.º 56/2012 corrige o n.º 1 do artigo 9.º dos Estatutos e deixa o artigo 6.º como estava. A remissão devia ser para o n.º 1.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/56-2012-175809"
+ ]
+}

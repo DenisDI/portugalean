@@ -1,0 +1,18 @@
+{
+ "finding": "F-dabb68dbef",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria n.º 71/2016 abriu, 'para a campanha de 2016-2017', um período excecional de candidaturas à reestruturação da vinha para parcelas atingidas pelas intempéries de 12 a 15 de fevereiro de 2016 na região norte, e a alínea b) do n.º 3 do artigo 2.º remete para a Portaria n.º 357/2013, que era o regime geral desse apoio. A Portaria n.º 320/2016 revogou a Portaria n.º 357/2013 (artigo 21.º) e aplica-se às candidaturas submetidas depois da sua entrada em vigor (artigo 22.º). A Portaria n.º 304/2017 fixou o fim dos pedidos de pagamento em 30 de junho de 2018. É um ato feito para uma campanha e um acontecimento, que cita o regime do seu tempo, e esse ciclo terminou.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/71-2016-74032152",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/357-2013-484140",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/304-2017-108301509"
+ ]
+}

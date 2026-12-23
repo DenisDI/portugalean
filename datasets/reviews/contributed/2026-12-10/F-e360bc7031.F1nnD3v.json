@@ -1,0 +1,18 @@
+{
+ "finding": "F-e360bc7031",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A alínea a) do n.º 11 do artigo 40.º do Decreto-Lei n.º 310/82 é uma regra de transição: os médicos dos quadros hospitalares com internato de especialidade concluído ficam com o grau de assistente hospitalar, 'aplicando-se-lhes os n.os 2 a 5 do artigo 33.º do presente diploma, com contagem dos prazos aí previstos a partir da data da entrada em vigor do mesmo'. Na redação de 1982, o prazo desses números era de três meses, pelo que a regra se esgotou pouco depois da entrada em vigor do diploma. Os n.os 5 e 6 do artigo 33.º foram revogados pelo Decreto-Lei n.º 12-A/86 (artigo 3.º) e de novo pelo Decreto-Lei n.º 90/88 (artigo 2.º), e o artigo inteiro pelo Decreto-Lei n.º 128/92 (artigo 33.º, alínea a)). É uma disposição que já cumpriu a sua função, não uma remissão defeituosa.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-a-1986-598165",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1988-287167",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258"
+ ]
+}

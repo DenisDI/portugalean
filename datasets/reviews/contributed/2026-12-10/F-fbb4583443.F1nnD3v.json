@@ -1,0 +1,16 @@
+{
+ "finding": "F-fbb4583443",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 37.º da Lei n.º 15/97, na redação do Decreto-Lei n.º 101-F/2020, classifica como contraordenação grave a violação 'dos n.os 2 e 4 do artigo 36.º-C'. O artigo 36.º-C (inspeções), aditado pelo mesmo decreto-lei, tem os n.os 1 a 3, tanto no texto da alteração como na republicação da Lei n.º 15/97 que constitui o seu anexo VIII. O n.º 4 citado não existe.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706",
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-1997-352173"
+ ]
+}
