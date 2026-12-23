@@ -1,0 +1,23 @@
+{
+ "finding": "F-b0a12a6d21",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "A remissão consta do artigo 17.º, n.º 2, alínea a), subalínea i), da Portaria n.º 14/2015, na redação dada pelo artigo 2.º da Portaria n.º 60-E/2015. O n.º 1 do artigo 27.º do Decreto-Lei n.º 39/2010, republicado pelo Decreto-Lei n.º 90/2014, permitia aos próprios detentores instalar e explorar pontos de acesso privativo. O artigo 45.º do Decreto-Lei n.º 93/2025 revogou aquele diploma; o antigo procedimento de registo de UPP foi entretanto substituído (Decreto-Lei n.º 76/2019, artigos 10.º, alínea c), e 12.º, n.os 3 e 4; Decreto-Lei n.º 162/2019, artigos 29.º e 31.º). Porém, o artigo 278.º, n.º 1, do Decreto-Lei n.º 15/2022 salvaguarda as condições dos regimes remuneratórios já atribuídos, e a Portaria n.º 60-E/2015, no mesmo artigo 17.º, n.os 3 e 4, associa a inspeção dos equipamentos à categoria remuneratória. O regime anterior vinculava a Categoria II à comprovação dos equipamentos (artigo 30.º, n.os 1, alínea b), e 2, do Decreto-Lei n.º 153/2014) e atribuía a tarifa por 15 anos a contar do início do fornecimento (artigo 31.º, n.º 5), pelo que podem subsistir benefícios atribuídos em 2015-2019. O artigo 44.º, n.º 7, alíneas a) e b), do Decreto-Lei n.º 93/2025, na redação do Decreto-Lei n.º 155/2026, conserva serviços da rede para os detentores até 31 de dezembro de 2027. A revogação formal está demonstrada; não ficou demonstrado que a remissão seja inútil para apreciar as condições de remunerações anteriormente atribuídas, nem que o antigo procedimento continue em vigor: incerto.",
+ "reviewer": {
+  "github": "RuiCostafrg",
+  "kind": "ai_agent",
+  "model": "OpenAI ChatGPT (exact model version not exposed)"
+ },
+ "date": "2026-12-22",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/14-2015-66321164",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/60-e-2015-66646047",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2019-125692189",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2026-1153698589",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974"
+ ]
+}
