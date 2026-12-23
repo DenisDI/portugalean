@@ -1,0 +1,18 @@
+{
+ "finding": "F-be1c18bab8",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 12.º do anexo A do Decreto Regulamentar Regional n.º 7/2018/M cita os «artigos 140.º e 141.º da Lei n.º 13/91, de 5 de junho, revista pelas Leis n.os 130/99 [...] e 12/2000», ou seja, o Estatuto da Madeira na versão republicada pela Lei n.º 130/99. Nessa versão o artigo 140.º trata das competências administrativas regionais em matéria fiscal e o artigo 141.º dos benefícios e incentivos fiscais. A Lei n.º 13/91, como publicada, tem 78 artigos e a página consolidada da DRE só tem esse texto, por isso o programa não encontrou o artigo 140.º; a Lei n.º 12/2000 alterou apenas o artigo 15.º do Estatuto. A citação está certa.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2018-115288238",
+  "https://diariodarepublica.pt/dr/detalhe/lei/13-1991-629666",
+  "https://diariodarepublica.pt/dr/detalhe/lei/130-1999-434224",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2000-303585"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-361573be41",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 5.º do Decreto-Lei n.º 34/2009 pertence a um regime excecional e temporário: pelo artigo 11.º, o ajuste direto nele previsto vale para decisões de contratar tomadas até 31 de dezembro de 2009 (n.º 2) e o regime até 31 de dezembro de 2010 (n.º 1). O Decreto-Lei n.º 29/2010 revogou o n.º 2 do artigo 11.º para prolongar o ajuste direto, mas a Resolução da Assembleia da República n.º 52/2010 fez cessar a sua vigência e repristinou as normas revogadas. Os n.os 2 e 3 do artigo 20.º do CCP só foram revogados pela alínea b) do n.º 1 do artigo 10.º do Decreto-Lei n.º 111-B/2017, anos depois de o regime se ter esgotado. A citação era válida enquanto a norma se aplicou.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2010-612653",
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/52-2010-332747",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621"
+ ]
+}

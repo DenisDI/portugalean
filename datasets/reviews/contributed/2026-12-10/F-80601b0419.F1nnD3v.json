@@ -1,0 +1,17 @@
+{
+ "finding": "F-80601b0419",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 56.º do DLR n.º 2/2025/M, Orçamento da Madeira para 2025, declara que «Mantêm-se em vigor todos os suplementos remuneratórios existentes», e a alínea c) do n.º 1 nomeia o suplemento de residência atribuído nos termos da alínea a) do artigo 18.º do Decreto-Lei n.º 48 405 aos trabalhadores da AT em mobilidade na AT-RAM. A alínea a) do artigo 50.º do Decreto-Lei n.º 132/2019 revogou esse artigo 18.º a partir de 1 de janeiro de 2020, mas o n.º 2 do artigo 44.º mantém os subsídios de residência aos trabalhadores da extinta DGCI que já os recebiam, «até que cessem os pressupostos que determinaram a sua atribuição». A citação identifica de propósito a base de um abono mantido por norma transitória, num diploma orçamental de um ano. Não é defeito.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48405-1968-271226"
+ ]
+}

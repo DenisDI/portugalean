@@ -1,0 +1,17 @@
+{
+ "finding": "F-cf12ce30a7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 4 do artigo 37.º da Lei n.º 146/2015 torna aplicável ao certificado provisório «o disposto nas alíneas c), d) e e) do n.º 3 e no n.º 4 do artigo anterior», que em 2015 eram três causas de caducidade do certificado e a inspeção aprofundada. O artigo 5.º do Decreto-Lei n.º 101-F/2020 reescreveu o artigo 36.º: o n.º 3 passou a tratar da prorrogação da validade, sem alíneas, o n.º 4 da situação de prorrogação, a caducidade passou para o n.º 5 (as antigas alíneas c) a e) são agora d) a f)) e a inspeção aprofundada para o n.º 6. O artigo 37.º não está na lista do artigo 5.º desse decreto-lei, a Lei n.º 29/2018 apenas aditou artigos à Lei n.º 146/2015, e o artigo 13.º do Decreto-Lei n.º 101-F/2020 trata só da aplicação no tempo do novo n.º 3. A remissão aponta para alíneas que já não existem no n.º 3 e para um n.º 4 com outro conteúdo. Nota lateral: o anexo IX do Decreto-Lei n.º 101-F/2020, intitulado republicação da Lei n.º 146/2015, imprime o texto de outro diploma, sobre segurança e saúde a bordo de navios de pesca.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/146-2015-70236274",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706",
+  "https://diariodarepublica.pt/dr/detalhe/lei/29-2018-115698899"
+ ]
+}

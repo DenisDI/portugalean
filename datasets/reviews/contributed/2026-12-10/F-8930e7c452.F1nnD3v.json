@@ -1,0 +1,17 @@
+{
+ "finding": "F-8930e7c452",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 8.º do Decreto-Lei n.º 238/92 obriga o comando a fundamentar quando o número de efetivos for diferente do referido «no n.º 2 do artigo anterior», que fixava os critérios de cálculo. O artigo 11.º do Decreto-Lei n.º 216/2012 revogou o Decreto-Lei n.º 238/92 «com exceção do n.º 1 do artigo 7.º, do artigo 8.º e respetivos anexos»: o artigo 8.º continua em vigor e o n.º 2 do artigo 7.º não. Os critérios estão agora no n.º 1 do artigo 8.º do Decreto-Lei n.º 216/2012, que não tem cláusula de remissão. A Declaração de Rectificação n.º 189/92 corrigiu os artigos 4.º, 9.º e 10.º e os anexos, não estes artigos.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1992-217703",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2012-175794",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/189-1992-300438"
+ ]
+}

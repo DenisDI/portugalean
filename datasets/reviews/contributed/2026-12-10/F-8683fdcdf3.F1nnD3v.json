@@ -1,0 +1,16 @@
+{
+ "finding": "F-8683fdcdf3",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "A alínea c) do n.º 1 do artigo 33.º do Decreto-Lei n.º 184/2004 sujeita a provas «a formação integrada no processo de selecção para auxiliar de acção educativa de nível 2, prevista no n.º 1 do artigo 19.º». O mapa VIII do Decreto-Lei n.º 121/2008, aplicado pela alínea a) do artigo 11.º, revogou os artigos 8.º a 20.º do Decreto-Lei n.º 184/2004, e os auxiliares de acção educativa transitaram para a categoria de assistente operacional (mapa VI); o diploma entrou em vigor com o regime do contrato de trabalho em funções públicas (artigo 12.º). O artigo 33.º não está no mapa VIII, mas a alínea b) do artigo 11.º revoga ainda, sem as nomear, as normas que regulamentem as carreiras dos mapas e as suas condições de ingresso e de acesso. Se essa cláusula genérica abrange a alínea c), a citação está numa norma revogada; se não abrange, é uma remissão para norma revogada. O texto permite as duas leituras.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561"
+ ]
+}

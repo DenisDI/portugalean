@@ -1,0 +1,19 @@
+{
+ "finding": "F-14162f9090",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 4.º do DLR n.º 11/2020/M ressalva as definições das «alíneas a) a c), e) a i) e k) do artigo 2.º do Decreto-Lei n.º 54/2018 [...] na sua redação atual»; na redação original e na da Lei n.º 116/2019 a alínea k) existe («Programa educativo individual»), e a Declaração de Retificação n.º 47/2019 corrige os artigos 28.º e 33.º, não o 2.º. O artigo 2.º do Decreto-Lei n.º 208/2026, de 3 de novembro, reescreveu esse artigo 2.º, que ficou com as alíneas a) a j) (a i) passa a ser o Plano de Desenvolvimento Integral e a j) o Gestor de Apoio à Inclusão), pelo que a remissão dinâmica perde a alínea k) e passa a apontar para conceitos diferentes. Porém, o artigo 8.º desse decreto-lei faz as alterações produzir efeitos só a 1 de janeiro de 2027, e o artigo 4.º, n.os 5 e 6, mantém até ao fim do ano letivo 2026/2027 os documentos já elaborados, com o Programa Educativo Individual integrado progressivamente no PDI. À data do snapshot a alínea k) ainda produz efeitos; o defeito torna-se real em 2027 se a Região não adaptar o diploma.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-20",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961",
+  "https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/47-2019-125047267",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2026-1190370815"
+ ]
+}
